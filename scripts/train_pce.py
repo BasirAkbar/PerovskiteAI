@@ -1,6 +1,6 @@
 """Training code for the PCE prediction models.
 
-Split: 20% test, seed 4156 (fixed partition from the source dataset).
+Split: 20% test, seed 4156.
 Inputs are standardized; hyperparameters were selected by 5-fold grid search (model seed 42).
 
 Usage: python scripts/train_pce.py [--target NAME]

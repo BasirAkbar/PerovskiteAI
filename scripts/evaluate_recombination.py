@@ -21,4 +21,3 @@ if __name__ == "__main__":
     print(per_class.to_string(index=False, float_format=lambda v: f"{v:.4f}"))
     print("Confusion matrix (rows = true, columns = predicted):")
     print(cm)
-    print("manuscript Table 4 accuracy=0.88")

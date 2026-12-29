@@ -21,6 +21,26 @@ from common import REGISTRY, ROOT, features, load_data, load_model, predict_valu
 
 INF = np.inf
 SUNS = ["0.10", "0.18", "0.32", "0.56", "1.00"]
+RECOMBINATION_RANGES = {  # training range of each input, in training units
+    "n": (0.972412488386501, 2.0995423939907227),
+    "Voc1.00": (0.5151, 1.3913),
+    "Jsc1.00": (-219.2464, -100.1596),
+    "FF1.00": (0.35, 0.9094),
+    "GB_tr": (-999986829990848.0, 0.0),
+    "R2w": (0.9980000496019444, 1.0),
+    "Voc0.10": (0.4001, 1.3327),
+    "Jsc0.10": (-21.9247, -8.0184),
+    "FF0.10": (0.2101, 0.9066),
+    "Voc0.18": (0.4288, 1.3473),
+    "Jsc0.18": (-38.9882, -14.6552),
+    "FF0.18": (0.2239999999999999, 0.9073),
+    "Voc0.32": (0.4572, 1.362),
+    "Jsc0.32": (-69.3318, -27.3779),
+    "FF0.32": (0.2572, 0.908),
+    "Voc0.56": (0.4859, 1.3766),
+    "Jsc0.56": (-123.2914, -53.0869),
+    "FF0.56": (0.3055, 0.9087),
+}
 
 
 def fail(msg):
@@ -153,7 +173,7 @@ def convert_recombination(X):
             X[:, i] *= -10.0
         elif c == "GB_tr":
             X[:, i] = -np.abs(X[:, i])
-    r = REGISTRY["recombination"]["ranges"]
+    r = RECOMBINATION_RANGES
     return X, np.array([r[c][0] for c in cols]), np.array([r[c][1] for c in cols])
 
 
@@ -165,7 +185,6 @@ def main():
     ap.add_argument("--output")
     ap.add_argument("--list", action="store_true", help="list available models")
     ap.add_argument("--show-inputs", action="store_true", help="print required columns, units and accepted ranges")
-    ap.add_argument("--model-file", help="path to a downloaded externally hosted model")
     a = ap.parse_args()
 
     available = [(m, t) for m, M in REGISTRY.items() for t, e in M["targets"].items() if "model" in e]
@@ -184,7 +203,7 @@ def main():
         return
     if not a.input or not a.output:
         ap.error("--input and --output are required")
-    if (a.module, a.target) not in available and not (a.model_file and "external_model" in e):
+    if (a.module, a.target) not in available:
         load_model(a.module, a.target)  # exits with an explanation
 
     df = pd.read_csv(a.input, dtype=str, keep_default_na=False, encoding="utf-8-sig")
@@ -205,7 +224,7 @@ def main():
     if outside:
         warn(f"outside the training range: {', '.join(outside[:10])}{' ...' if len(outside) > 10 else ''}")
 
-    model, scaler = load_model(a.module, a.target, a.model_file)
+    model, scaler = load_model(a.module, a.target)
     if "classes" in e:
         P = transformer_proba(model, to_tensor_input(scaler, X))
         names = e["classes"]

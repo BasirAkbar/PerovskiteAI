@@ -272,97 +272,50 @@
     "column": "Bandgap (eV)",
     "unit": "eV",
     "algorithm": "Extra Trees",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "leave_one_element_out",
-    "manuscript": [
-     0.96,
-     0.06,
-     0.15
-    ],
+    "model": "models/sofc/bandgap.pkl",
     "test": {
      "R2": 0.9673556861845662,
      "MAE": 0.061866481718702834,
      "RMSE": 0.159877713341181
-    },
-    "model": "models/sofc/bandgap.pkl"
+    }
    },
    "charge_transfer_gap": {
     "column": "Charge transfer gap (eV)",
     "unit": "eV",
     "algorithm": "Extra Trees",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "leave_one_element_out",
-    "manuscript": [
-     0.87,
-     0.19,
-     0.39
-    ],
+    "model": "models/sofc/charge_transfer_gap.pkl",
     "test": {
      "R2": 0.872289641859389,
      "MAE": 0.19505671766227584,
      "RMSE": 0.3949990058362946
-    },
-    "model": "models/sofc/charge_transfer_gap.pkl"
+    }
    },
    "energy_above_hull": {
     "column": "Energy above convex hull (meV/atom)",
     "unit": "meV/atom",
     "algorithm": "Stacking",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "leave_one_element_out",
-    "manuscript": [
-     0.79,
-     0.19,
-     0.48
-    ],
+    "model": "models/sofc/energy_above_hull.pkl",
     "test": {
      "R2": 0.7983606206623881,
      "MAE": 19.50090205326313,
      "RMSE": 48.750362386888874
-    },
-    "model": "models/sofc/energy_above_hull.pkl"
+    }
    },
    "formation_energy": {
     "column": "Formation energy (eV/atom)",
     "unit": "eV/atom",
     "algorithm": "SVR",
-    "scale": true,
-    "cv_scale": true,
-    "group_mode": "leave_one_element_out",
-    "manuscript": [
-     0.97,
-     0.02,
-     0.09
-    ],
+    "model": "models/sofc/formation_energy.pkl",
+    "scaler": "models/sofc/formation_energy_scaler.pkl",
     "test": {
      "R2": 0.9719008293675812,
      "MAE": 0.028588127217288848,
      "RMSE": 0.0978871833985136
-    },
-    "model": "models/sofc/formation_energy.pkl",
-    "scaler": "models/sofc/formation_energy_scaler.pkl"
+    }
    },
    "o_p_band_center": {
     "column": "O p-band center (eV)",
-    "unit": "eV",
-    "algorithm": "Stacking",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "leave_one_element_out",
-    "manuscript": [
-     0.95,
-     0.1,
-     0.18
-    ],
-    "test": {
-     "R2": 0.9572654474719811,
-     "MAE": 0.10628962185736571,
-     "RMSE": 0.18704437956032668
-    },
-    "external_model": "https://gitlabnsclbio.jbnu.ac.kr/perovskiteai/static/Op_band_centre_best.pkl"
+    "unit": "eV"
    }
   }
  },
@@ -490,34 +443,17 @@
     "column": "bandgap_eV",
     "unit": "eV",
     "algorithm": "Stacking",
-    "scale": true,
-    "cv_scale": true,
-    "group_mode": "logo",
-    "manuscript": [
-     0.56,
-     0.4,
-     0.5
-    ],
+    "model": "models/lead_free/bandgap.pkl",
+    "scaler": "models/lead_free/bandgap_scaler.pkl",
     "test": {
      "R2": 0.5618691386202761,
      "MAE": 0.4025182752611889,
      "RMSE": 0.5050857631919202
-    },
-    "model": "models/lead_free/bandgap.pkl",
-    "scaler": "models/lead_free/bandgap_scaler.pkl"
+    }
    },
    "formation_energy": {
     "column": "formation_energy_eVatom",
-    "unit": "eV/atom",
-    "algorithm": "Stacking",
-    "scale": true,
-    "cv_scale": true,
-    "group_mode": "logo",
-    "manuscript": [
-     0.95,
-     0.015,
-     0.02
-    ]
+    "unit": "eV/atom"
    }
   }
  },
@@ -549,35 +485,18 @@
     "column": "PCEbest",
     "unit": "%",
     "algorithm": "Random Forest",
-    "scale": true,
-    "cv_scale": true,
-    "group_mode": "group_kfold",
-    "manuscript": [
-     0.74,
-     2.15,
-     2.79
-    ],
+    "model": "models/pce/pce.pkl",
+    "scaler": "models/pce/pce_scaler.pkl",
+    "encoder": "models/pce/pce_label_encoder.json",
     "test": {
      "R2": 0.741423520503597,
      "MAE": 2.1520539609974625,
      "RMSE": 2.7933778276683885
-    },
-    "model": "models/pce/pce.pkl",
-    "scaler": "models/pce/pce_scaler.pkl",
-    "encoder": "models/pce/pce_label_encoder.json"
+    }
    },
    "bandgap": {
     "column": "Bandgap",
-    "unit": "eV",
-    "algorithm": "Gradient Boosting",
-    "scale": true,
-    "cv_scale": true,
-    "group_mode": "group_kfold",
-    "manuscript": [
-     0.958,
-     0.0017,
-     0.004
-    ]
+    "unit": "eV"
    }
   }
  },
@@ -628,20 +547,12 @@
     "column": "Hysteresis_index",
     "unit": "-",
     "algorithm": "Random Forest",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "group_kfold",
-    "manuscript": [
-     0.61,
-     0.06,
-     0.09
-    ],
+    "model": "models/hysteresis/hysteresis_index.pkl",
     "test": {
      "R2": 0.6120663017136436,
      "MAE": 0.060450673270974885,
      "RMSE": 0.09042791710462869
-    },
-    "model": "models/hysteresis/hysteresis_index.pkl"
+    }
    }
   }
  },
@@ -663,16 +574,7 @@
   "targets": {
    "lattice_constant": {
     "column": "Actual_Lattice_constant_A",
-    "unit": "A",
-    "algorithm": "XGBoost",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "group_kfold",
-    "manuscript": [
-     0.96,
-     0.032,
-     0.046
-    ]
+    "unit": "A"
    }
   }
  },
@@ -686,319 +588,78 @@
   "targets": {
    "pce": {
     "column": "PCE",
-    "unit": "%",
-    "algorithm": "XGBoost",
-    "scale": false,
-    "cv_scale": true,
-    "group_mode": "cluster_pairs",
-    "manuscript": [
-     0.956,
-     0.069,
-     0.1
-    ]
+    "unit": "%"
    },
    "voc": {
     "column": "VOC",
-    "unit": "V",
-    "algorithm": "Random Forest",
-    "scale": false,
-    "cv_scale": true,
-    "group_mode": "cluster_pairs",
-    "manuscript": [
-     0.949,
-     0.0015,
-     0.003
-    ]
+    "unit": "V"
    },
    "jsc": {
     "column": "JSC",
-    "unit": "mA/cm2",
-    "algorithm": "Random Forest",
-    "scale": false,
-    "cv_scale": true,
-    "group_mode": "cluster_pairs",
-    "manuscript": [
-     0.95,
-     0.004,
-     0.01
-    ]
+    "unit": "mA/cm2"
    },
    "ff": {
     "column": "FF",
-    "unit": "%",
-    "algorithm": "XGBoost",
-    "scale": false,
-    "cv_scale": true,
-    "group_mode": "cluster_pairs",
-    "manuscript": [
-     0.96,
-     0.26,
-     0.43
-    ]
+    "unit": "%"
    }
   }
  },
  "composition": {
-  "features": [],
+  "features": [
+   "MA",
+   "FA",
+   "Cs",
+   "Pb",
+   "Sn",
+   "Br",
+   "Cl",
+   "I",
+   "Delta_HOMO_eV",
+   "Delta_LOMO_eV"
+  ],
   "targets": {
    "bandgap": {
     "column": "Bandgap_eV",
-    "unit": "eV",
-    "algorithm": "Stacking",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "group_kfold",
-    "manuscript": [
-     0.6,
-     0.09,
-     0.12
-    ],
-    "nested": {
-     "kind": "Stacking",
-     "members": [
-      [
-       "composition_physics",
-       "ElasticNet"
-      ],
-      [
-       "composition_physics",
-       "XGBoost"
-      ],
-      [
-       "composition_physics",
-       "Lasso"
-      ]
-     ]
-    }
+    "unit": "eV"
    },
    "voc": {
     "column": "Voc_V",
-    "unit": "V",
-    "algorithm": "SVR",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "group_kfold",
-    "manuscript": [
-     0.72,
-     0.05,
-     0.063
-    ],
-    "nested": {
-     "kind": "single",
-     "members": [
-      [
-       "composition_deltas_physics_magpie",
-       "SVR"
-      ]
-     ]
-    }
+    "unit": "V"
    },
    "jsc": {
     "column": "Jsc_mA_cm2",
-    "unit": "mA/cm2",
-    "algorithm": "Stacking",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "group_kfold",
-    "manuscript": [
-     0.78,
-     0.09,
-     0.17
-    ],
-    "nested": {
-     "kind": "Stacking",
-     "members": [
-      [
-       "composition_deltas_physics",
-       "GradientBoosting"
-      ],
-      [
-       "composition_deltas_physics",
-       "KernelRidge"
-      ],
-      [
-       "composition_deltas_physics",
-       "CatBoost"
-      ]
-     ]
-    }
+    "unit": "mA/cm2"
    }
   }
  },
  "htm": {
-  "features": [],
+  "features": [
+   "canonical_smiles"
+  ],
   "targets": {
    "homo": {
     "column": "HOMO",
-    "unit": "eV",
-    "algorithm": "Voting",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "group_kfold",
-    "manuscript": [
-     0.844,
-     0.042,
-     0.0525
-    ],
-    "nested": {
-     "kind": "Voting",
-     "members": [
-      [
-       "maccs",
-       "SVR"
-      ],
-      [
-       "rdkit_topological",
-       "SVR"
-      ],
-      [
-       "rdkit_2d",
-       "SVR"
-      ]
-     ]
-    }
+    "unit": "eV"
    },
    "lumo": {
     "column": "LUMO",
-    "unit": "eV",
-    "algorithm": "XGBoost",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "group_kfold",
-    "manuscript": [
-     0.97,
-     0.04,
-     0.05
-    ],
-    "nested": {
-     "kind": "single",
-     "members": [
-      [
-       "rdkit_2d_plus_morgan",
-       "XGBoost"
-      ]
-     ]
-    }
+    "unit": "eV"
    },
    "voc": {
     "column": "V",
-    "unit": "V",
-    "algorithm": "Voting",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "group_kfold",
-    "manuscript": [
-     0.77,
-     0.036,
-     0.045
-    ],
-    "nested": {
-     "kind": "Voting",
-     "members": [
-      [
-       "rdkit_topological",
-       "CatBoost"
-      ],
-      [
-       "rdkit_topological",
-       "XGBoost"
-      ],
-      [
-       "rdkit_topological",
-       "RandomForest"
-      ]
-     ]
-    }
+    "unit": "V"
    },
    "jsc": {
     "column": "J",
-    "unit": "mA/cm2",
-    "algorithm": "Voting",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "group_kfold",
-    "manuscript": [
-     0.9,
-     1.02,
-     1.275
-    ],
-    "nested": {
-     "kind": "Voting",
-     "members": [
-      [
-       "rdkit_topological",
-       "TanimotoKernelRidge"
-      ],
-      [
-       "morgan_ecfp4_counts",
-       "TanimotoKernelRidge"
-      ],
-      [
-       "morgan_ecfp4_counts",
-       "CatBoost"
-      ]
-     ]
-    }
+    "unit": "mA/cm2"
    },
    "ff": {
     "column": "FF",
-    "unit": "-",
-    "algorithm": "Voting",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "group_kfold",
-    "manuscript": [
-     0.678,
-     0.055,
-     0.0688
-    ],
-    "nested": {
-     "kind": "Voting",
-     "members": [
-      [
-       "maccs",
-       "RandomForest"
-      ],
-      [
-       "maccs",
-       "TanimotoKernelRidge"
-      ],
-      [
-       "rdkit_2d",
-       "GaussianProcess"
-      ]
-     ]
-    }
+    "unit": "-"
    },
    "pce": {
     "column": "PCE",
-    "unit": "%",
-    "algorithm": "Voting",
-    "scale": false,
-    "cv_scale": false,
-    "group_mode": "group_kfold",
-    "manuscript": [
-     0.865,
-     1.622,
-     2.0275
-    ],
-    "nested": {
-     "kind": "Voting",
-     "members": [
-      [
-       "rdkit_topological",
-       "TanimotoKernelRidge"
-      ],
-      [
-       "morgan_ecfp4_counts",
-       "TanimotoKernelRidge"
-      ],
-      [
-       "maccs",
-       "TanimotoKernelRidge"
-      ]
-     ]
-    }
+    "unit": "%"
    }
   }
  },
@@ -1023,95 +684,42 @@
    "Jsc0.56",
    "FF0.56"
   ],
-  "data_url": "https://gitlabnsclbio.jbnu.ac.kr/perovskiteai/static/Recombination_losses.csv",
-  "ranges": {
-   "n": [
-    0.972412488386501,
-    2.0995423939907227
-   ],
-   "Voc1.00": [
-    0.5151,
-    1.3913
-   ],
-   "Jsc1.00": [
-    -219.2464,
-    -100.1596
-   ],
-   "FF1.00": [
-    0.35,
-    0.9094
-   ],
-   "GB_tr": [
-    -999986829990848.0,
-    0.0
-   ],
-   "R2w": [
-    0.9980000496019444,
-    1.0
-   ],
-   "Voc0.10": [
-    0.4001,
-    1.3327
-   ],
-   "Jsc0.10": [
-    -21.9247,
-    -8.0184
-   ],
-   "FF0.10": [
-    0.2101,
-    0.9066
-   ],
-   "Voc0.18": [
-    0.4288,
-    1.3473
-   ],
-   "Jsc0.18": [
-    -38.9882,
-    -14.6552
-   ],
-   "FF0.18": [
-    0.2239999999999999,
-    0.9073
-   ],
-   "Voc0.32": [
-    0.4572,
-    1.362
-   ],
-   "Jsc0.32": [
-    -69.3318,
-    -27.3779
-   ],
-   "FF0.32": [
-    0.2572,
-    0.908
-   ],
-   "Voc0.56": [
-    0.4859,
-    1.3766
-   ],
-   "Jsc0.56": [
-    -123.2914,
-    -53.0869
-   ],
-   "FF0.56": [
-    0.3055,
-    0.9087
-   ]
-  },
   "targets": {
    "recombination_type": {
     "column": "label",
+    "unit": "-",
     "algorithm": "Transformer",
+    "model": "models/recombination/recombination_type.pth",
+    "scaler": "models/recombination/recombination_type_scaler.pkl",
     "classes": [
      "Band-to-Band",
      "Grain Boundaries",
      "Interface"
     ],
-    "model": "models/recombination/recombination_type.pth",
-    "scaler": "models/recombination/recombination_type_scaler.pkl",
-    "manuscript": 0.88,
     "test": {
-     "accuracy": 0.8809484102761717
+     "accuracy": 0.8809484102761717,
+     "balanced_accuracy": 0.8810035312506498,
+     "MCC": 0.8244395438622403,
+     "per_class": {
+      "Band-to-Band": {
+       "sensitivity": 0.9497332237370077,
+       "specificity": 0.9494393476044852,
+       "MCC": 0.8884527293665122,
+       "balanced_accuracy": 0.9495862856707464
+      },
+      "Grain Boundaries": {
+       "sensitivity": 0.951311043251562,
+       "specificity": 0.9177683521117864,
+       "MCC": 0.8476963466738195,
+       "balanced_accuracy": 0.9345396976816742
+      },
+      "Interface": {
+       "sensitivity": 0.7419663267633797,
+       "specificity": 0.9542086184108226,
+       "MCC": 0.732640517890004,
+       "balanced_accuracy": 0.8480874725871012
+      }
+     }
     }
    }
   }
@@ -1130,13 +738,7 @@
   "targets": {
    "phase": {
     "column": "label",
-    "algorithm": "Stacking classifier",
-    "classes": [
-     "RP",
-     "DJ"
-    ],
-    "group_mode": "group_kfold",
-    "manuscript": 0.83
+    "unit": "-"
    }
   }
  }

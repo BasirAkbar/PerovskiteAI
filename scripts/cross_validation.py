@@ -1,9 +1,9 @@
-"""Cross-validation and prediction-interval coverage (Tables S7 and S8).
+"""Cross-validation and prediction-interval coverage.
 
   --mode repeated   5-fold CV repeated 5 times (seeds 42-46); stratified for classification
   --mode group      group-based CV using the `group` column of the split file
-  --mode nested     nested CV (inner 3-fold search). For composition and HTM this is the
-                    Table S7 protocol (5 folds x 3 repeats on the training split)
+  --mode nested     nested CV (5 folds x 3 repeats, inner 3-fold search); for composition
+                    and HTM the folds are drawn from the training split
   --mode coverage   fraction of hold-out test samples within +/- 2 x test RMSE
 
 Preprocessing is fitted inside each training fold. SD is the sample SD over folds.
@@ -26,8 +26,10 @@ from sklearn.metrics import balanced_accuracy_score, mean_absolute_error
 from sklearn.model_selection import GroupKFold, KFold, LeaveOneGroupOut, StratifiedKFold, train_test_split
 from sklearn.preprocessing import StandardScaler
 
-from common import (OUTPUT_DIR, REGISTRY, binary_metrics, groups, load_data, load_model, multiclass_metrics,
+from common import (OUTPUT_DIR, REGISTRY, SCALED, binary_metrics, groups, load_data, load_model, multiclass_metrics,
                     predict_values, regression_metrics, show, spec, split_indices, xy)
+
+GROUP_MODES = {"sofc": "leave_one_element_out", "lead_free": "logo", "low_lead_zn": "cluster_pairs"}
 
 
 def kfold(y, classify, n=5, seed=42):
@@ -109,7 +111,7 @@ def tabular(module, target, mode, limit):
     X, y = xy(module, target, df)
     if classify:
         y = y.astype(int)
-    scale = e.get("cv_scale", False)
+    scale = (module, target) in SCALED or module == "low_lead_zn"
 
     def fit_predict(make, tr, te):
         A, B = prep(X[tr], X[te], scale)
@@ -128,7 +130,7 @@ def tabular(module, target, mode, limit):
         folds = repeated(y, classify)
     elif mode == "group":
         g = np.array([lib.spacer(s) for s in df["Sample"]]) if classify else groups(module, target, len(y))
-        folds = group_folds(e["group_mode"], g)
+        folds = group_folds(GROUP_MODES.get(module, "group_kfold"), g)
     else:
         folds = repeated(y, classify, 3)
     rows = []
@@ -160,7 +162,7 @@ def nested_module(module, target, mode, limit):
 
 
 def recombination(target, mode, limit, data):
-    """Cluster-based validation (Table S4) or repeated CV. Each fold trains a full Transformer."""
+    """Cluster-based validation or repeated CV. Each fold trains a full Transformer."""
     import train_recombination as T
     from sklearn.cluster import MiniBatchKMeans
     from common import to_tensor_input, transformer_proba
@@ -168,7 +170,7 @@ def recombination(target, mode, limit, data):
         sys.exit("Only --mode group and --mode repeated are defined for the recombination module.")
     X, y = xy("recombination", target, load_data("recombination", data))
     y = y.astype(np.int64)
-    order = np.concatenate([np.arange(617623, len(y)), np.arange(617623)])  # original train-then-test order
+    order = np.concatenate([np.arange(617623, len(y)), np.arange(617623)])  # train-then-test order
     X, y = X[order], y[order]
     if mode == "group":
         Z = StandardScaler().fit_transform(X)

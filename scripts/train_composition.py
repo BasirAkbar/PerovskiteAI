@@ -1,7 +1,7 @@
-"""Training code for the composition discovery models (leakage-safe pipeline behind Table S7).
+"""Training code for the composition discovery models.
 
-Split: 15% test, seed 42. Hyperparameters are tuned by 3-fold grid search on the training split.
-By default the selected model family is refitted; --search repeats the full selection.
+Split: random 85/15, seed 42. Hyperparameters are tuned by 3-fold grid search on the training split.
+By default the preset model family is fitted; --search repeats the full selection.
 
 Usage: python scripts/train_composition.py [--target NAME] [--search]
 """

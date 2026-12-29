@@ -1,7 +1,7 @@
-"""Training code for the HTM structure models (leakage-safe pipeline behind Table S7).
+"""Training code for the HTM structure models.
 
 Split: GroupShuffleSplit by canonical SMILES, 15% test, seed 42. Hyperparameters are tuned by
-3-fold grid search on the training split. By default the selected model family is refitted;
+3-fold grid search on the training split. By default the preset model family is fitted;
 --search repeats the full selection.
 
 Usage: python scripts/train_htm.py [--target NAME] [--search]

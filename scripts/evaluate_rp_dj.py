@@ -1,7 +1,7 @@
 """Hold-out test metrics for an RP/DJ classifier (0 = RP, 1 = DJ; DJ is the positive class).
 
-No RP/DJ model or split is shipped in this release. To score a model you trained, pass
---model-file and the --seed used by train_rp_dj.py.
+No split file is provided for RP/DJ; train_rp_dj.py creates a stratified 80/20 split (seed 42).
+To score a model you trained, pass --model-file and the --seed used by train_rp_dj.py.
 """
 import argparse
 import sys

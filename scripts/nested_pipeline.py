@@ -1,4 +1,4 @@
-"""Leakage-safe nested cross-validation pipeline for the composition and HTM modules.
+"""Nested cross-validation pipeline for the composition and HTM modules.
 
 Outer loop: RepeatedKFold (5 folds x 3 repeats, seed 42) on the training split.
 Inner loop: GridSearchCV (3 folds, seed 42) scoring RMSE. Imputation, variance filtering,
@@ -29,10 +29,26 @@ from common import OUTPUT_DIR, REGISTRY, groups, load_data, regression_metrics, 
 warnings.filterwarnings("ignore")
 SEED = 42
 
+# Model family used for each target: (kind, [(representation, estimator), ...]).
+MODELS = {
+    "composition": {
+        "bandgap": ("Stacking", [("composition_physics", "ElasticNet"), ("composition_physics", "XGBoost"), ("composition_physics", "Lasso")]),
+        "voc": ("single", [("composition_deltas_physics_magpie", "SVR")]),
+        "jsc": ("Stacking", [("composition_deltas_physics", "GradientBoosting"), ("composition_deltas_physics", "KernelRidge"), ("composition_deltas_physics", "CatBoost")]),
+    },
+    "htm": {
+        "homo": ("Voting", [("maccs", "SVR"), ("rdkit_topological", "SVR"), ("rdkit_2d", "SVR")]),
+        "lumo": ("single", [("rdkit_2d_plus_morgan", "XGBoost")]),
+        "voc": ("Voting", [("rdkit_topological", "CatBoost"), ("rdkit_topological", "XGBoost"), ("rdkit_topological", "RandomForest")]),
+        "jsc": ("Voting", [("rdkit_topological", "TanimotoKernelRidge"), ("morgan_ecfp4_counts", "TanimotoKernelRidge"), ("morgan_ecfp4_counts", "CatBoost")]),
+        "ff": ("Voting", [("maccs", "RandomForest"), ("maccs", "TanimotoKernelRidge"), ("rdkit_2d", "GaussianProcess")]),
+        "pce": ("Voting", [("rdkit_topological", "TanimotoKernelRidge"), ("morgan_ecfp4_counts", "TanimotoKernelRidge"), ("maccs", "TanimotoKernelRidge")]),
+    },
+}
+
 COMP_FRACTIONS = ["MA", "FA", "Cs", "Pb", "Sn", "Br", "Cl", "I"]
 
-# Shannon radii in angstrom. MA and FA are effective cation radii commonly
-# used for halide-perovskite tolerance factors, not elemental Shannon radii.
+# Ionic radii in angstrom. MA and FA use effective cation radii.
 RADII = {
     "MA": 2.17,
     "FA": 2.53,
@@ -43,8 +59,7 @@ RADII = {
     "Br": 1.96,
     "Cl": 1.81,
 }
-# Pauling electronegativities. MA and FA have no unique Pauling value;
-# 2.20 is used as an approximate organic-cation value and is recorded in the report.
+# Electronegativities. MA and FA use an approximate value of 2.20.
 EN = {
     "MA": 2.20,
     "FA": 2.20,
@@ -321,11 +336,11 @@ class TanimotoKernelRidge(BaseEstimator, RegressorMixin):
 def tanimoto_kernel(X, Y):
     X = np.asarray(X, dtype=float)
     Y = np.asarray(Y, dtype=float)
-    intersection = X @ Y.T
+    overlap = X @ Y.T
     x_norm = np.sum(X * X, axis=1)[:, None]
     y_norm = np.sum(Y * Y, axis=1)[None, :]
-    denom = x_norm + y_norm - intersection
-    return np.divide(intersection, denom, out=np.zeros_like(intersection), where=denom > 0)
+    denom = x_norm + y_norm - overlap
+    return np.divide(overlap, denom, out=np.zeros_like(overlap), where=denom > 0)
 
 
 def fit_search(X, y, model_name, estimator, select_k: bool):
@@ -442,22 +457,22 @@ def prepare(module, target):
 
 
 def fit_predict(module, target, train, y, test):
-    cfg = spec(module, target)["nested"]
-    members = [(r, m, train[r], train[r].shape[1] > 40 and m != "TanimotoKernelRidge") for r, m in cfg["members"]]
-    if cfg["kind"] == "single":
+    kind, chosen = MODELS[module][target]
+    members = [(r, m, train[r], train[r].shape[1] > 40 and m != "TanimotoKernelRidge") for r, m in chosen]
+    if kind == "single":
         r, m, X, sel = members[0]
         fitted, _ = fit_member(X, y, m, sel)
+        fitted.representation_ = r
         return np.asarray(fitted.predict(test[r]), dtype=float), fitted
-    model = RepresentationEnsemble(cfg["kind"]).fit_from_matrices([x[2] for x in members], y, members)
+    model = RepresentationEnsemble(kind).fit_from_matrices([x[2] for x in members], y, members)
     return model.predict(test), model
 
 
-def predict_saved(module, target, model, test):
+def predict_saved(model, test):
     """Score a model saved by train_<module>.py."""
     if hasattr(model, "member_specs"):
         return model.predict(test)
-    rep = spec(module, target)["nested"]["members"][0][0]
-    return np.asarray(model.predict(test[rep]), dtype=float)
+    return np.asarray(model.predict(test[model.representation_]), dtype=float)
 
 
 def outer_folds(n):
@@ -483,11 +498,10 @@ def select_model(module, target, reps, y):
     folds, scores = outer_folds(len(y)), []
 
     def score(kind, members):
-        cfg = spec(module, target)
-        saved, cfg["nested"] = cfg["nested"], {"kind": kind, "members": members}
+        saved, MODELS[module][target] = MODELS[module][target], (kind, members)
         print(f"{kind}: {members}", flush=True)
         rows = cross_validate(module, target, reps, y, folds)
-        cfg["nested"] = saved
+        MODELS[module][target] = saved
         return np.mean([r["RMSE"] for r in rows]), np.mean([r["MAE"] for r in rows])
 
     for r in names:
@@ -495,16 +509,16 @@ def select_model(module, target, reps, y):
         if r in ("morgan_ecfp4_counts", "rdkit_topological", "maccs"):
             models.append("TanimotoKernelRidge")
         for m in models:
-            scores.append((*score("single", [[r, m]]), [r, m]))
+            scores.append((*score("single", [(r, m)]), (r, m)))
     scores.sort(key=lambda s: s[:2])
     top = [s[2] for s in scores[:3]]
-    best = (scores[0][0], {"kind": "single", "members": top[:1]})
+    best = (scores[0][0], ("single", top[:1]))
     for kind in (["Stacking", "Voting"] if module == "htm" else ["Stacking"]):
         rmse, _ = score(kind, top)
         if rmse < best[0]:
-            best = (rmse, {"kind": kind, "members": top})
+            best = (rmse, (kind, top))
     print("Selected:", best[1])
-    spec(module, target)["nested"] = best[1]
+    MODELS[module][target] = best[1]
 
 
 def run(module):

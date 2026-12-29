@@ -14,6 +14,10 @@ warnings.filterwarnings("ignore")
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = json.loads((ROOT / "scripts" / "model_registry.json").read_text(encoding="utf-8"))
 OUTPUT_DIR = ROOT / "outputs"
+DATA_URLS = {"recombination": "https://gitlabnsclbio.jbnu.ac.kr/perovskiteai/static/Recombination_losses.csv"}
+# Models trained on standardized inputs.
+SCALED = {("sofc", "formation_energy"), ("lead_free", "bandgap"), ("lead_free", "formation_energy"),
+          ("pce", "pce"), ("pce", "bandgap")}
 
 
 def spec(module, target):
@@ -31,7 +35,7 @@ def data_path(module):
 def load_data(module, path=None):
     path = Path(path) if path else data_path(module)
     if not path.exists():
-        url = REGISTRY[module].get("data_url")
+        url = DATA_URLS.get(module)
         if url:
             sys.exit(f"Dataset not found: {path}\nDownload it from {url}\n"
                      f"and save it as {data_path(module).relative_to(ROOT).as_posix()} or pass --data PATH.")
@@ -72,11 +76,8 @@ def load_model(module, target, model_file=None):
         path = Path(model_file)
     elif "model" in e:
         path = ROOT / e["model"]
-    elif "external_model" in e:
-        sys.exit(f"{module}/{target} is hosted outside this repository. Download {e['external_model']} "
-                 f"and pass --model-file PATH.")
     else:
-        sys.exit(f"{module}/{target} is not included in this release (see README).")
+        sys.exit(f"{module}/{target} is not included in this release.")
     if module == "recombination":
         model = load_transformer(path)
     else:
@@ -143,7 +144,7 @@ def run_evaluation(module):
     targets = REGISTRY[module]["targets"]
     ap = argparse.ArgumentParser(description=f"Hold-out test metrics for the {module} module.")
     ap.add_argument("--target", choices=list(targets), help="default: every included model")
-    ap.add_argument("--model-file", help="path to an externally hosted model file (requires --target)")
+    ap.add_argument("--model-file", help="path to a model file to score (requires --target)")
     a = ap.parse_args()
     if a.model_file and not a.target:
         ap.error("--model-file requires --target")
@@ -157,17 +158,16 @@ def run_evaluation(module):
         if module in ("composition", "htm"):
             from nested_pipeline import predict_saved, prepare
             _, _, test, y_test, _ = prepare(module, t)
-            show(f"{module}/{t} (n_test={len(y_test)})", regression_metrics(y_test, predict_saved(module, t, model, test)))
+            show(f"{module}/{t} (n_test={len(y_test)})", regression_metrics(y_test, predict_saved(model, test)))
             continue
         X, y = xy(module, t, df)
         te = split_indices(module, t, "test")
         m = regression_metrics(y[te], predict_values(module, model, scaler, X[te]))
         show(f"{module}/{t} (n_test={len(te)})", m)
-        print(f"  manuscript Table 3 R2={spec(module, t)['manuscript'][0]}")
 
 
 def run_training(module, build):
-    """Fit the fixed-hyperparameter estimator on the saved split and report test metrics."""
+    """Fit the estimator on the saved split and print test metrics."""
     import joblib
     from sklearn.preprocessing import StandardScaler
     targets = list(REGISTRY[module]["targets"])
@@ -182,7 +182,7 @@ def run_training(module, build):
         X, y = xy(module, t, df)
         tr, te = split_indices(module, t, "train", "validation"), split_indices(module, t, "test")
         scaler = None
-        if spec(module, t)["scale"]:
+        if (module, t) in SCALED:
             scaler = StandardScaler().fit(X[tr])
             joblib.dump(scaler, out / f"{t}_scaler.pkl")
         model = build(t)

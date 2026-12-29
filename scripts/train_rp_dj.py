@@ -3,9 +3,7 @@
 Protocol: 80% training / 20% test; 10-fold stratified cross-validation inside the training
 part; the final model is fitted on the training part and scored once on the test part.
 
-The seed of the original partition could not be recovered, so the default split
-(stratified, seed 42) is a new partition and will not reproduce Table 4 exactly.
-The original code left the random forest and LightGBM unseeded; both are fixed to 42 here.
+No split file is provided for RP/DJ; train_rp_dj.py creates a stratified 80/20 split (seed 42).
 
 Usage: python scripts/train_rp_dj.py [--seed 42] [--no-cv]
 """
