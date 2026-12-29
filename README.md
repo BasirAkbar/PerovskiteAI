@@ -62,7 +62,7 @@ PerovskiteAI/
   `data/recombination/recombination_v1.0.csv`, or pass `--data PATH`.
 =======
 
-| Module | Folder | Records  | Preprocessed Dataset(after cleaning) |
+| Module | Folder | Records collected | Records after preprocessing |
 |---|---|---:|---:|
 | Recombination losses | `recombination` | 2,470,491 | 2,470,491 |
 | SOFC cathode | `sofc` | 2,145 | 2,145 |
