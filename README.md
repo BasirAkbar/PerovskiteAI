@@ -34,23 +34,21 @@ PerovskiteAI/
 
 | Module | Folder | Records | 
 |---|---|---:|---|
-| Recombination losses | `recombination` | 2,470,491 
-| SOFC cathode | `sofc` | 2,145 
-| Lead-free double perovskite | `lead_free` | 540 
-| PCE prediction | `pce` | 1,868 
-| Composition discovery | `composition` | 248 
-| HTM structure | `htm` | 360 (HOMO 332, LUMO 300) 
-| Hysteresis | `hysteresis` | 1,215 
-| Crystal structure | `crystal_structure` | 122 
-| 2D layered (RP/DJ) | `rp_dj` | 264 (104 RP, 160 DJ) 
-| Low-lead Zn | `low_lead_zn` | 2,500 
+| Recombination losses | `recombination` | 2,470,491 | 
+| SOFC cathode | `sofc` | 2,145 | 
+| Lead-free double perovskite | `lead_free` | 540 |
+| PCE prediction | `pce` | 1,868 |
+| Composition discovery | `composition` | 248 |
+| HTM structure | `htm` | 360 (HOMO 332, LUMO 300) |
+| Hysteresis | `hysteresis` | 1,215 |
+| Crystal structure | `crystal_structure` | 122 |
+| 2D layered (RP/DJ) | `rp_dj` | 264 (104 RP, 160 DJ) |
+| Low-lead Zn | `low_lead_zn` | 2,500 |
 
 - The recombination dataset exceeds 100 MB even when compressed losslessly. Download it from
   https://gitlabnsclbio.jbnu.ac.kr/perovskiteai/static/Recombination_losses.csv and save it as
   `data/recombination/recombination_v1.0.csv`, or pass `--data PATH`. Labels: 0 = band-to-band,
   1 = grain boundaries, 2 = interface. The 18 model inputs 
-- RP/DJ label coding: **0 = RP** (RP, nRP), **1 = DJ** (DJ, nDJ), in column `label`. The source column `Type` uses 1 and 2.
-- The composition dataset uses the corrected column labels (bandgap, ΔHOMO, ΔLUMO) 
 - The lead-free dataset holds the 116 descriptors used by the models.
 
 ## Data partitions
