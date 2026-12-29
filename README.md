@@ -61,7 +61,6 @@ PerovskiteAI/
   https://gitlabnsclbio.jbnu.ac.kr/perovskiteai/static/Recombination_losses.csv and save it as
   `data/recombination/recombination_v1.0.csv`, or pass `--data PATH`.
 =======
-
 | Module | Folder | Records collected | Records after preprocessing |
 |---|---|---:|---:|
 | Recombination losses | `recombination` | 2,470,491 | 2,470,491 |
