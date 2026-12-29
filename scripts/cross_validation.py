@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 """Cross-validation and prediction-interval coverage.
 
   --mode repeated   5-fold CV repeated 5 times (seeds 42-46); stratified for classification
@@ -14,9 +13,6 @@ Examples:
   python scripts/cross_validation.py --module crystal_structure --target lattice_constant --mode repeated
   python scripts/cross_validation.py --module composition --target bandgap --mode nested
 """
-=======
-
->>>>>>> e389dc732c15cd640aeb0c1a80ef17efbdab41d9
 import argparse
 import importlib
 import sys
