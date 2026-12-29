@@ -1,18 +1,4 @@
-"""Cross-validation and prediction-interval coverage (Tables S7 and S8).
 
-  --mode repeated   5-fold CV repeated 5 times (seeds 42-46); stratified for classification
-  --mode group      group-based CV using the `group` column of the split file
-  --mode nested     nested CV (inner 3-fold search). For composition and HTM this is the
-                    Table S7 protocol (5 folds x 3 repeats on the training split)
-  --mode coverage   fraction of hold-out test samples within +/- 2 x test RMSE
-
-Preprocessing is fitted inside each training fold. SD is the sample SD over folds.
-Folds with undefined R2 (one test sample or constant target) are left out of the R2 summary.
-
-Examples:
-  python scripts/cross_validation.py --module crystal_structure --target lattice_constant --mode repeated
-  python scripts/cross_validation.py --module composition --target bandgap --mode nested
-"""
 import argparse
 import importlib
 import sys
