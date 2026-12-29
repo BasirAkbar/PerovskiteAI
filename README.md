@@ -12,7 +12,6 @@ https://gitlabnsclbio.jbnu.ac.kr/perovskiteai/database/ (free, no registration)
 ```
 PerovskiteAI/
 ├── README.md
-├── LICENSE
 ├── requirements.txt              main environment (Python 3.12)
 ├── requirements_rp_dj.txt        legacy environment for the original RP/DJ pickle (Python 3.10)
 ├── data/<module>/<module>_v1.0.csv
@@ -26,7 +25,7 @@ PerovskiteAI/
 │   ├── common.py, nested_pipeline.py    shared code
 │   └── model_registry.json              inputs, units and test metrics of each model
 ├── examples/                     one real test-set row per included model
-└── checksums.txt                 SHA-256 of every file in data/, splits/ and models/
+
 ```
 
 ## Data
@@ -119,7 +118,7 @@ python scripts/predict.py --module recombination --target recombination_type --s
 - SOFC and lead-free: a single `formula` column is also accepted and converted to descriptors.
 - PCE: categorical inputs accept integer codes or category names from `models/pce/pce_label_encoder.json`.
 
-These models remain available through the [web server](https://gitlabnsclbio.jbnu.ac.kr/perovskiteai/database/).
+These models remain available through the [web server](https://gitlabnsclbio.jbnu.ac.kr/perovskiteai/).
 
 ## Contact
 
