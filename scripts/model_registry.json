@@ -1,0 +1,1143 @@
+{
+ "sofc": {
+  "features": [
+   "magpie_MagpieData minimum Number",
+   "magpie_MagpieData maximum Number",
+   "magpie_MagpieData range Number",
+   "magpie_MagpieData mean Number",
+   "magpie_MagpieData avg_dev Number",
+   "magpie_MagpieData mode Number",
+   "magpie_MagpieData minimum MendeleevNumber",
+   "magpie_MagpieData maximum MendeleevNumber",
+   "magpie_MagpieData range MendeleevNumber",
+   "magpie_MagpieData mean MendeleevNumber",
+   "magpie_MagpieData avg_dev MendeleevNumber",
+   "magpie_MagpieData mode MendeleevNumber",
+   "magpie_MagpieData minimum AtomicWeight",
+   "magpie_MagpieData maximum AtomicWeight",
+   "magpie_MagpieData range AtomicWeight",
+   "magpie_MagpieData mean AtomicWeight",
+   "magpie_MagpieData avg_dev AtomicWeight",
+   "magpie_MagpieData mode AtomicWeight",
+   "magpie_MagpieData minimum MeltingT",
+   "magpie_MagpieData maximum MeltingT",
+   "magpie_MagpieData range MeltingT",
+   "magpie_MagpieData mean MeltingT",
+   "magpie_MagpieData avg_dev MeltingT",
+   "magpie_MagpieData mode MeltingT",
+   "magpie_MagpieData minimum Column",
+   "magpie_MagpieData maximum Column",
+   "magpie_MagpieData range Column",
+   "magpie_MagpieData mean Column",
+   "magpie_MagpieData avg_dev Column",
+   "magpie_MagpieData mode Column",
+   "magpie_MagpieData minimum Row",
+   "magpie_MagpieData maximum Row",
+   "magpie_MagpieData range Row",
+   "magpie_MagpieData mean Row",
+   "magpie_MagpieData avg_dev Row",
+   "magpie_MagpieData mode Row",
+   "magpie_MagpieData minimum CovalentRadius",
+   "magpie_MagpieData maximum CovalentRadius",
+   "magpie_MagpieData range CovalentRadius",
+   "magpie_MagpieData mean CovalentRadius",
+   "magpie_MagpieData avg_dev CovalentRadius",
+   "magpie_MagpieData mode CovalentRadius",
+   "magpie_MagpieData minimum Electronegativity",
+   "magpie_MagpieData maximum Electronegativity",
+   "magpie_MagpieData range Electronegativity",
+   "magpie_MagpieData mean Electronegativity",
+   "magpie_MagpieData avg_dev Electronegativity",
+   "magpie_MagpieData mode Electronegativity",
+   "magpie_MagpieData minimum NsValence",
+   "magpie_MagpieData maximum NsValence",
+   "magpie_MagpieData range NsValence",
+   "magpie_MagpieData mean NsValence",
+   "magpie_MagpieData avg_dev NsValence",
+   "magpie_MagpieData mode NsValence",
+   "magpie_MagpieData minimum NpValence",
+   "magpie_MagpieData maximum NpValence",
+   "magpie_MagpieData range NpValence",
+   "magpie_MagpieData mean NpValence",
+   "magpie_MagpieData avg_dev NpValence",
+   "magpie_MagpieData mode NpValence",
+   "magpie_MagpieData minimum NdValence",
+   "magpie_MagpieData maximum NdValence",
+   "magpie_MagpieData range NdValence",
+   "magpie_MagpieData mean NdValence",
+   "magpie_MagpieData avg_dev NdValence",
+   "magpie_MagpieData mode NdValence",
+   "magpie_MagpieData minimum NfValence",
+   "magpie_MagpieData maximum NfValence",
+   "magpie_MagpieData range NfValence",
+   "magpie_MagpieData mean NfValence",
+   "magpie_MagpieData avg_dev NfValence",
+   "magpie_MagpieData mode NfValence",
+   "magpie_MagpieData minimum NValence",
+   "magpie_MagpieData maximum NValence",
+   "magpie_MagpieData range NValence",
+   "magpie_MagpieData mean NValence",
+   "magpie_MagpieData avg_dev NValence",
+   "magpie_MagpieData mode NValence",
+   "magpie_MagpieData minimum NsUnfilled",
+   "magpie_MagpieData maximum NsUnfilled",
+   "magpie_MagpieData range NsUnfilled",
+   "magpie_MagpieData mean NsUnfilled",
+   "magpie_MagpieData avg_dev NsUnfilled",
+   "magpie_MagpieData mode NsUnfilled",
+   "magpie_MagpieData minimum NpUnfilled",
+   "magpie_MagpieData maximum NpUnfilled",
+   "magpie_MagpieData range NpUnfilled",
+   "magpie_MagpieData mean NpUnfilled",
+   "magpie_MagpieData avg_dev NpUnfilled",
+   "magpie_MagpieData mode NpUnfilled",
+   "magpie_MagpieData minimum NdUnfilled",
+   "magpie_MagpieData maximum NdUnfilled",
+   "magpie_MagpieData range NdUnfilled",
+   "magpie_MagpieData mean NdUnfilled",
+   "magpie_MagpieData avg_dev NdUnfilled",
+   "magpie_MagpieData mode NdUnfilled",
+   "magpie_MagpieData minimum NfUnfilled",
+   "magpie_MagpieData maximum NfUnfilled",
+   "magpie_MagpieData range NfUnfilled",
+   "magpie_MagpieData mean NfUnfilled",
+   "magpie_MagpieData avg_dev NfUnfilled",
+   "magpie_MagpieData mode NfUnfilled",
+   "magpie_MagpieData minimum NUnfilled",
+   "magpie_MagpieData maximum NUnfilled",
+   "magpie_MagpieData range NUnfilled",
+   "magpie_MagpieData mean NUnfilled",
+   "magpie_MagpieData avg_dev NUnfilled",
+   "magpie_MagpieData mode NUnfilled",
+   "magpie_MagpieData minimum GSvolume_pa",
+   "magpie_MagpieData maximum GSvolume_pa",
+   "magpie_MagpieData range GSvolume_pa",
+   "magpie_MagpieData mean GSvolume_pa",
+   "magpie_MagpieData avg_dev GSvolume_pa",
+   "magpie_MagpieData mode GSvolume_pa",
+   "magpie_MagpieData minimum GSbandgap",
+   "magpie_MagpieData maximum GSbandgap",
+   "magpie_MagpieData range GSbandgap",
+   "magpie_MagpieData mean GSbandgap",
+   "magpie_MagpieData avg_dev GSbandgap",
+   "magpie_MagpieData mode GSbandgap",
+   "magpie_MagpieData minimum GSmagmom",
+   "magpie_MagpieData maximum GSmagmom",
+   "magpie_MagpieData range GSmagmom",
+   "magpie_MagpieData mean GSmagmom",
+   "magpie_MagpieData avg_dev GSmagmom",
+   "magpie_MagpieData mode GSmagmom",
+   "magpie_MagpieData minimum SpaceGroupNumber",
+   "magpie_MagpieData maximum SpaceGroupNumber",
+   "magpie_MagpieData range SpaceGroupNumber",
+   "magpie_MagpieData mean SpaceGroupNumber",
+   "magpie_MagpieData avg_dev SpaceGroupNumber",
+   "magpie_MagpieData mode SpaceGroupNumber",
+   "stoich_0-norm",
+   "stoich_2-norm",
+   "stoich_3-norm",
+   "stoich_5-norm",
+   "stoich_7-norm",
+   "stoich_10-norm",
+   "valence_avg s valence electrons",
+   "valence_avg p valence electrons",
+   "valence_avg d valence electrons",
+   "valence_avg f valence electrons",
+   "valence_frac s valence electrons",
+   "valence_frac p valence electrons",
+   "valence_frac d valence electrons",
+   "valence_frac f valence electrons",
+   "fraction_H",
+   "fraction_He",
+   "fraction_Li",
+   "fraction_Be",
+   "fraction_B",
+   "fraction_C",
+   "fraction_N",
+   "fraction_O",
+   "fraction_F",
+   "fraction_Ne",
+   "fraction_Na",
+   "fraction_Mg",
+   "fraction_Al",
+   "fraction_Si",
+   "fraction_P",
+   "fraction_S",
+   "fraction_Cl",
+   "fraction_Ar",
+   "fraction_K",
+   "fraction_Ca",
+   "fraction_Sc",
+   "fraction_Ti",
+   "fraction_V",
+   "fraction_Cr",
+   "fraction_Mn",
+   "fraction_Fe",
+   "fraction_Co",
+   "fraction_Ni",
+   "fraction_Cu",
+   "fraction_Zn",
+   "fraction_Ga",
+   "fraction_Ge",
+   "fraction_As",
+   "fraction_Se",
+   "fraction_Br",
+   "fraction_Kr",
+   "fraction_Rb",
+   "fraction_Sr",
+   "fraction_Y",
+   "fraction_Zr",
+   "fraction_Nb",
+   "fraction_Mo",
+   "fraction_Tc",
+   "fraction_Ru",
+   "fraction_Rh",
+   "fraction_Pd",
+   "fraction_Ag",
+   "fraction_Cd",
+   "fraction_In",
+   "fraction_Sn",
+   "fraction_Sb",
+   "fraction_Te",
+   "fraction_I",
+   "fraction_Xe",
+   "fraction_Cs",
+   "fraction_Ba",
+   "fraction_La",
+   "fraction_Ce",
+   "fraction_Pr",
+   "fraction_Nd",
+   "fraction_Pm",
+   "fraction_Sm",
+   "fraction_Eu",
+   "fraction_Gd",
+   "fraction_Tb",
+   "fraction_Dy",
+   "fraction_Ho",
+   "fraction_Er",
+   "fraction_Tm",
+   "fraction_Yb",
+   "fraction_Lu",
+   "fraction_Hf",
+   "fraction_Ta",
+   "fraction_W",
+   "fraction_Re",
+   "fraction_Os",
+   "fraction_Ir",
+   "fraction_Pt",
+   "fraction_Au",
+   "fraction_Hg",
+   "fraction_Tl",
+   "fraction_Pb",
+   "fraction_Bi",
+   "fraction_Po",
+   "fraction_At",
+   "fraction_Rn",
+   "fraction_Fr",
+   "fraction_Ra",
+   "fraction_Ac",
+   "fraction_Th",
+   "fraction_Pa",
+   "fraction_U",
+   "fraction_Np",
+   "fraction_Pu",
+   "fraction_Am",
+   "fraction_Cm",
+   "fraction_Bk",
+   "fraction_Cf",
+   "fraction_Es",
+   "fraction_Fm",
+   "fraction_Md",
+   "fraction_No",
+   "fraction_Lr",
+   "fraction_Rf",
+   "fraction_Db",
+   "fraction_Sg",
+   "fraction_Bh",
+   "fraction_Hs",
+   "fraction_Mt",
+   "fraction_Ds",
+   "fraction_Rg",
+   "fraction_Cn",
+   "fraction_Nh",
+   "fraction_Fl",
+   "fraction_Mc",
+   "fraction_Lv",
+   "fraction_Ts",
+   "fraction_Og",
+   "band_band center"
+  ],
+  "targets": {
+   "bandgap": {
+    "column": "Bandgap (eV)",
+    "unit": "eV",
+    "algorithm": "Extra Trees",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "leave_one_element_out",
+    "manuscript": [
+     0.96,
+     0.06,
+     0.15
+    ],
+    "test": {
+     "R2": 0.9673556861845662,
+     "MAE": 0.061866481718702834,
+     "RMSE": 0.159877713341181
+    },
+    "model": "models/sofc/bandgap.pkl"
+   },
+   "charge_transfer_gap": {
+    "column": "Charge transfer gap (eV)",
+    "unit": "eV",
+    "algorithm": "Extra Trees",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "leave_one_element_out",
+    "manuscript": [
+     0.87,
+     0.19,
+     0.39
+    ],
+    "test": {
+     "R2": 0.872289641859389,
+     "MAE": 0.19505671766227584,
+     "RMSE": 0.3949990058362946
+    },
+    "model": "models/sofc/charge_transfer_gap.pkl"
+   },
+   "energy_above_hull": {
+    "column": "Energy above convex hull (meV/atom)",
+    "unit": "meV/atom",
+    "algorithm": "Stacking",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "leave_one_element_out",
+    "manuscript": [
+     0.79,
+     0.19,
+     0.48
+    ],
+    "test": {
+     "R2": 0.7983606206623881,
+     "MAE": 19.50090205326313,
+     "RMSE": 48.750362386888874
+    },
+    "model": "models/sofc/energy_above_hull.pkl"
+   },
+   "formation_energy": {
+    "column": "Formation energy (eV/atom)",
+    "unit": "eV/atom",
+    "algorithm": "SVR",
+    "scale": true,
+    "cv_scale": true,
+    "group_mode": "leave_one_element_out",
+    "manuscript": [
+     0.97,
+     0.02,
+     0.09
+    ],
+    "test": {
+     "R2": 0.9719008293675812,
+     "MAE": 0.028588127217288848,
+     "RMSE": 0.0978871833985136
+    },
+    "model": "models/sofc/formation_energy.pkl",
+    "scaler": "models/sofc/formation_energy_scaler.pkl"
+   },
+   "o_p_band_center": {
+    "column": "O p-band center (eV)",
+    "unit": "eV",
+    "algorithm": "Stacking",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "leave_one_element_out",
+    "manuscript": [
+     0.95,
+     0.1,
+     0.18
+    ],
+    "test": {
+     "R2": 0.9572654474719811,
+     "MAE": 0.10628962185736571,
+     "RMSE": 0.18704437956032668
+    },
+    "external_model": "https://gitlabnsclbio.jbnu.ac.kr/perovskiteai/static/Op_band_centre_best.pkl"
+   }
+  }
+ },
+ "lead_free": {
+  "features": [
+   "magpie_MagpieData minimum Number",
+   "magpie_MagpieData maximum Number",
+   "magpie_MagpieData range Number",
+   "magpie_MagpieData mean Number",
+   "magpie_MagpieData avg_dev Number",
+   "magpie_MagpieData mode Number",
+   "magpie_MagpieData minimum MendeleevNumber",
+   "magpie_MagpieData maximum MendeleevNumber",
+   "magpie_MagpieData range MendeleevNumber",
+   "magpie_MagpieData mean MendeleevNumber",
+   "magpie_MagpieData avg_dev MendeleevNumber",
+   "magpie_MagpieData mode MendeleevNumber",
+   "magpie_MagpieData minimum AtomicWeight",
+   "magpie_MagpieData maximum AtomicWeight",
+   "magpie_MagpieData range AtomicWeight",
+   "magpie_MagpieData mean AtomicWeight",
+   "magpie_MagpieData avg_dev AtomicWeight",
+   "magpie_MagpieData mode AtomicWeight",
+   "magpie_MagpieData minimum MeltingT",
+   "magpie_MagpieData maximum MeltingT",
+   "magpie_MagpieData range MeltingT",
+   "magpie_MagpieData mean MeltingT",
+   "magpie_MagpieData avg_dev MeltingT",
+   "magpie_MagpieData mode MeltingT",
+   "magpie_MagpieData mean Column",
+   "magpie_MagpieData avg_dev Column",
+   "magpie_MagpieData minimum Row",
+   "magpie_MagpieData maximum Row",
+   "magpie_MagpieData range Row",
+   "magpie_MagpieData mean Row",
+   "magpie_MagpieData avg_dev Row",
+   "magpie_MagpieData mode Row",
+   "magpie_MagpieData minimum CovalentRadius",
+   "magpie_MagpieData maximum CovalentRadius",
+   "magpie_MagpieData range CovalentRadius",
+   "magpie_MagpieData mean CovalentRadius",
+   "magpie_MagpieData avg_dev CovalentRadius",
+   "magpie_MagpieData mode CovalentRadius",
+   "magpie_MagpieData minimum Electronegativity",
+   "magpie_MagpieData maximum Electronegativity",
+   "magpie_MagpieData range Electronegativity",
+   "magpie_MagpieData mean Electronegativity",
+   "magpie_MagpieData avg_dev Electronegativity",
+   "magpie_MagpieData mode Electronegativity",
+   "magpie_MagpieData mean NsValence",
+   "magpie_MagpieData avg_dev NsValence",
+   "magpie_MagpieData mean NpValence",
+   "magpie_MagpieData avg_dev NpValence",
+   "magpie_MagpieData mean NdValence",
+   "magpie_MagpieData avg_dev NdValence",
+   "magpie_MagpieData mode NdValence",
+   "magpie_MagpieData maximum NfValence",
+   "magpie_MagpieData range NfValence",
+   "magpie_MagpieData mean NfValence",
+   "magpie_MagpieData avg_dev NfValence",
+   "magpie_MagpieData maximum NValence",
+   "magpie_MagpieData range NValence",
+   "magpie_MagpieData mean NValence",
+   "magpie_MagpieData avg_dev NValence",
+   "magpie_MagpieData mode NValence",
+   "magpie_MagpieData mean NsUnfilled",
+   "magpie_MagpieData avg_dev NsUnfilled",
+   "magpie_MagpieData maximum NpUnfilled",
+   "magpie_MagpieData range NpUnfilled",
+   "magpie_MagpieData mean NpUnfilled",
+   "magpie_MagpieData avg_dev NpUnfilled",
+   "magpie_MagpieData maximum NUnfilled",
+   "magpie_MagpieData range NUnfilled",
+   "magpie_MagpieData mean NUnfilled",
+   "magpie_MagpieData avg_dev NUnfilled",
+   "magpie_MagpieData minimum GSvolume_pa",
+   "magpie_MagpieData maximum GSvolume_pa",
+   "magpie_MagpieData range GSvolume_pa",
+   "magpie_MagpieData mean GSvolume_pa",
+   "magpie_MagpieData avg_dev GSvolume_pa",
+   "magpie_MagpieData mode GSvolume_pa",
+   "magpie_MagpieData maximum GSbandgap",
+   "magpie_MagpieData range GSbandgap",
+   "magpie_MagpieData mean GSbandgap",
+   "magpie_MagpieData avg_dev GSbandgap",
+   "magpie_MagpieData mode GSbandgap",
+   "magpie_MagpieData minimum SpaceGroupNumber",
+   "magpie_MagpieData range SpaceGroupNumber",
+   "magpie_MagpieData mean SpaceGroupNumber",
+   "magpie_MagpieData avg_dev SpaceGroupNumber",
+   "stoich_0-norm",
+   "stoich_2-norm",
+   "stoich_3-norm",
+   "stoich_5-norm",
+   "stoich_7-norm",
+   "stoich_10-norm",
+   "valence_avg s valence electrons",
+   "valence_avg p valence electrons",
+   "valence_avg d valence electrons",
+   "valence_avg f valence electrons",
+   "valence_frac s valence electrons",
+   "valence_frac p valence electrons",
+   "valence_frac d valence electrons",
+   "valence_frac f valence electrons",
+   "fraction_Al",
+   "fraction_Cl",
+   "fraction_K",
+   "fraction_Cu",
+   "fraction_Ga",
+   "fraction_As",
+   "fraction_Br",
+   "fraction_Rb",
+   "fraction_Ag",
+   "fraction_In",
+   "fraction_Sb",
+   "fraction_I",
+   "fraction_Cs",
+   "fraction_Au",
+   "fraction_Tl",
+   "fraction_Bi",
+   "band_band center"
+  ],
+  "targets": {
+   "bandgap": {
+    "column": "bandgap_eV",
+    "unit": "eV",
+    "algorithm": "Stacking",
+    "scale": true,
+    "cv_scale": true,
+    "group_mode": "logo",
+    "manuscript": [
+     0.56,
+     0.4,
+     0.5
+    ],
+    "test": {
+     "R2": 0.5618691386202761,
+     "MAE": 0.4025182752611889,
+     "RMSE": 0.5050857631919202
+    },
+    "model": "models/lead_free/bandgap.pkl",
+    "scaler": "models/lead_free/bandgap_scaler.pkl"
+   },
+   "formation_energy": {
+    "column": "formation_energy_eVatom",
+    "unit": "eV/atom",
+    "algorithm": "Stacking",
+    "scale": true,
+    "cv_scale": true,
+    "group_mode": "logo",
+    "manuscript": [
+     0.95,
+     0.015,
+     0.02
+    ]
+   }
+  }
+ },
+ "pce": {
+  "features": [
+   "ETL",
+   "ETL-2",
+   "Perovskite_deposition_procedure",
+   "Perovskite_deposition_method",
+   "Antisolvent",
+   "Precursor_solution",
+   "HTL",
+   "HTL_additive",
+   "ETL_Passivator",
+   "HTL_Passivator",
+   "Additive",
+   "Use_Cl",
+   "Cs",
+   "MA",
+   "FA",
+   "Rb",
+   "Pb",
+   "Sn",
+   "I",
+   "Br"
+  ],
+  "targets": {
+   "pce": {
+    "column": "PCEbest",
+    "unit": "%",
+    "algorithm": "Random Forest",
+    "scale": true,
+    "cv_scale": true,
+    "group_mode": "group_kfold",
+    "manuscript": [
+     0.74,
+     2.15,
+     2.79
+    ],
+    "test": {
+     "R2": 0.741423520503597,
+     "MAE": 2.1520539609974625,
+     "RMSE": 2.7933778276683885
+    },
+    "model": "models/pce/pce.pkl",
+    "scaler": "models/pce/pce_scaler.pkl",
+    "encoder": "models/pce/pce_label_encoder.json"
+   },
+   "bandgap": {
+    "column": "Bandgap",
+    "unit": "eV",
+    "algorithm": "Gradient Boosting",
+    "scale": true,
+    "cv_scale": true,
+    "group_mode": "group_kfold",
+    "manuscript": [
+     0.958,
+     0.0017,
+     0.004
+    ]
+   }
+  }
+ },
+ "hysteresis": {
+  "features": [
+   "ETL_C60",
+   "ETL_C60 | BCP",
+   "ETL_PAA | PCBM-60 | BCP",
+   "ETL_PCBM-60",
+   "ETL_PCBM-60 | BCP",
+   "ETL_SnO2-c",
+   "ETL_SnO2-np",
+   "ETL_TiO2-c",
+   "ETL_TiO2-c | PCBM-60",
+   "ETL_TiO2-c | TiO2-mp",
+   "HTL_2PACz",
+   "HTL_NiO-c",
+   "HTL_NiO-np | Meo-2PACz",
+   "HTL_PEDOT:PSS",
+   "HTL_PTAA",
+   "HTL_Spiro-MeOTAD",
+   "HTL_Spiro-MeOTAD | PEDOT:PSS",
+   "HTL_none",
+   "PSK_Cs0.05FA0.79MA0.16PbBr0.51I2.49",
+   "PSK_Cs0.05FA0.91MA0.04PbBr0.15I2.85",
+   "PSK_Cs0.08FA0.77MA0.15PbBr0.51I2.49",
+   "PSK_FA0.85MA0.15PbBr0.45I2.55",
+   "PSK_FAPbI3",
+   "PSK_MAPbI",
+   "PSK_MAPbI3",
+   "PSK_component_excess_MAI",
+   "PSK_component_excess_PbI2",
+   "PSK_component_excess_Stoichiometric",
+   "PSK_component_excess_nan",
+   "PSK_additives_Cl",
+   "PSK_additives_Undoped",
+   "PSK_additives_nan",
+   "NIP",
+   "PIN",
+   "scan_speed",
+   "PCE",
+   "Voc",
+   "Jsc",
+   "FF"
+  ],
+  "targets": {
+   "hysteresis_index": {
+    "column": "Hysteresis_index",
+    "unit": "-",
+    "algorithm": "Random Forest",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "group_kfold",
+    "manuscript": [
+     0.61,
+     0.06,
+     0.09
+    ],
+    "test": {
+     "R2": 0.6120663017136436,
+     "MAE": 0.060450673270974885,
+     "RMSE": 0.09042791710462869
+    },
+    "model": "models/hysteresis/hysteresis_index.pkl"
+   }
+  }
+ },
+ "crystal_structure": {
+  "features": [
+   "rA",
+   "rB",
+   "rX",
+   "XA",
+   "XB",
+   "XX",
+   "ZA",
+   "ZB",
+   "ZX",
+   "DA",
+   "DB",
+   "DX"
+  ],
+  "targets": {
+   "lattice_constant": {
+    "column": "Actual_Lattice_constant_A",
+    "unit": "A",
+    "algorithm": "XGBoost",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "group_kfold",
+    "manuscript": [
+     0.96,
+     0.032,
+     0.046
+    ]
+   }
+  }
+ },
+ "low_lead_zn": {
+  "features": [
+   "ETL_Mobility",
+   "ETL_Doping",
+   "HTL_Mobility",
+   "HTL_Doping"
+  ],
+  "targets": {
+   "pce": {
+    "column": "PCE",
+    "unit": "%",
+    "algorithm": "XGBoost",
+    "scale": false,
+    "cv_scale": true,
+    "group_mode": "cluster_pairs",
+    "manuscript": [
+     0.956,
+     0.069,
+     0.1
+    ]
+   },
+   "voc": {
+    "column": "VOC",
+    "unit": "V",
+    "algorithm": "Random Forest",
+    "scale": false,
+    "cv_scale": true,
+    "group_mode": "cluster_pairs",
+    "manuscript": [
+     0.949,
+     0.0015,
+     0.003
+    ]
+   },
+   "jsc": {
+    "column": "JSC",
+    "unit": "mA/cm2",
+    "algorithm": "Random Forest",
+    "scale": false,
+    "cv_scale": true,
+    "group_mode": "cluster_pairs",
+    "manuscript": [
+     0.95,
+     0.004,
+     0.01
+    ]
+   },
+   "ff": {
+    "column": "FF",
+    "unit": "%",
+    "algorithm": "XGBoost",
+    "scale": false,
+    "cv_scale": true,
+    "group_mode": "cluster_pairs",
+    "manuscript": [
+     0.96,
+     0.26,
+     0.43
+    ]
+   }
+  }
+ },
+ "composition": {
+  "features": [],
+  "targets": {
+   "bandgap": {
+    "column": "Bandgap_eV",
+    "unit": "eV",
+    "algorithm": "Stacking",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "group_kfold",
+    "manuscript": [
+     0.6,
+     0.09,
+     0.12
+    ],
+    "nested": {
+     "kind": "Stacking",
+     "members": [
+      [
+       "composition_physics",
+       "ElasticNet"
+      ],
+      [
+       "composition_physics",
+       "XGBoost"
+      ],
+      [
+       "composition_physics",
+       "Lasso"
+      ]
+     ]
+    }
+   },
+   "voc": {
+    "column": "Voc_V",
+    "unit": "V",
+    "algorithm": "SVR",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "group_kfold",
+    "manuscript": [
+     0.72,
+     0.05,
+     0.063
+    ],
+    "nested": {
+     "kind": "single",
+     "members": [
+      [
+       "composition_deltas_physics_magpie",
+       "SVR"
+      ]
+     ]
+    }
+   },
+   "jsc": {
+    "column": "Jsc_mA_cm2",
+    "unit": "mA/cm2",
+    "algorithm": "Stacking",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "group_kfold",
+    "manuscript": [
+     0.78,
+     0.09,
+     0.17
+    ],
+    "nested": {
+     "kind": "Stacking",
+     "members": [
+      [
+       "composition_deltas_physics",
+       "GradientBoosting"
+      ],
+      [
+       "composition_deltas_physics",
+       "KernelRidge"
+      ],
+      [
+       "composition_deltas_physics",
+       "CatBoost"
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "htm": {
+  "features": [],
+  "targets": {
+   "homo": {
+    "column": "HOMO",
+    "unit": "eV",
+    "algorithm": "Voting",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "group_kfold",
+    "manuscript": [
+     0.844,
+     0.042,
+     0.0525
+    ],
+    "nested": {
+     "kind": "Voting",
+     "members": [
+      [
+       "maccs",
+       "SVR"
+      ],
+      [
+       "rdkit_topological",
+       "SVR"
+      ],
+      [
+       "rdkit_2d",
+       "SVR"
+      ]
+     ]
+    }
+   },
+   "lumo": {
+    "column": "LUMO",
+    "unit": "eV",
+    "algorithm": "XGBoost",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "group_kfold",
+    "manuscript": [
+     0.97,
+     0.04,
+     0.05
+    ],
+    "nested": {
+     "kind": "single",
+     "members": [
+      [
+       "rdkit_2d_plus_morgan",
+       "XGBoost"
+      ]
+     ]
+    }
+   },
+   "voc": {
+    "column": "V",
+    "unit": "V",
+    "algorithm": "Voting",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "group_kfold",
+    "manuscript": [
+     0.77,
+     0.036,
+     0.045
+    ],
+    "nested": {
+     "kind": "Voting",
+     "members": [
+      [
+       "rdkit_topological",
+       "CatBoost"
+      ],
+      [
+       "rdkit_topological",
+       "XGBoost"
+      ],
+      [
+       "rdkit_topological",
+       "RandomForest"
+      ]
+     ]
+    }
+   },
+   "jsc": {
+    "column": "J",
+    "unit": "mA/cm2",
+    "algorithm": "Voting",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "group_kfold",
+    "manuscript": [
+     0.9,
+     1.02,
+     1.275
+    ],
+    "nested": {
+     "kind": "Voting",
+     "members": [
+      [
+       "rdkit_topological",
+       "TanimotoKernelRidge"
+      ],
+      [
+       "morgan_ecfp4_counts",
+       "TanimotoKernelRidge"
+      ],
+      [
+       "morgan_ecfp4_counts",
+       "CatBoost"
+      ]
+     ]
+    }
+   },
+   "ff": {
+    "column": "FF",
+    "unit": "-",
+    "algorithm": "Voting",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "group_kfold",
+    "manuscript": [
+     0.678,
+     0.055,
+     0.0688
+    ],
+    "nested": {
+     "kind": "Voting",
+     "members": [
+      [
+       "maccs",
+       "RandomForest"
+      ],
+      [
+       "maccs",
+       "TanimotoKernelRidge"
+      ],
+      [
+       "rdkit_2d",
+       "GaussianProcess"
+      ]
+     ]
+    }
+   },
+   "pce": {
+    "column": "PCE",
+    "unit": "%",
+    "algorithm": "Voting",
+    "scale": false,
+    "cv_scale": false,
+    "group_mode": "group_kfold",
+    "manuscript": [
+     0.865,
+     1.622,
+     2.0275
+    ],
+    "nested": {
+     "kind": "Voting",
+     "members": [
+      [
+       "rdkit_topological",
+       "TanimotoKernelRidge"
+      ],
+      [
+       "morgan_ecfp4_counts",
+       "TanimotoKernelRidge"
+      ],
+      [
+       "maccs",
+       "TanimotoKernelRidge"
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "recombination": {
+  "features": [
+   "n",
+   "Voc1.00",
+   "Jsc1.00",
+   "FF1.00",
+   "GB_tr",
+   "R2w",
+   "Voc0.10",
+   "Jsc0.10",
+   "FF0.10",
+   "Voc0.18",
+   "Jsc0.18",
+   "FF0.18",
+   "Voc0.32",
+   "Jsc0.32",
+   "FF0.32",
+   "Voc0.56",
+   "Jsc0.56",
+   "FF0.56"
+  ],
+  "data_url": "https://gitlabnsclbio.jbnu.ac.kr/perovskiteai/static/Recombination_losses.csv",
+  "ranges": {
+   "n": [
+    0.972412488386501,
+    2.0995423939907227
+   ],
+   "Voc1.00": [
+    0.5151,
+    1.3913
+   ],
+   "Jsc1.00": [
+    -219.2464,
+    -100.1596
+   ],
+   "FF1.00": [
+    0.35,
+    0.9094
+   ],
+   "GB_tr": [
+    -999986829990848.0,
+    0.0
+   ],
+   "R2w": [
+    0.9980000496019444,
+    1.0
+   ],
+   "Voc0.10": [
+    0.4001,
+    1.3327
+   ],
+   "Jsc0.10": [
+    -21.9247,
+    -8.0184
+   ],
+   "FF0.10": [
+    0.2101,
+    0.9066
+   ],
+   "Voc0.18": [
+    0.4288,
+    1.3473
+   ],
+   "Jsc0.18": [
+    -38.9882,
+    -14.6552
+   ],
+   "FF0.18": [
+    0.2239999999999999,
+    0.9073
+   ],
+   "Voc0.32": [
+    0.4572,
+    1.362
+   ],
+   "Jsc0.32": [
+    -69.3318,
+    -27.3779
+   ],
+   "FF0.32": [
+    0.2572,
+    0.908
+   ],
+   "Voc0.56": [
+    0.4859,
+    1.3766
+   ],
+   "Jsc0.56": [
+    -123.2914,
+    -53.0869
+   ],
+   "FF0.56": [
+    0.3055,
+    0.9087
+   ]
+  },
+  "targets": {
+   "recombination_type": {
+    "column": "label",
+    "algorithm": "Transformer",
+    "classes": [
+     "Band-to-Band",
+     "Grain Boundaries",
+     "Interface"
+    ],
+    "model": "models/recombination/recombination_type.pth",
+    "scaler": "models/recombination/recombination_type_scaler.pkl",
+    "manuscript": 0.88,
+    "test": {
+     "accuracy": 0.8809484102761717
+    }
+   }
+  }
+ },
+ "rp_dj": {
+  "features": [
+   "q",
+   "d(OA) (\u00c5)",
+   "d(LS) (\u00c5)",
+   "Mol.Wt (g/mol)",
+   "Elem.Anal(N)",
+   "\u03bb",
+   "\u03c32",
+   "Type(OSN)"
+  ],
+  "targets": {
+   "phase": {
+    "column": "label",
+    "algorithm": "Stacking classifier",
+    "classes": [
+     "RP",
+     "DJ"
+    ],
+    "group_mode": "group_kfold",
+    "manuscript": 0.83
+   }
+  }
+ }
+}

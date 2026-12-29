@@ -1,0 +1,4 @@
+# Keep files byte-identical so that checksums.txt stays valid.
+data/** -text
+splits/** -text
+models/** -text

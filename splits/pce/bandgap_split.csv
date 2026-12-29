@@ -1,0 +1,1869 @@
+row_index,set,group
+0,train,Thiocyanate assisted nucleation for high performance mix-cationperovskite solar cells with improved stability
+1,train,"Lee, Y. et al., J. Mater. Chem. A 5, 12729–12734 (2017)"
+2,train,unmatched_row_2
+3,train,Bifunctional Cellulose Interlayer Enabled Efficient Perovskite Solar Cells with Simultaneously Enhanced Efficiency and Stability
+4,train,"Yu, Y. et al., ChemSusChem 9, 3288–3297 (2016)"
+5,train,"Matteocci, F. et al., ACS Appl. Mater. Interfaces 7, 26176–26183 (2015)"
+6,train,Investigation of PCBM/ZnO and C60/BCP-based electron transport layer for high-performance p-i-n perovskite solar cells
+7,train,"Chen, W. et al., J. Phys. Chem. Lett. 8, 591–598 (2017)"
+8,train,"Zhao, X. et al., Nano Lett. 18, 2442–2449 (2018)"
+9,train,"Liu, C. et al., Nanoscale, 9, 13967–13975 (2017)"
+10,train,"Lee, J.-W. et al., ChemPhysChem 15, 2595–2603 (2014)"
+11,train,"Chung, C.-C. et al., J. Mater. Chem. A 5, 13957–13965 (2017)"
+12,train,"Xiang, W. et al., J. Mater. Chem. A 5, 5486–5494 (2017)"
+13,train,unmatched_row_13
+14,train,"Mali, S. S. et al.,  J. Mater. Chem. A 5, 12340–12353 (2017)"
+15,train,"Wang, Q., J. Phys. Chem. C 122, 4822–4827 (2018)"
+16,train,"Heo, J. H. et al., Nat. Photonics 7, 486–491 (2013)"
+17,train,"Lee, S. J. et al., J. Am. Chem. Soc. 138, 3974–3977 (2016)"
+18,train,Atomic-level passivation mechanism of ammonium salts enabling highly efficient perovskite solar cells
+19,train,"Yin, X. et al., ACS Nano 10, 3630–3636 (2016)"
+20,train,"Zhu, Z. et al., Adv. Funct. Mater. 24, 7357–7365 (2014)"
+21,train,Defect control for high-efficiency all-inorganic CsPbBr3 perovskite solar cells via hydrophobic polymer interface passivation
+22,train,"Huang, Y. T. et al., Electrochim. Acta 236, 131–139 (2017)"
+23,train,Chemo-thermal surface dedoping for high-performance tin perovskite solar cells
+24,train,unmatched_row_24
+25,train,"Wang, J. et al., Electrochim. Acta 210, 673–680 (2016)"
+26,train,Low-Temperature Atomic Layer Deposited Electron Transport Layers for Co-Evaporated Perovskite Solar Cells
+27,train,unmatched_row_27
+28,train,"Guo, J. J. et al., Sol. Energy 155, 121–129 (2017)"
+29,train,unmatched_row_29
+30,train,Controlled n-Doping in Air-Stable CsPbI2Br Perovskite Solar Cells with a Record Efficiency of 16.79%
+31,train,"Guo, J. J. et al., Synth. Met. 220, 462–468 (2016)"
+32,train,"Do, K. et al., Chem. Commun. 50, 10971–10974 (2014)"
+33,train,Toward high-performance semitransparent perovskite solar cells: interfacial modification and charge extraction perspectives
+34,train,"Dopant-Free, Amorphous–Crystalline Heterophase SnO2 Electron Transport Bilayer Enables >20% Efficiency in Triple-Cation Perovskite Solar Cells"
+35,train,"Hou, Y. et al., Adv. Energy Mater. 5, 1500543 (2015)"
+36,train,Solvent selection for highly reproducible carbon-based mixed-cation hybridlead halide perovskite solar cells via adduct approach
+37,train,"Hou, Y. et al., Adv. Funct. Mater. 27, 1700878 (2017)"
+38,train,"Fei, C. et al., Nano Energy 27, 17–26 (2016)"
+39,train,"Ge, J. et al., J. Mater. Chem. A 5, 2920–2928 (2017)"
+40,train,unmatched_row_40
+41,train,Promoting the Efficiency and Stability of CsPbIBr2-Based AllInorganic Perovskite Solar Cells through a Functional Cu2+DopingStrategy
+42,train,"Zhou, Z. et al., RSC Adv. 6, 78585–78594 (2016)"
+43,train,"Kumar, M. H. et al., Chem. Commun. 49, 11089 (2013)"
+44,train,"Wang, J. et al., Chem. Commun. 50, 5829 (2014)"
+45,train,"Zhu, Z. et al., Adv. Funct. Mater. 24, 7357–7365 (2014)"
+46,train,Single-Crystal MAPbI3 Perovskite Solar Cells Exceeding 21% Power Conversion Efficiency
+47,train,"Xiao, Y. et al., J. Power Sources 306, 171–177 (2016)"
+48,train,"Hao, F. et al., J. Am. Chem. Soc. 137, 11445–11452 (2015)"
+49,train,"A holistic approach to interface stabilization for efficient perovskite solar modules with over 2,000-hour operational stability"
+50,train,"Yao, X. et al., Org. Electron. physics, Mater. Appl. 47, 85–93 (2017)"
+51,train,"Lee, J. W. et al., Acc. Chem. Res. 49, 311–319 (2016)"
+52,train,"Cao, K. et al., Nano Energy 17, 171–179 (2015)"
+53,train,Stable perovskite solar cells with efficiency exceeding 24.8% and 0.3-V voltage loss
+54,train,"Chen, M. et al., Chem. Eng. J. 313, 791–800 (2017)"
+55,train,"Zhang, H. et al., Chem. Commun. 50, 5020 (2014)"
+56,train,"Barbé, J. et al., ACS Appl. Mater. Interfaces 9, 11828–11836 (2017)"
+57,train,Morphology control of SnO2 layer by solvent engineering for efficient perovskite solar cells
+58,train,"Xia, Y. et al.,  J. Mater. Chem. A 5, 3193–3202 (2017)"
+59,train,unmatched_row_59
+60,train,The Effect of Cs/FA Ratio on the Long-Term Stability of Mixed Cation Perovskite Solar Cells
+61,train,"Lee, S. J. et al., J. Am. Chem. Soc. 138, 3974–3977 (2016)"
+62,train,"Ryu, S. et al., Energy Environ. Sci. 7, 2614–2618 (2014)"
+63,train,"Wu, T. et al., J. Power Sources 365, 1–6 (2017)"
+64,train,Engineering the Hole Extraction Interface Enables Single-Crystal MAPbI3 Perovskite Solar Cells with Efficiency Exceeding 22% and Superior Indoor Response
+65,train,"Tang, J. F. et al., Sol. Energy Mater. Sol. Cells 154, 18–22 (2016)"
+66,train,"Wang, F. et al., Adv. Mater. 28, 9986–9992 (2016)"
+67,train,"Kim, D. H. et al., Adv. Mater. 29, 1606831 (2017)"
+68,train,"Pascoe, A. R. et al., Nano Energy 22, 439–452 (2016)"
+69,train,Atomic-level passivation mechanism of ammonium salts enabling highly efficient perovskite solar cells
+70,train,Defect passivation using ultrathin PTAA layers for efficient and stable perovskite solar cells with a high fill factor and eliminated hysteresis
+71,train,Ionic-Liquid-Perovskite Capping Layer for Stable 24.33%-Efficient Solar Cell
+72,train,"Li, Z. et al., ACS Nano 8, 6797–6804 (2014)"
+73,train,"Zheng, L. et al., ACS Appl. Mater. Interfaces 9, 14129–14135 (2017)"
+74,train,Stable α-FAPbI3 in Inverted Perovskite Solar Cells with Efficiency Exceeding 22% via a Self-Passivation Strategy
+75,train,Dual-side interfacial passivation of FAPbI3 perovskite film by Naphthylmethylammonium iodide for highly efficient and stable perovskite solar cells
+76,train,Surface Reconstruction Engineering with Synergistic Effect of Mixed‐Salt Passivation Treatment toward Efficient and Stable Perovskite Solar Cells
+77,train,Stable α-FAPbI3 in Inverted Perovskite Solar Cells with Efficiency Exceeding 22% via a Self-Passivation Strategy
+78,train,"Eze, V. O. et al., Org. Electron. physics, Mater. Appl. 46, 253–262 (2017)"
+79,train,"Xie, X. et al., Org. Electron. 44, 120–125 (2017)"
+80,train,"Wang, Z. et al., Chem. Mater. 27, 7149–7155 (2015)"
+81,train,"Yue, Y. et al., J. Phys. Chem. C 119, 22847–22854 (2015)"
+82,train,"Wang, Q., J. Phys. Chem. C 122, 4822–4827 (2018)"
+83,train,unmatched_row_83
+84,train,Grain Boundary and Interface Passivation with Core–Shell Au@ CdS Nanospheres for High‐Efficiency Perovskite Solar Cells
+85,train,"Lee, J. W. et al., Adv. Energy Mater. 5, 1501310 (2015)"
+86,train,"Chen, Q. et al., J. Am. Chem. Soc. 136, 622–625 (2014)"
+87,train,"Wang, M., Sci. Bull. 62, 249–255 (2017)"
+88,train,Mesostructured perovskite solar cells based on Zn2SnO4 Single Crystal Mesoporous Layer with efficiency of 18.32%
+89,train,Tin–Lead Perovskite Solar Cells Fabricated on Hole Selective Monolayers
+90,train,Surface reaction for efficient and stable inverted perovskite solar cells
+91,train,"Dar, M. I. et al., Adv. Funct. Mater. 27, 1701433 (2017)"
+92,train,Quantifying the Interface Defect for the Stability Origin of Perovskite Solar Cells
+93,train,"Jeon, S. et al., Org. Electron. physics, Mater. Appl. 37, 134–140 (2016)"
+94,train,"Wang, J. M. et al., ACS Appl. Mater. Interfaces, 9, 13240–13246 (2017)"
+95,train,"Li, H. et al., Sol. Energy Mater. Sol. Cells 168, 85–90 (2017)"
+96,train,unmatched_row_96
+97,train,"Cohen, B.-E. et al., Adv. Funct. Mater. 27, 1604733 (2017)"
+98,train,Reducing Energy Disorder of Hole Transport Layer by Charge Transfer Complex for High Performance p–i–n Perovskite Solar Cells
+99,train,"Aharon, S. et al., J. Mater. Chem. A 3, 9171–9178 (2015)"
+100,train,"Paradoxical Approach with a Hydrophilic Passivation Layer for Moisture-Stable, 23% Efficient Perovskite Solar Cells"
+101,train,"Huang, Z.-L. et al., Superlattices Microstruct. 102, 94–102 (2017)"
+102,train,Stable and High-Efficiency MethylammoniumFree Perovskite Solar Cells
+103,train,Achieving Efficient and Stable Perovskite Solar Cells in Ambient Air Through Non-Halide Engineering
+104,train,Fluorine-Containing Passivation Layer via Surface Chelation for Inorganic Perovskite Solar Cells
+105,train,Pulsed Laser Deposition of CsPbBr3 Films for Application in Perovskite Solar Cells
+106,train,Graded 2D/3D Perovskite Heterostructure for Efficientand Operationally Stable MA-Free Perovskite Solar Cells
+107,train,"Zhou, Z. et al., Sol. Energy 136, 210–216 (2016)"
+108,train,"Gil-Escrig, L. et al., J. Phys. Chem. Lett. 6, 3743–3748 (2015)"
+109,train,"Zhang, M. et al., Chem. Commun. 51, 10038–10041 (2015)"
+110,train,High-Performance Perovskite Solar Cells with Excellent Humidity and Thermo-Stability via Fluorinated Perylenediimide
+111,train,Record Open-Circuit Voltage Wide-Bandgap Perovskite Solar Cells Utilizing 2D/3D Perovskite Heterostructure
+112,train,Bonding Strength Regulates Anchoring-Based SelfAssembly Monolayers for Efficient and Stable Perovskite Solar Cells
+113,train,Controllable Perovskite Crystallization via Antisolvent Technique Using Chloride Additives for Highly Efficient Planar Perovskite
+114,train,Dual-Protection Strategy for High-Efficiency and Stable CsPbI2Br Inorganic Perovskite Solar Cells
+115,train,unmatched_row_115
+116,train,Double-Sided Surface Passivation of 3D Perovskite Film for High-Efficiency MixedDimensional Perovskite Solar Cells
+117,train,"Chen, C. et al., ACS Energy Letters 2, 497–503 (2017)"
+118,train,"Seo, Y. H. et al., Appl. Mater. Today, 9, 598–604 (2017)"
+119,train,Stable α-FAPbI3 in Inverted Perovskite Solar Cells with Efficiency Exceeding 22% via a Self-Passivation Strategy
+120,train,"Batmunkh, M. et al., ACS Appl. Mater. Interfaces 9, 19945–19954 (2017)"
+121,train,Low-Bandgap Organic Bulk-Heterojunction Enabled Efficient and Flexible Perovskite Solar Cells
+122,train,"Wu, W.-Q. et al., Nat. Commun., 9, 1625 (2018)"
+123,train,"Liu, J. et al., ChemPhysChem 18, 617–625 (2017)"
+124,train,Multifunctional Reductive Molecular Modulator toward Efficient and Stable Perovskite Solar Cells
+125,train,"Gu, Z. et al., Sol. Energy Mater. Sol. Cells 140, 396–404 (2015)"
+126,train,unmatched_row_126
+127,train,Surface Stabilization of a Formamidinium Perovskite Solar Cell Using Quaternary Ammonium Salt
+128,train,"Wu, Y. et al., ACS Appl. Mater. Interfaces 7, 20707–20713 (2015)"
+129,train,"Draguta, S. et al. Energy Environ. Sci. 11, 960–969 (2018)"
+130,train,"Zhang, M. et al., Chem. Commun. 51, 10038–10041 (2015)"
+131,train,"Ha, S.-J. et al., J. Mater. Chem. A 5, 1972–1977 (2017)"
+132,train,"Chen, H. W. et al., Sci. Rep. 6, 34319 (2016)"
+133,train,unmatched_row_133
+134,train,unmatched_row_134
+135,train,"Sabba, D. et al., J. Phys. Chem. C 119, 1763–1767 (2015)"
+136,train,unmatched_row_136
+137,train,unmatched_row_137
+138,train,"Cheng, N. et al., J. Power Sources 319, 111–115 (2016)"
+139,train,"Yin, X. et al., J. Mater. Chem. A 3, 24495–24503 (2015)"
+140,train,Bonding Strength Regulates Anchoring-Based SelfAssembly Monolayers for Efficient and Stable Perovskite Solar Cells
+141,train,Highly electroluminescent and stable inorganic CsPbI2Br perovskite solarcell enabled by balanced charge transfer
+142,train,"Kim, H.-B. et al., Nanoscale 6, 6679 (2014)"
+143,train,"Su, P. Y. et al., Electrochim. Acta 209, 529–540 (2016)"
+144,train,"Tang, J. F. et al., Sol. Energy Mater. Sol. Cells 154, 18–22 (2016)"
+145,train,"Han, F. et al., Appl. Surf. Sci. 408, 34–37 (2017)"
+146,train,unmatched_row_146
+147,train,"Kogo, A. et al., ACS Appl. Mater. Interfaces 10, 2224–2229 (2018)"
+148,train,"Shao, F. et al., Sci. Rep. 8, 7033 (2018)"
+149,train,"Qin, P. et al., Nat. Commun. 5, 3834 (2014)"
+150,train,"Liao, H. C. et al., Adv. Energy Mater., 7, 1601660 (2017)"
+151,train,"Della Gaspera, E. et al., Nano Energy 13, 249–257 (2015)"
+152,train,Self-Polymerization of Monomer and Induced Interactions with Perovskite for Highly Performed and Stable Perovskite Solar Cells
+153,train,A low-cost hole transport layer enables CsPbI2Br single-junction and tandem perovskite solar cells with record efficiencies of 17.8 % and 21.4 %
+154,train,"Jiang, H. et al., ACS Appl. Energy Mater. 1, 900–909 (2018)"
+155,train,"Niu, J. et al., Org. Electron. physics, Mater. Appl. 48, 165–171 (2017)"
+156,train,Efficient and Stable Inverted Perovskite Solar Cells Incorporating Secondary Amines
+157,train,High-Efficiency CsPbI2Br Perovskite Solar Cells with Dopant-Free Poly(3- hexylthiophene) Hole Transporting Layers
+158,train,unmatched_row_158
+159,train,Multifunctional potassium thiocyanate interlayer for eco-friendly tin perovskite indoor and outdoor photovoltaics
+160,train,unmatched_row_160
+161,train,"Chang, C. Y. et al., Chem. Mater. 27, 5122–5130 (2015)"
+162,train,"Zhu, W. et al., Dalt. Trans. 47, 6404–6411 (2018)"
+163,train,Impedance analysis of perovskite solar cells: a case study
+164,train,unmatched_row_164
+165,train,unmatched_row_165
+166,train,Hysteresis-less and stable perovskite solar cellswith a self-assembled monolayer
+167,train,Tin–Lead Perovskite Solar Cells Fabricated on Hole Selective Monolayers
+168,train,unmatched_row_168
+169,train,High-Performance Perovskite Solar Cells with Enhanced Environmental Stability Based on a (p-FC6H4C2H4NH3)2[PbI4] Capping Layer
+170,train,Universal defects elimination for high performance thermally evaporated CsPbBr3 perovskite solar cells
+171,train,"Gong, G. et al., J. Mater. Chem. A 4, 3661–3666 (2016)"
+172,train,Boosting Multiple Interfaces by Co-Doped Graphene Quantum Dots for High Efficiency and Durability Perovskite Solar Cells
+173,train,unmatched_row_173
+174,train,Interface Engineering of Air-Stable n-Doping FullereneModified TiO2 Electron Transport Layer for HighlyEfficient and Stable Perovskite Solar Cells
+175,train,"An internal encapsulating layer for efficient, stable, repairable and low-lead-leakage perovskite solar cells"
+176,train,Impedance analysis of perovskite solar cells: a case study
+177,train,"Momblona, C. et al., APL Mater. 2, 081504 (2014)"
+178,train,"Chang, C. Y. et al., Chem. Mater. 27, 7119–7127 (2015)"
+179,train,"Luo, Q. et al., Adv. Funct. Mater. 27, 1702090 (2017)"
+180,train,Constructing All-Inorganic Perovskite/Fluoride Nanocomposites for Efficient and Ultra-Stable Perovskite Solar Cells
+181,train,"Liu, J. et al., ChemPhysChem 18, 617–625 (2017)"
+182,train,"Choi, H. et al., Nano Energy 7, 80–85 (2014)"
+183,train,"Zheng, J. et al.,  Sol. Energy Mater. Sol. Cells 168, 165–171 (2017)"
+184,train,Passivating buried interface via self-assembled novel sulfonium salt toward stable and efficient perovskite solar cells
+185,train,Improvements in Efficiency and Stability of Perovskite Solar Cells Using a Cesium Chloride Additive
+186,train,Highly efficient and stable ZnO-based perovskite solar cells enabled by a self-assembled monolayer as the interface linker
+187,train,Effect of Fluorine Substitution in a Hole Dopant on the Photovoltaic Performance of Perovskite Solar Cells
+188,train,"Huckaba, A. J. et al., Small Methods 1, 1700250 (2017)"
+189,train,A new polytriarylamine derivative for dopantfree high-efficiency perovskite solar cells
+190,train,Tetrathienopyrrole-based hole-transporting materials for highly efficient and robust perovskite solar cells
+191,train,unmatched_row_191
+192,train,"Eze, V. O. et al., Org. Electron. physics, Mater. Appl. 46, 253–262 (2017)"
+193,train,"Liu, J. et al., Energy Environ. Sci. 7, 2963–2967 (2014)"
+194,train,unmatched_row_194
+195,train,unmatched_row_195
+196,train,"Zhou, Y. et al., J. Phys. Chem. Lett. 6, 2292–2297 (2015)"
+197,train,"Mabrouk, S. et al., Sustain. Energy Fuels 1, 2162–2171 (2017)"
+198,train,"Zhang, C. et al., Nanoscale 9, 2852–2864 (2017)"
+199,train,unmatched_row_199
+200,train,Chemical Composition and Phase Evolution in DMAI-Derived Inorganic Perovskite Solar
+201,train,"Hsu, K. C. et al., Org. Electron. physics, Mater. Appl., 57, 221–225 (2018)"
+202,train,"Christians, J. A. et al., Nat. Energy 3, 68–74 (2018)"
+203,train,Fluorine-Containing Passivation Layer via Surface Chelation for Inorganic Perovskite Solar Cells
+204,train,"Wang, C. et al., RSC Adv. 7, 29944–29952 (2017)"
+205,train,unmatched_row_205
+206,train,Mesostructured perovskite solar cells based on Zn2SnO4 Single Crystal Mesoporous Layer with efficiency of 18.32%
+207,train,Enhancing Efficiency and Stability of Perovskite Solar Cells via Photosensitive Molecule-Assisted Defect Passivation
+208,train,Dynamical Evolution of the 2D/3D Interface: A Hidden Driver behind Perovskite Solar Cell Instability
+209,train,Simultaneous defect passivation and hole mobility enhancement of perovskite solar cells by incorporating anionic metal-organic framework into hole transport materials
+210,train,Enhanced Efficiency and Mechanical Robustness of Flexible Perovskite Solar Cells by Using HPbI3 Additive
+211,train,Methylammonium Chloride Induces Intermediate Phase Stabilization for Efficient Perovskite Solar Cells
+212,train,"Perumallapelli, G. R. et al., Org. Electron. physics, Mater. Appl. 31, 142–148 (2016)"
+213,train,Effective Passivation with Self-Organized Molecules for Perovskite Photovoltaics
+214,train,unmatched_row_214
+215,train,"Yu, Y. et al., RSC Adv. 6, 90248–90254 (2016)"
+216,train,Multifunctional Small Molecule as Buried Interface Passivator for Efficient Planar Perovskite Solar Cells
+217,train,"He, X. et al., J. Power Sources 332, 366–371 (2016)"
+218,train,Passivation functionalized phenothiazine-based hole transport material for highly efficient perovskite solar cell with efficiency exceeding 22%
+219,train,"Kırbıyık, Ç. et al., Appl. Surf. Sci. 423, 521–527 (2017)"
+220,train,Multifunctional Organic Potassium Salt Additives as the Efficient Defect Passivator for High-Efficiency and Stable Perovskite Solar Cells
+221,train,"Koh, T. M. et al., ChemSusChem 7, 1909–1914 (2014)"
+222,train,unmatched_row_222
+223,train,"Yu, Y. et al., ACS Appl. Mater. Interfaces 9, 23624–23634 (2017)"
+224,train,"Zuo, C. and Ding, L., Adv. Energy Mater. 7, 1601193 (2017)"
+225,train,Methylammonium Chloride Induces Intermediate Phase Stabilization for Efficient Perovskite Solar Cells
+226,train,Fluorine-Containing Passivation Layer via Surface Chelation for Inorganic Perovskite Solar Cells
+227,train,Passivating buried interface via self-assembled novel sulfonium salt toward stable and efficient perovskite solar cells
+228,train,unmatched_row_228
+229,train,unmatched_row_229
+230,train,"Chen, W. et al., Energy Environ. Sci. 8, 629–640 (2015)"
+231,train,"Kogo, A. et al., ACS Appl. Mater. Interfaces 10, 2224–2229 (2018)"
+232,train,Improving Contact and Passivation of Buried Interface for High-Efficiency and Large-Area Inverted Perovskite Solar Cells
+233,train,"Efficient, stable and scalable perovskite solar cells using poly(3-hexylthiophene)"
+234,train,Dual-Protection Strategy for High-Efficiency and Stable CsPbI2Br Inorganic Perovskite Solar Cells
+235,train,Graded 2D/3D Perovskite Heterostructure for Efficientand Operationally Stable MA-Free Perovskite Solar Cells
+236,train,"Hanusch, F. C. et al., J. Phys. Chem. Lett. 5, 2791–2795 (2014)"
+237,train,Surface Reconstruction Engineering with Synergistic Effect of Mixed‐Salt Passivation Treatment toward Efficient and Stable Perovskite Solar Cells
+238,train,"Zhao, Y. et al., J. Power Sources 359, 147–156 (2017)"
+239,train,High-performance perovskite solar cells based on dopant-free hole-transporting material fabricated by a thermal-assisted blade-coating method with efficiency exceeding 21%
+240,train,Low-Bandgap Organic Bulk-Heterojunction Enabled Efficient and Flexible Perovskite Solar Cells
+241,train,"Wu, H. et al., Org. Electron. physics, Mater. Appl. 45, 302–307 (2017)"
+242,train,Combustion Synthesized Zinc Oxide ElectronTransport Layers for Efficient and Stable Perovskite Solar Cells
+243,train,Efficient and Stable Inverted Perovskite Solar Cells Incorporating Secondary Amines
+244,train,Record Open-Circuit Voltage Wide-Bandgap Perovskite Solar Cells Utilizing 2D/3D Perovskite Heterostructure
+245,train,unmatched_row_245
+246,train,Multifunctional Phosphorus-Containing Lewis Acid andBase Passivation Enabling Efficient and Moisture-StablePerovskite Solar Cells
+247,train,Over 20% Efficiency in MethylammoniumLead Iodide Perovskite Solar Cells with Enhanced Stability via “in Situ Solidification” of the TiO2 Compact Layer
+248,train,High-Polarizability Organic Ferroelectric Materials Doping for Enhancing the Built-In Electric Field of Perovskite Solar Cells Realizing Efficiency over 24%
+249,train,"He, M. et al., Nat. Commun. 8, 16045 (2017)"
+250,train,"Li, F. et al., Adv. Funct. Mater. 28, 1706377 (2018)"
+251,train,Enhanced Efficiency and Mechanical Robustness of Flexible Perovskite Solar Cells by Using HPbI3 Additive
+252,train,"Li, X. et al., ACS Appl. Mater. Interfaces 8, 21358–21365 (2016)"
+253,train,High-Polarizability Organic Ferroelectric Materials Doping for Enhancing the Built-In Electric Field of Perovskite Solar Cells Realizing Efficiency over 24%
+254,train,"Cai, B. et al., Energy Environ. Sci. 6, 1480 (2013)"
+255,train,"Dai, S.-M. et al., Inorganica Chim. Acta 468, 146–151 (2017)"
+256,train,unmatched_row_256
+257,train,"Li, H. et al., RSC Adv. 7, 30422–30427 (2017)"
+258,train,"Dar, M. I. et al., Adv. Funct. Mater. 27, 1701433 (2017)"
+259,train,"Cai, B. et al., Chinese J. Catal. 36, 1183–1190 (2015)"
+260,train,"Chiang, Y.-F. et al., Phys. Chem. Chem. Phys. 16, 6033–6040 (2014)"
+261,train,"Han, F. et al., Electrochim. Acta 236, 122–130 (2017)"
+262,train,"Pellet, N. et al., Angew. Chemie - Int. Ed. 53, 3151–3157 (2014)"
+263,train,RbCs(MAFA)PbI3 perovskite solar cell with 22.81% efficiency using the precise ions cascade regulation
+264,train,Enhanced Perovskite Solar Cell Stability and Efficiency via Multi-Functional Quaternary Ammonium Bromide Passivation
+265,train,On the Relation between the Open‐Circuit Voltage and Quasi‐Fermi Level Splitting in Efficient Perovskite Solar Cells
+266,train,"Wang, Z. et al., Nat. Energy 2, 17135 (2017)"
+267,train,"Juarez-Perez, E. J. et al., J. Phys. Chem. Lett. 5, 680–685 (2014)"
+268,train,"Luo, P. et al., ACS Appl. Mater. Interfaces 7, 2708–2714 (2015)"
+269,train,"Heo, J. H. et al., Nano Energy 15, 530–539 (2015)"
+270,train,unmatched_row_270
+271,train,"Liu, J. et al., J. Mater. Chem. A 3, 11750–11755 (2015)"
+272,train,"Yang, G. et al., J. Mater. Chem. A 5, 1658–1666 (2017)"
+273,train,"Hong, S. C. et al., ACS Appl. Mater. Interfaces 9, 7879–7884 (2017)"
+274,train,"Mali, S. S. et al., Nanoscale 8, 2664–2677 (2016)"
+275,train,Overcoming Zinc Oxide Interface Instability with a Methylammonium-Free Perovskite for High-Performance Solar Cells
+276,train,"Xu, Z. et al., J. Phys. Chem. C 121, 24389–24396 (2017)"
+277,train,Self-Assembled Amphiphilic Monolayer for Efficient and Stable Wide-Bandgap Perovskite Solar Cells
+278,train,"Seo, Y. H. et al., Appl. Mater. Today, 9, 598–604 (2017)"
+279,train,Interfacial defect passivation and stress release by multifunctional KPF6 modification for planar perovskite solar cells with enhanced efficiency and stability
+280,train,A Selective Targeting Anchor Strategy Affords Efficient and Stable Ideal-Bandgap Perovskite Solar Cells
+281,train,Passivating buried interface via self-assembled novel sulfonium salt toward stable and efficient perovskite solar cells
+282,train,Europium-Doped CsPbI2Br for Stable and Highly Efficient Inorganic Perovskite Solar Cells
+283,train,Water Assisted Formation of Highly Oriented CsPbI2Br PerovskiteFilms with Solar Cell Efficiency Exceeding 16%
+284,train,"Fei, C. et al., Adv. Energy Mater. 7, 1602017 (2017)"
+285,train,A Universal Strategy of Intermolecular Exchange to Stabilize α-FAPbI3 and Manage Crystal Orientation for High-Performance Humid-Air-Processed Perovskite Solar Cells
+286,train,"Lin, W. K. et al., Vaccum 140, 82–88 (2017)"
+287,train,"Dopant‐Free, Donor–Acceptor‐Type Polymeric Hole‐Transporting Materials for the Perovskite Solar Cells with Power ConversionEfficiencies over 20%"
+288,train,Multifunctional CNT:TiO2 additives in spiro-OMeTAD layer for highly efficient and stable perovskite solar cells
+289,train,"Peng, J. et al., Adv. Energy Mater. 7, 1601768 (2017)"
+290,train,"Gil-Escrig, L. et al., Org. Electron. 37, 396–401 (2016)"
+291,train,"Huang, Z.-L. et al., Superlattices Microstruct. 102, 94–102 (2017)"
+292,train,Tuning an Electrode Work Function Using Organometallic Complexes in Inverted Perovskite Solar Cells
+293,train,Enhancement in power conversion efficiency and stability of perovskite solar cell by reducing trap states using trichloroacetic acid additive in anti-solvent
+294,train,"An, Q. et al., Nano Energy 39, 400–408 (2017)"
+295,train,"Mali, S. S. et al., Mater. Today Chem. 4, 53–63 (2017)."
+296,train,unmatched_row_296
+297,train,unmatched_row_297
+298,train,Facile and low-cost synthesis of a novel dopant-free hole transporting material that rivals Spiro-OMeTAD for high efficiency perovskite solar cells
+299,train,"Wang, J. M. et al., ACS Appl. Mater. Interfaces, 9, 13240–13246 (2017)"
+300,train,"Li, F. et al., Adv. Funct. Mater. 28, 1706377 (2018)"
+301,train,unmatched_row_301
+302,train,"Mahmud, M. A. et al., Phys. Chem. Chem. Phys. 19, 21033–21045 (2017)"
+303,train,Passivating buried interface via self-assembled novel sulfonium salt toward stable and efficient perovskite solar cells
+304,train,"Leyden, M. R. et al., J. Mater. Chem. A 4, 13125–13132 (2016)"
+305,train,"Efficient, stable and scalable perovskite solar cells using poly(3-hexylthiophene)"
+306,train,unmatched_row_306
+307,train,Cation-Exchange Approach for Fabrication of Efficient Methylammonium Tin Iodide Perovskite Solar Cells
+308,train,Low-Bandgap Organic Bulk-Heterojunction Enabled Efficient and Flexible Perovskite Solar Cells
+309,train,"Nonaromatic Green-Solvent-Processable, Dopant-Free,and Lead-Capturable Hole T ransport Polymers in Perovskite Solar Cells with High Efficiency"
+310,train,"Ling, L. et al., Adv. Funct. Mater. 26, 5028–5034 (2016)"
+311,train,unmatched_row_311
+312,train,High-performance large-area blade-coated perovskite solar cells with low ohmic loss for low lighting indoor applications
+313,train,"Kogo, A. et al., ACS Appl. Mater. Interfaces 10, 2224–2229 (2018)"
+314,train,"Shaikh, S. F. et al., J. Mater. Chem. A 4, 15478–15485 (2016)"
+315,train,unmatched_row_315
+316,train,"Yu, Y. et al., ChemSusChem 9, 3288–3297 (2016)"
+317,train,"Paradoxical Approach with a Hydrophilic Passivation Layer for Moisture-Stable, 23% Efficient Perovskite Solar Cells"
+318,train,unmatched_row_318
+319,train,"Ke, W. et al., J. Mater. Chem. A 4, 14276–14283 (2016)"
+320,train,unmatched_row_320
+321,train,"Jodlowski, A. D. et al., Nat. Energy 2, 972–979 (2017)"
+322,train,"Kang, J. S. et al., Advanced Energy Materials 8, 1703114 (2018)"
+323,train,"Dopant‐Free, Donor–Acceptor‐Type Polymeric Hole‐Transporting Materials for the Perovskite Solar Cells with Power ConversionEfficiencies over 20%"
+324,train,Controlling competing photochemical reactions stabilizes perovskite solar cells
+325,train,"Li, H. et al., Angew. Chemie - Int. Ed. 53, 4085–4088 (2014)"
+326,train,"Cimaroli, A. J. et al., J. Mater. Chem. C 5, 10152–10157 (2017)"
+327,train,Graded 2D/3D Perovskite Heterostructure for Efficientand Operationally Stable MA-Free Perovskite Solar Cells
+328,train,"Yang, W. S. et al., Science 348, 1234–1237 (2015)"
+329,train,"Ito, S. et al., J. Phys. Chem. Lett. 6, 881–886 (2015)"
+330,train,"Chung, C.-C. et al., J. Mater. Chem. A 5, 13957–13965 (2017)"
+331,train,A Selective Targeting Anchor Strategy Affords Efficient and Stable Ideal-Bandgap Perovskite Solar Cells
+332,train,Bifunctional Passivation through Fluoride Treatment for Highly Efficient and Stable Perovskite Solar Cells
+333,train,"Sabba, D. et al., J. Phys. Chem. C 119, 1763–1767 (2015)"
+334,train,Quantifying the Interface Defect for the Stability Origin of Perovskite Solar Cells
+335,train,Passivation functionalized phenothiazine-based hole transport material for highly efficient perovskite solar cell with efficiency exceeding 22%
+336,train,"Zhu, Z. et al., Adv. Funct. Mater. 24, 7357–7365 (2014)"
+337,train,unmatched_row_337
+338,train,unmatched_row_338
+339,train,"Gong, G. et al., Org. Electron. physics, Mater. Appl. 35, 171–175 (2016)"
+340,train,Multifunctional Organic Potassium Salt Additives as the Efficient Defect Passivator for High-Efficiency and Stable Perovskite Solar Cells
+341,train,"Tseng, Z.-L. et al., Sol. Energy 139, 484–488 (2016)"
+342,train,"Huang, J. et al., Sol. Energy 133, 331–338 (2016)"
+343,train,"Xiao, Y. et al., J. Power Sources 342, 489–494 (2017)"
+344,train,Tin–Lead Perovskite Solar Cells Fabricated on Hole Selective Monolayers
+345,train,"Zheng, X. et al., Nano Energy 38, 1–11 (2017)"
+346,train,Anti-solvent engineering via potassium bromide additive for highly efficient and stable perovskite solar cells
+347,train,unmatched_row_347
+348,train,"Que, M. et al.,  J. Power Sources 383, 42–49 (2018)"
+349,train,Effect of oxygen vacancies in the electron transfer layer SiZnSnO on the performance of perovskite solar cells
+350,train,"Jeng, J. Y. et al., Adv. Mater. 25, 3727–3732 (2013)"
+351,train,"Liu, Z. et al, Nano Energy, 28, 151–157 (2016)"
+352,train,"He, X. et al., J. Power Sources 332, 366–371 (2016)"
+353,train,Overcoming Zinc Oxide Interface Instability with a Methylammonium-Free Perovskite for High-Performance Solar Cells
+354,train,Bication Thiocyanate Salts for Advanced Performance of Wide-Band Gap Perovskite Solar Cells
+355,train,"Wang, Q. et al., Energy Environ. Sci. 7, 2359–2365 (2014)"
+356,train,"Noh, J. H. et al., J. Mater. Chem. A 1, 11842 (2013)"
+357,train,Performance of low-cost mixed cationic carbon-based solar cells prepared through compositional engineering under ambient conditions
+358,train,In-Situ Surface Regulation of 3D Perovskite Using Diethylammonium Iodide for High-efficient Perovskite Solar Cells
+359,train,"Zhang, W. et al., ACS Appl. Mater. Interfaces 9, 38467–38476 (2017)"
+360,train,"Zhao, Y. et al., J. Power Sources 359, 147–156 (2017)"
+361,train,"Huang, H. et al., Nano Energy 27, 352–358 (2016)"
+362,train,unmatched_row_362
+363,train,Perovskite-polymer composite cross-linker approach for highly-stable and efficient perovskite solar cellsapproach for highly-stable and efficient perovskite solar cells
+364,train,Methylammonium Chloride Induces Intermediate Phase Stabilization for Efficient Perovskite Solar Cells
+365,train,"Tseng, Z.-L. et al., Sol. Energy 139, 484–488 (2016)"
+366,train,unmatched_row_366
+367,train,Highly Efficient Semitransparent Perovskite Solar Cells for Four Terminal PerovskiteSilicon Tandems
+368,train,"An internal encapsulating layer for efficient, stable, repairable and low-lead-leakage perovskite solar cells"
+369,train,"Cai, B. et al., Energy Environ. Sci. 6, 1480 (2013)"
+370,train,RbCs(MAFA)PbI3 perovskite solar cell with 22.81% efficiency using the precise ions cascade regulation
+371,train,"Son, D.-Y. et al., J. Am. Chem. Soc. 140, jacs.7b10430 (2018)"
+372,train,"Gil-Escrig, L. et al., Org. Electron. 37, 396–401 (2016)"
+373,train,Interfacial defect passivation and stress release by multifunctional KPF6 modification for planar perovskite solar cells with enhanced efficiency and stability
+374,train,unmatched_row_374
+375,train,Benzodithiophene-ThienopyrroledioneThienothiophene-based Random Copolymeric Hole Transporting Material for Perovskite Solar Cell
+376,train,"Jiang, X. et al., Sci. Rep. 7, 42564 (2017)"
+377,train,Interface engineering of low temperature processed all-inorganic CsPbI2Br perovskite solar cells toward PCE exceeding 14%
+378,train,"Zhao, X. et al., Nano Lett. 18, 2442–2449 (2018)"
+379,train,unmatched_row_379
+380,train,unmatched_row_380
+381,train,"Ran, C. et al., J. Mater. Chem. A, 4, 8566–8572 (2016)."
+382,train,"Cheng, Y. et al., ACS Appl. Mater. Interfaces 7, 19986–19993 (2015)"
+383,train,"Cai, B. et al., Chinese J. Catal. 36, 1183–1190 (2015)"
+384,train,"Kim, H.-B. et al., Nanoscale 6, 6679 (2014)"
+385,train,High-Performance Perovskite Solar Cells with Excellent Humidity and Thermo-Stability via Fluorinated Perylenediimide
+386,train,"Wu, Y. et al., Appl. Phys. Express 7, 052301 (2014)"
+387,train,Dynamical Evolution of the 2D/3D Interface: A Hidden Driver behind Perovskite Solar Cell Instability
+388,train,"Noel, N. K. et al., Energy Environ. Sci. 7, 3061–3068 (2014)"
+389,train,unmatched_row_389
+390,train,Stabilization of Highly Efficient and Stable Phase-Pure FAPbI3Perovskite Solar Cells by Molecularly Tailored 2D-Overlayers
+391,train,Influence of Cl Incorporation in Perovskite Precursor on the Crystal Growth and Storage Stability of Perovskite Solar Cells
+392,train,Coordination modulated passivation for stable organic-inorganic perovskite solar cells
+393,train,Merocyanine with Hole-Transporting Ability and Efficient Defect Passivation Effect for Perovskite Solar Cells
+394,train,unmatched_row_394
+395,train,Efficient and Thermally Stable All-Perovskite Tandem Solar Cells Using All-FA Narrow-Bandgap Perovskite and Metal-oxide-based Tunnel Junction
+396,train,"Chen, Q. et al., Dye. Pigment., 147, 113–119 (2017)"
+397,train,"Cho, A.-N. et al., J. Mater. Chem. A 5, 7603–7611 (2017)"
+398,train,"Zhang, F. et al., J. Mater. Chem. A 4, 3438–3445 (2016)"
+399,train,Surface Stabilization of a Formamidinium Perovskite Solar Cell Using Quaternary Ammonium Salt
+400,train,"Mali, S. S. et al., Nanoscale 8, 2664–2677 (2016)"
+401,train,"Kang, R. et al., Nano Energy 27, 175–184 (2016)"
+402,train,Deciphering the Morphology Change and Performance Enhancement for Perovskite Solar Cells Induced by Surface Modification
+403,train,unmatched_row_403
+404,train,Inhibited Crack Development by Compressive Strain in Perovskite Solar Cells with Improved Mechanical Stability
+405,train,"Bao, X. et al., J. Power Sources 297, 53–58 (2015)"
+406,train,Origin of apparent light-enhanced and negative capacitance in perovskite solar cells
+407,train,"Liu, Z. et al, Nano Energy, 28, 151–157 (2016)"
+408,train,"Zhang, F. et al., Nano Energy 41, 469–475 (2017)"
+409,train,Tin-Lead Perovskite Fabricated via Ethylenediamine Interlayer Guides to the Solar Cell Efficiency of 21.74%
+410,train,unmatched_row_410
+411,train,Improve the Oxide/Perovskite Heterojunction Contact forLow Temperature High Efficiency and Stable All-inorganicCsPbI2Br Perovskite Solar Cells
+412,train,Tuning an Electrode Work Function Using Organometallic Complexes in Inverted Perovskite Solar Cells
+413,train,"Tian, H. et al., ChemSusChem 7, 2150–2153 (2014)"
+414,train,unmatched_row_414
+415,train,"Niu, G. et al., J. Mater. Chem. A 2, 705–710 (2014)"
+416,train,Highly Efficient Flexible Perovskite Solar Cells through Pentylammonium Acetate Modification with Certified Efficiency of 23.35%
+417,train,Solution‐Phase Epitaxial Growth of Perovskite Films on 2D Material Flakes for High‐Performance Solar Cells
+418,train,"Yang, Y. et al., J. Alloys Compd. 684, 84–90 (2016)"
+419,train,"Wu, W. Q. et al., J. Power Sources 329, 17–22 (2016)"
+420,train,"Torabi, N. et al., Org. Electron. 48, 211–216 (2017)"
+421,train,Stability and efficiency improved perovskite solar cells through tuning the hydrophobicity of the hole transport layer with an organic semiconductor
+422,train,Targeted Therapy for Interfacial Engineering Toward Stable and Efficient Perovskite Solar Cells
+423,train,unmatched_row_423
+424,train,An Efficient and Stable Perovskite Solar Cell with Suppressed Defects by Employing Dithizone as a Lead Indicator
+425,train,"Liu, T. et al., Sol. Energy Mater. Sol. Cells 171, 43–49 (2017)"
+426,train,"Rao, H. et al., Nano Energy 27, 51–57 (2016)"
+427,train,Tetrathienopyrrole-based hole-transporting materials for highly efficient and robust perovskite solar cells
+428,train,Functional molecule modified SnO2 nanocrystal films toward efficient and moisture-stable perovskite solar cells
+429,train,A Low-temperature carbon electrode with benign perovskite compatibility and high flexibility in Carbon based perovskite solar cells
+430,train,A Multifaceted Ferrocene Interlayer for Highly Stable and Efficient Lithium Doped Spiro-OMeTAD-based Perovskite Solar Cells
+431,train,"Zhang, F. et al., Nano Energy 41, 469–475 (2017)"
+432,train,"Zuo, C. and Ding, L., Adv. Energy Mater. 7, 1601193 (2017)"
+433,train,Highly Efficient and Stable Perovskite Solar Cells via Modification of Energy Levels at the Perovskite/Carbon Electrode Interface
+434,train,"Sun, M. et al., Appl. Surf. Sci. 416, 124–132 (2017)"
+435,train,"Chang, C.-Y. et al., J. Mater. Chem. A, 6, 4179–4188 (2018)"
+436,train,"Liu, J. et al., ChemPhysChem 18, 617–625 (2017)"
+437,train,Interfacial Defect Passivation and Stress Release via Multi-Active-Site Ligand Anchoring Enables Efficient and Stable Methylammonium-Free Perovskite Solar Cells
+438,train,"Yang, W. S. et al., Science 348, 1234–1237 (2015)"
+439,train,"Heo, J. H. et al., J. Mater. Chem. A, 5, 20615–20622 (2017)"
+440,train,"Fu, W. et al., Sol. Energy Mater. Sol. Cells 155, 331–340 (2016)"
+441,train,"Bag, S. and Durstock, M. F., Nano Energy 30, 542–548 (2016)"
+442,train,"Chen, Q. et al., Nano Lett. 17, 3231–3237 (2017)"
+443,train,unmatched_row_443
+444,train,"Edri, E. et al., J. Phys. Chem. Lett. 4, 897–902 (2013)"
+445,train,Efficient and Stable FASnI3 Perovskite Solar Cells with Effective Interface Modulation by Low-Dimensional Perovskite Layer
+446,train,Dual Interfacial Design for Efficient CsPbI2Br Perovskite Solar Cells with Improved
+447,train,"Fu, F. et al., Nat. Energy, 2, 16190 (2016)"
+448,train,"Liu, C. et al., ACS Appl. Mater. Interfaces 7, 1153–1159 (2015)"
+449,train,Heterogeneous lead iodide obtains perovskite solar cells with efficiency of 24.27%
+450,train,RbCs(MAFA)PbI3 perovskite solar cell with 22.81% efficiency using the precise ions cascade regulation
+451,train,Efficient and Stable Carbon-Based All-Inorganic CsPbIBr2 Perovskite Solar Cells Obtained via Treatment by Biological Active Substance Additive
+452,train,"Yoon, J. et al., Energy Environ. Sci. 10, 337–345 (2017)"
+453,train,"Ye, J. et al., Sol. Energy 136, 505–514 (2016)"
+454,train,"An internal encapsulating layer for efficient, stable, repairable and low-lead-leakage perovskite solar cells"
+455,train,unmatched_row_455
+456,train,"Chiang, Y.-F. et al., Phys. Chem. Chem. Phys. 16, 6033–6040 (2014)"
+457,train,"Mu, C. et al.,  Adv. Energy Mater. 7, 1601297 (2017)"
+458,train,Synergistic Cascade Carrier Extraction via Dual Interfacial Positioning of Ambipolar Black Phosphorene for High-Efficiency Perovskite Solar Cells
+459,train,Tuning an Electrode Work Function Using Organometallic Complexes in Inverted Perovskite Solar Cells
+460,train,Caffeine Improves the Performance and Thermal Stability of Perovskite Solar Cells
+461,train,"Qing, J. et al., Org. Electron. physics, Mater. Appl. 38, 144–149 (2016)"
+462,train,Combustion Synthesized Zinc Oxide ElectronTransport Layers for Efficient and Stable Perovskite Solar Cells
+463,train,"Xi, Q. et al., Nanoscale 9, 6136–6144 (2017)"
+464,train,"High-performance HTL-free perovskite solar cell: An efficientcomposition of ZnO NRs, RGO, and CuInS2QDs, aselectron-transporting layer matrix"
+465,train,"Zhao, Y. et al., Faraday Discuss. 176, 301–312 (2014)"
+466,train,"He, X. et al., J. Power Sources 332, 366–371 (2016)"
+467,train,unmatched_row_467
+468,train,"Liu, J. et al., J. Mater. Chem. A 3, 11750–11755 (2015)"
+469,train,Methylammonium Chloride Induces Intermediate Phase Stabilization for Efficient Perovskite Solar Cells
+470,train,One-Source Strategy Boosting Dopant-Free Hole Transporting Layers for Highly Efficient and Stable CsPbI2Br Perovskite Solar Cells
+471,train,unmatched_row_471
+472,train,"Choi, H. et al., Chem. - A Eur. J. 20, 10894–10899 (2014)"
+473,train,"Juarez-Perez, E. J. et al., J. Phys. Chem. Lett. 5, 680–685 (2014)"
+474,train,Combustion Synthesized Zinc Oxide ElectronTransport Layers for Efficient and Stable Perovskite Solar Cells
+475,train,"Lee, J.-W. et al., ChemPhysChem 15, 2595–2603 (2014)"
+476,train,unmatched_row_476
+477,train,"Liu, Q. et al., ChemSusChem 10, 3098–3104 (2017)"
+478,train,Artemisinin-passivated mixed-cation perovskite films for durable flexible perovskite solar cells with over 21% efficiency
+479,train,Bulk Restructure of Perovskite Films via Surface Passivation for High-Performance Solar Cells
+480,train,Amidinium additives for high-performance perovskite solar cells
+481,train,unmatched_row_481
+482,train,"Zhang, F. et al., Nano Energy 41, 469–475 (2017)"
+483,train,"Zhao, X. et al., Nano Lett. 18, 2442–2449 (2018)"
+484,train,Mesostructured perovskite solar cells based on Zn2SnO4 Single Crystal Mesoporous Layer with efficiency of 18.32%
+485,train,Triamine-Based Aromatic Cation as a Novel Stabilizer for Efficient Perovskite Solar Cells
+486,train,Mesostructured perovskite solar cells based on Zn2SnO4 Single Crystal Mesoporous Layer with efficiency of 18.32%
+487,train,unmatched_row_487
+488,train,Manipulating the film morphology evolution toward green solvent-processed perovskite solar cells
+489,train,"Liu, X. et al., Nano Energy 30, 417–425 (2016)"
+490,train,"Liang, P. W. et al., Adv. Energy Mater. 5, 1400960 (2015)"
+491,train,Enhancing efficiency and decreasing photocatalytic degradation of perovskite solar cells using a hydrophobic copper-modified titania electron transport layer
+492,train,Multifunctional Enhancement for Highly Stable and Efficient Perovskite Solar Cells
+493,train,"Amini, M. et al., J. Mater. Chem. A 6, 2632–2642 (2018)"
+494,train,Benzodithiophene-ThienopyrroledioneThienothiophene-based Random Copolymeric Hole Transporting Material for Perovskite Solar Cell
+495,train,Interfacial Defect Passivation and Stress Release via Multi-Active-Site Ligand Anchoring Enables Efficient and Stable Methylammonium-Free Perovskite Solar Cells
+496,train,unmatched_row_496
+497,train,unmatched_row_497
+498,train,"Xia, Y. et al.,  J. Mater. Chem. A 5, 3193–3202 (2017)"
+499,train,Dimers of diethynyl-conjugated zinc-phthalocyanine as hole selective layers for perovskite solar cell fabrication
+500,train,Performance of low-cost mixed cationic carbon-based solar cells prepared through compositional engineering under ambient conditions
+501,train,Functional molecule modified SnO2 nanocrystal films toward efficient and moisture-stable perovskite solar cells
+502,train,"Chen, W. et al., Energy Environ. Sci. 8, 629–640 (2015)"
+503,train,"Huang, Z. et al., Sol. Energy Mater. Sol. Cells 155, 166–175 (2016)"
+504,train,unmatched_row_504
+505,train,"Paradoxical Approach with a Hydrophilic Passivation Layer for Moisture-Stable, 23% Efficient Perovskite Solar Cells"
+506,train,"Jeng, J. Y. et al., Adv. Mater. 26, 4107–4113 (2014)"
+507,train,"Zhu, Z. et al., Adv. Funct. Mater. 24, 7357–7365 (2014)"
+508,train,Precursor Engineering for AmbientCompatible Antisolvent-Free Fabrication of High-Efficiency CsPbI2Br Perovskite Solar Cells
+509,train,Hydroxylated non-fullerene acceptor for highly efficient inverted perovskite solar cells
+510,train,unmatched_row_510
+511,train,Atomic-level passivation mechanism of ammonium salts enabling highly efficient perovskite solar cells
+512,train,"Cai, F. et al., J. Mater. Chem. A 5, 9402–9411 (2017)"
+513,train,unmatched_row_513
+514,train,"Yan, J.-J. et al., Superlattices Microstruct. 94, 196–203 (2016)"
+515,train,"Jung, J. W. et al., RSC Adv. 4, 62971–62977 (2014)"
+516,train,"Luo, Q. et al., J. Mater. Chem. A 3, 15996–16004 (2015)"
+517,train,Introduction of Multifunctional Triphenylamino Derivatives at the Perovskite/HTL Interface to Promote Efficiency and Stability of Perovskite Solar Cells
+518,train,unmatched_row_518
+519,train,Highly efficient and stable perovskite solar cells with strong hydrophobic barrier via introducing poly(vinylidene fluoride) additive
+520,train,"Hou, X. et al., Electrochim. Acta 236, 351–358 (2017)"
+521,train,"Yang, L. et al., ACS Appl. Mater. Interfaces 7, 14614–14619 (2015)"
+522,train,unmatched_row_522
+523,train,Tin-Lead Perovskite Fabricated via Ethylenediamine Interlayer Guides to the Solar Cell Efficiency of 21.74%
+524,train,"Hao, F. et al., J. Am. Chem. Soc. 136, 8094–8099 (2014)"
+525,train,Targeted Therapy for Interfacial Engineering Toward Stable and Efficient Perovskite Solar Cells
+526,train,"Li, F. et al., J. Mater. Chem. A 4, 11372–11380 (2016)"
+527,train,"Gil-Escrig, L. et al., J. Phys. Chem. Lett. 6, 3743–3748 (2015)"
+528,train,"Edri, E. et al., J. Phys. Chem. Lett. 4, 897–902 (2013)"
+529,train,unmatched_row_529
+530,train,unmatched_row_530
+531,train,Tailoring Passivation Molecular Structures for Extremely Small Open-Circuit Voltage Loss in Perovskite Solar Cells
+532,train,Tailored Amphiphilic Molecular Mitigators for Stable Perovskite Solar Cells with 23.5% Efficiency
+533,train,"Hu, L. et al., ACS Photonics 1, 547–553 (2014)"
+534,train,"Xiao, J. et al., RSC Adv. 4, 32918 (2014)"
+535,train,"Yu, Y. et al., RSC Adv. 6, 90248–90254 (2016)"
+536,train,"Liu, D., Yang, J. and Kelly, T. L., J. Am. Chem. Soc. 136, 17116–17122 (2014)"
+537,train,unmatched_row_537
+538,train,Multifunctional Small Molecule as Buried Interface Passivator for Efficient Planar Perovskite Solar Cells
+539,train,"Song, J. et al., Sol. Energy Mater. Sol. Cells 144, 623–630 (2016)"
+540,train,"Li, C. et al., ACS Appl. Mater. Interfaces 7, 15117–15122 (2015)"
+541,train,Improving stability and efficiency of perovskite solar cells via a cerotic acid interfacial layer
+542,train,Controlling competing photochemical reactions stabilizes perovskite solar cells
+543,train,"Wu, R. et al., Org. Electron. 26, 265–272 (2015)"
+544,train,"Sun, H. et al, Solid State Sci. 40, 60–66 (2015)"
+545,train,"Christians, J. A. et al., Nat. Energy 3, 68–74 (2018)"
+546,train,"Lee, D.-Y. et al., Nanoscale 8, 1513–1522 (2016)"
+547,train,Highly electroluminescent and stable inorganic CsPbI2Br perovskite solar cell enabled by balanced charge transfer
+548,train,Interfacial Molecular Doping and Energy Level Alignment Regulation for Perovskite Solar Cells with Efficiency Exceeding 23%
+549,train,"Reyna, Y. et al., Nano Energy 30, 570–579 (2016)"
+550,train,"Zhang, M.-D. et al., Dye. Pigment. 146, 589–595 (2017)"
+551,train,Highly efficient and stable perovskite solar cells with strong hydrophobic barrier via introducing poly(vinylidene fluoride) additive
+552,train,"Huang, J. et al., RSC Adv. 6, 55720–55725 (2016)"
+553,train,unmatched_row_553
+554,train,Low-Frequency Carrier Kinetics in Perovskite Solar Cells
+555,train,Synergistic Effect of Anti-Solvent and Component Engineering for Effective Passivation to Attain Highly Stable Perovskite Solar Cells
+556,train,"Lin, Q. et al., Interfaces, 9, 9096–9101 (2017)"
+557,train,Cation-Exchange Approach for Fabrication of Efficient Methylammonium Tin Iodide Perovskite Solar Cells
+558,train,Hydroxylated non-fullerene acceptor for highly efficient inverted perovskite solar cells
+559,train,"Zheng, Y.-Z. et al., J. Phys. Chem. Solids 107, 55–61 (2017)"
+560,train,Dopant-free methoxy substituted copper(II) phthalocyanine for highlyefficient and stable perovskite solar cells
+561,train,"Shin, S. S. et al., J. Phys. Chem. Lett. 7, 1845–1851 (2016)"
+562,train,unmatched_row_562
+563,train,unmatched_row_563
+564,train,Bilateral alkylamine for suppressing charge recombination and improving stability in bladecoated perovskite solar cells
+565,train,"Ye, S. et al., Nano Lett. 15, 3723–3728 (2015)"
+566,train,Graded 2D/3D Perovskite Heterostructure for Efficientand Operationally Stable MA-Free Perovskite Solar Cells
+567,train,"Xie, J. et al., Nano Energy 28, 330–337 (2016)"
+568,train,unmatched_row_568
+569,train,unmatched_row_569
+570,train,Immediate and Temporal Enhancement of Power Conversion Efficiency in Surface-Passivated Perovskite Solar Cells
+571,train,Natural Product Additive with Multifunctional Groups Enhancing the Efficiency and Stability of Perovskite Solar Cells
+572,train,Surface passivation using pyridinium iodide for highly efficient planar perovskite solar cells
+573,train,Over 24% Efficient Poly(vinylidene fluoride) (PVDF)-Coordinated Perovskite Solar Cells with a Photovoltage up to 1.22 V
+574,train,Highly Efficient Flexible Perovskite Solar Cells through Pentylammonium Acetate Modification with Certified Efficiency of 23.35%
+575,train,Pb-Reduced CsPb0.9Zn0.1I2Br Thin Films for Efficient Perovskite Solar Cells
+576,train,unmatched_row_576
+577,train,"Behrouznejad, F. et al., J. Mater. Chem. A 4, 13488–13498 (2016)"
+578,train,"Liang, P. W. et al., Adv. Energy Mater. 5, 1400960 (2015)"
+579,train,"Wu, R. et al., Org. Electron. 26, 265–272 (2015)"
+580,train,"Liu, J. et al., ChemPhysChem 18, 617–625 (2017)"
+581,train,Benzodithiophene-ThienopyrroledioneThienothiophene-based Random Copolymeric Hole Transporting Material for Perovskite Solar Cell
+582,train,"Yao, K. et al., Nano Energy, 40, 155–162 (2017)"
+583,train,"Yao, K. et al., Nano Energy, 40, 155–162 (2017)"
+584,train,TiO2/WO3 Bilayer as Electron T ransport Layer for Efficient Planar Perovskite Solar Cell with Efficiency Exceeding 20%
+585,train,Dual-Protection Strategy for High-Efficiency and Stable CsPbI2Br Inorganic Perovskite Solar Cells
+586,train,Trap state passivation by rational ligand molecule engineering toward efficient and stable perovskite solar cells exceeding 23% efficiency
+587,train,unmatched_row_587
+588,train,Red-Carbon-Quantum-Dot-Doped SnO2 Composite with Enhanced Electron Mobility for Efficient and Stable Perovskite Solar Cells
+589,train,"Huckaba, A. J. et al., Small Methods 1, 1700250 (2017)"
+590,train,"A holistic approach to interface stabilization for efficient perovskite solar modules with over 2,000-hour operational stability"
+591,train,"Liu, C. et al., J. Am. Chem. Soc., 140, 3825–3828 (2018)"
+592,train,Cation influence on carrier dynamics in perovskite solar cells
+593,train,Cu2ZnSnS4 as an efficient hole transporting material for low temperaturepaintable carbon electrode based perovskite solar cells
+594,train,Controlling competing photochemical reactions stabilizes perovskite solar cells
+595,train,"Kumar, Y. et al., Sol. Energy Mater. Sol. Cells 157, 10–17 (2016)"
+596,train,"Jošt, M. et al., ACS Photonics 4, 1232–1239 (2017)"
+597,train,Improved comprehensive performance of CsPbI2Br perovskite solar cells by modifying the photoactive layers with carbon nanodots
+598,train,Dual Interfacial Design for Efficient CsPbI2Br Perovskite Solar Cells with Improved Photostability
+599,train,"Wang, C. et al., RSC Adv. 7, 29944–29952 (2017)"
+600,train,"Dharani, S. et al., Nanoscale 6, 1675–1679 (2014)"
+601,train,"Zheng, J. et al.,  Sol. Energy Mater. Sol. Cells 168, 165–171 (2017)"
+602,train,"Gaml, E. A. et al., Sol. Energy Mater. Sol. Cells 168, 8–13 (2017)"
+603,train,Manipulating the film morphology evolution toward green solvent-processed perovskite solar cells
+604,train,Tailoring Passivation Molecular Structures for Extremely Small Open-Circuit Voltage Loss in Perovskite Solar Cells
+605,train,Fluorinated Interfaces for Efficient and Stable Low-Temperature Carbon-Based CsPbI2Br Perovskite Solar Cells
+606,train,"Jung, J. W. et al., RSC Adv. 4, 62971–62977 (2014)"
+607,train,"Hatamvand, M. et al., Optik (Stuttg). 140, 443–450 (2017)"
+608,train,Solvent selection for highly reproducible carbon-based mixed-cation hybridlead halide perovskite solar cells via adduct approach
+609,train,"Lim, K.-G. et al., Adv. Mater. 26, 6461–6466 (2014)"
+610,train,"Ryu, S. et al., Energy Environ. Sci. 7, 2614–2618 (2014)"
+611,train,Effect of Fluorine Substitution in a Hole Dopant on the Photovoltaic Performance of Perovskite Solar Cells
+612,train,unmatched_row_612
+613,train,unmatched_row_613
+614,train,"He, M. et al., Nat. Commun. 8, 16045 (2017)"
+615,train,A Universal Dopant-Free Polymeric Hole-Transporting Material for Efficient and Stable All-Inorganic and Organic–Inorganic Perovskite Solar Cells
+616,train,NbF5: A Novel α-Phase Stabilizer for FABased Perovskite Solar Cells with High Efficiency
+617,train,Stable perovskite solar cells with efficiency exceeding 24.8% and 0.3-V voltage loss
+618,train,"Bao, X. et al., J. Power Sources 297, 53–58 (2015)"
+619,train,unmatched_row_619
+620,train,Low-Temperature Atomic Layer Deposited Electron Transport Layers for Co-Evaporated Perovskite Solar Cells
+621,train,"Dao, V. D. et al., Thin Solid Films 593, 10–16 (2015)"
+622,train,"Bai, Y. et al., ChemSusChem 9, 2686–2691 (2016)"
+623,train,Combustion Synthesized Zinc Oxide ElectronTransport Layers for Efficient and Stable Perovskite Solar Cells
+624,train,"Chen, Y. et al., ACS Appl. Mater. Interfaces 7, 4471–4475 (2015)"
+625,train,On the Relation between the Open‐Circuit Voltage and Quasi‐Fermi Level Splitting in Efficient Perovskite Solar Cells
+626,train,unmatched_row_626
+627,train,unmatched_row_627
+628,train,unmatched_row_628
+629,train,"Han, F. et al., J. Power Sources 359, 577–584 (2017)"
+630,train,"Amini, M. et al., J. Mater. Chem. A 6, 2632–2642 (2018)"
+631,train,unmatched_row_631
+632,train,"Wang, H. et al., ACS Appl. Mater. Interfaces 9, 21756–21762 (2017)"
+633,train,"Wang, F. et al., Adv. Funct. Mater. 25, 1120–1126 (2015)"
+634,train,"Wei, Q. et al., RSC Adv. 6, 56807–56811 (2016)"
+635,train,One-step synthesis of low-cost perylenediimide-based cathode interfacial materials for efficient inverted perovskite solar cells
+636,train,Multifunctional Phosphorus-Containing Lewis Acid andBase Passivation Enabling Efficient and Moisture-StablePerovskite Solar Cells
+637,train,Fluorine-Containing Passivation Layer via Surface Chelation for Inorganic Perovskite Solar Cells
+638,train,"Jeon, S. et al., Org. Electron. physics, Mater. Appl. 37, 134–140 (2016)"
+639,train,"Qiu, L. et al., J. Phys. Chem. B 122, acs.jpcb.7b03921 (2017)"
+640,train,"Mali, S. S. et al., Nanoscale 8, 2664–2677 (2016)"
+641,train,"Jiang, X. et al., Sci. Rep. 7, 42564 (2017)"
+642,train,"Zhang, Y. et al., Chem. Commun. 52, 5674–5677 (2016)"
+643,train,A Universal Dopant-Free Polymeric Hole-Transporting Material for Efficient and Stable All-Inorganic and Organic–Inorganic Perovskite Solar Cells
+644,train,"Park, I. J. et al, J. Phys. Chem. C 119, 27285–27290 (2015)"
+645,train,"Ryu, S. et al., Energy Environ. Sci. 7, 2614–2618 (2014)"
+646,train,"Du, Y. et al., RSC Adv. 6, 83264–83272 (2016)"
+647,train,unmatched_row_647
+648,train,One-Source Strategy Boosting Dopant-Free Hole Transporting Layers for Highly Efficient and Stable CsPbI2Br Perovskite Solar Cells
+649,train,Bication Thiocyanate Salts for Advanced Performance of Wide-Band Gap Perovskite Solar Cells
+650,train,unmatched_row_650
+651,train,Anti-solvent engineering via potassium bromide additive for highly efficient and stable perovskite solar cells
+652,train,"Kim, J. H. et al., Adv. Mater. 27, 695–701 (2015)"
+653,train,A Multifunctional Polymer as an Interfacial Layer for Efficient and Stable Perovskite Solar Cells
+654,train,unmatched_row_654
+655,train,"Duan, J. et al., Int. J. Energy Res. 40, 806–813 (2016)"
+656,train,"Liu, C. et al., ACS Appl. Mater. Interfaces 7, 9066–9071 (2015)"
+657,train,"Jiang, X. et al., J. Phys. Chem. Lett. 7, 4142–4146 (2016)"
+658,train,unmatched_row_658
+659,train,"Mathies, F. et al., ACS Appl. Energy Mater. acsaem.8b00222 (2018). doi:10.1021/acsaem.8b00222"
+660,train,"Li, F. et al., Chem. Commun. 52, 5394–5397 (2016)"
+661,train,"Guo, J. J. et al., Sol. Energy 155, 121–129 (2017)"
+662,train,"Zhao, Y. et al., Faraday Discuss. 176, 301–312 (2014)"
+663,train,"Yue, Y. et al., J. Phys. Chem. C 119, 22847–22854 (2015)"
+664,train,Polymethyl Methacrylate as an Interlayer Between the Halide Perovskite and Copper Phthalocyanine Layers for Stable and Efficient Perovskite Solar Cells
+665,train,"Sabba, D. et al., J. Phys. Chem. C 119, 1763–1767 (2015)"
+666,train,Planar perovskite solar cells with long-term stability using ionic liquid additives
+667,train,Tin-Lead Perovskite Fabricated via Ethylenediamine Interlayer Guides to the Solar Cell Efficiency of 21.74%
+668,train,"Heo, J. H. et al., Nano Energy 15, 530–539 (2015)"
+669,train,"Xiong, J. et al., Org. Electron. 24, 106–112 (2015)"
+670,train,unmatched_row_670
+671,train,Optimal Interfacial Engineering with Different Length of Alkylammonium Halide for Efficient and Stable Perovskite Solar Cells
+672,train,"Duan, J. et al., Int. J. Energy Res. 40, 806–813 (2016)"
+673,train,Interfacial Defect Passivation and Stress Release via Multi-Active-Site Ligand Anchoring Enables Efficient and Stable Methylammonium-Free Perovskite Solar Cells
+674,train,"Huckaba, A. J. et al., Small Methods 1, 1700250 (2017)"
+675,train,Effect of Fluorine Substitution in a Hole Dopant on the Photovoltaic Performance of Perovskite Solar Cells
+676,train,"Li, H. et al., Angew. Chemie - Int. Ed. 53, 4085–4088 (2014)"
+677,train,Titanium-carbide MXenes for work function and interface engineering in perovskite solar cells
+678,train,unmatched_row_678
+679,train,"Wei, Q. et al., Sol. Energy 135, 654–661 (2016)"
+680,train,Modifying SnO2 with Polyacrylamide to Enhance the Performance of Perovskite Solar Cells
+681,train,"Malinkiewicz, O. et al., Adv. Energy Mater. 4, 1400345 (2014)"
+682,train,"Domanski, K. et al., Nat. Energy 3, 61–67 (2018)"
+683,train,Chlorobenzenesulfonic Potassium Salts as the Efficient Multifunctional Passivator for the Buried Interface in Regular Perovskite Solar Cells
+684,train,unmatched_row_684
+685,train,"Lee, Y. et al., J. Mater. Chem. A 5, 12729–12734 (2017)"
+686,train,Combustion Synthesized Zinc Oxide ElectronTransport Layers for Efficient and Stable Perovskite Solar Cells
+687,train,"Dai, S.-M. et al., Inorganica Chim. Acta 468, 146–151 (2017)"
+688,train,unmatched_row_688
+689,train,"Bi, D. et al., Nanoscale 5, 11686 (2013)"
+690,train,"Chen, Y. et al., Chem. Mater. 27, 1448–1451 (2015)"
+691,train,"Liu, X. et al., ChemSusChem 10, 968–975 (2017)"
+692,train,"Kırbıyık, Ç. et al., Appl. Surf. Sci. 423, 521–527 (2017)"
+693,train,"Chen, L.-C. et al., Mater. Sci. Semicond. Process. 56, 179–182 (2016)"
+694,train,"Li, H. et al., RSC Adv. 7, 30422–30427 (2017)"
+695,train,unmatched_row_695
+696,train,"Guerrero, A. et al., J. Phys. Chem. C 120, 8023–8032 (2016)"
+697,train,Interface‐Modification‐Induced Gradient Energy Band for Highly Efficient CsPbIBr2 Perovskite Solar Cells
+698,train,"Pascoe, A. R. et al., Nano Energy 22, 439–452 (2016)"
+699,train,Ionic additive engineering for stable planar perovskite solar cells with efficiency >22%
+700,train,"Hanusch, F. C. et al., J. Phys. Chem. Lett. 5, 2791–2795 (2014)"
+701,train,"Ye, J. et al., Sol. Energy 136, 505–514 (2016)"
+702,train,"Chen, H. W. et al., Sci. Rep. 6, 34319 (2016)"
+703,train,"Casaluci, S. et al., J. Power Sources 297, 504–510 (2015)"
+704,train,"Liu, J. et al., J. Mater. Chem. A 3, 11750–11755 (2015)"
+705,train,"Qiu, J. et al., Nanoscale 5, 3245 (2013)"
+706,train,"Yeo, J.-S. et al., Nano Energy 12, 96–104 (2015)"
+707,train,Methylammonium Chloride Induces Intermediate Phase Stabilization for Efficient Perovskite Solar Cells
+708,train,"Li, K. et al., Sci. Rep. 8, 442 (2018)"
+709,train,"Saliba, M. et al., Energy Environ. Sci. 9, 1989–1997 (2016)"
+710,train,unmatched_row_710
+711,train,unmatched_row_711
+712,train,"Li, J. et al., Nano Energy, 46, 331–337 (2018)"
+713,train,"Guerrero, A. et al., J. Phys. Chem. C 120, 8023–8032 (2016)"
+714,train,"Pratyusha, T. et al., Mater. Today Proc. 4, 6820–6826 (2017)"
+715,train,unmatched_row_715
+716,train,unmatched_row_716
+717,train,unmatched_row_717
+718,train,"Ye, Q.-Q. et al., ACS Energy Lett. 3, 875–882 (2018)"
+719,train,"Malinkiewicz, O. et al., Adv. Energy Mater. 4, 1400345 (2014)"
+720,train,Perovskite-polymer composite cross-linker approach for highly-stable and efficient perovskite solar cellsapproach for highly-stable and efficient perovskitesolar cells
+721,train,"Pang, S. et al., Chem. Mater. 26, 1485–1491 (2014)"
+722,train,"Seo, Y. H. et al., Appl. Mater. Today, 9, 598–604 (2017)"
+723,train,High-Performance Perovskite Solar Cells with Excellent Humidity and Thermo-Stability via
+724,train,Combustion Procedure Deposited SnO2 Electron Transport Layers for High Efficient
+725,train,Tailoring Passivation Molecular Structures for Extremely Small Open-Circuit Voltage Loss in Perovskite Solar Cells
+726,train,A Multifunctional Polymer as an Interfacial Layer for Efficient and Stable Perovskite Solar Cells
+727,train,Large-grain and smooth cesium doped CH3NH3PbI3perovskite films bycesium iodide post-treatment for improved solar cells
+728,train,unmatched_row_728
+729,train,"Yoon, H. et al., Energy Environ. Sci. 9, 2262–2266 (2016)"
+730,train,"Son, D.-Y. et al., J. Am. Chem. Soc. 140, jacs.7b10430 (2018)"
+731,train,Reconfiguration of interfacial energy band structure for high-performance inverted structure perovskite solar cells
+732,train,Performance of low-cost mixed cationic carbon-based solar cells prepared through compositional engineering under ambient conditions
+733,train,Passivation functionalized phenothiazine-based hole transport material for highly efficient perovskite solar cell with efficiency exceeding 22%
+734,train,unmatched_row_734
+735,train,"Dao, Q. D. et al., Org. Electron. physics, Mater. Appl. 43, 156–161 (2017)"
+736,train,"Cai, B. et al., Chinese J. Catal. 36, 1183–1190 (2015)"
+737,train,unmatched_row_737
+738,train,"Du, Y. et al., RSC Adv. 6, 83264–83272 (2016)"
+739,train,Promoting the Efficiency and Stability of CsPbIBr2-Based AllInorganic Perovskite Solar Cells through a Functional Cu2+DopingStrategy
+740,train,Intermolecular π–π Conjugation SelfAssembly to Stabilize Surface Passivation of Highly Efficient Perovskite Solar Cells
+741,train,"Kim, J. H. et al., Adv. Mater. 27, 695–701 (2015)"
+742,train,Acetic Acid Assisted Crystallization Strategy for High Efficiency and Long-T erm Stable Perovskite Solar Cell
+743,train,A Scalable Methylamine Gas Healing Strategy for High Efficiency Inorganic Perovskite Solar Cells
+744,train,unmatched_row_744
+745,train,Methylammonium Chloride Induces Intermediate Phase Stabilization for Efficient Perovskite Solar Cells
+746,train,Amidinium additives for high-performance perovskite solar cells
+747,train,"Liang, P. W. et al., Adv. Energy Mater. 5, 1400960 (2015)"
+748,train,"Zhou, Z. et al., Sol. Energy 136, 210–216 (2016)"
+749,train,unmatched_row_749
+750,train,Efficient and Stable Perovskite Solar Cells with a High Open-Circuit Voltage Over 1.2 V Achieved by a Dual-Side Passivation Layer
+751,train,"Kang, M. S. et al., ACS Appl. Mater. Interfaces 7, 22213–22217 (2015)"
+752,train,unmatched_row_752
+753,train,unmatched_row_753
+754,train,A Novel Anion Doping for Stable CsPbI2Br Perovskite Solar Cells with an Efficiency of 15.56% and an Open Circuit Voltage of 1.30 V
+755,train,Fluorine-Containing Passivation Layer via Surface Chelation for Inorganic Perovskite Solar Cells
+756,train,Highly Efficient Flexible Perovskite Solar Cells through Pentylammonium Acetate Modification with Certified Efficiency of 23.35%
+757,train,"Sun, X. et al., Nano Energy 28, 417–425 (2016)"
+758,train,"Gil-Escrig, L. et al., J. Phys. Chem. Lett. 6, 3743–3748 (2015)"
+759,train,"Wu, T. et al., J. Power Sources 365, 1–6 (2017)"
+760,train,Sodium fluoride sacrificing layer concept enables high-efficiency and stable methylammonium lead iodide perovskite solar cells
+761,train,"Zuo, L. et al., J. Am. Chem. Soc. 137, 2674–2679 (2015)"
+762,train,unmatched_row_762
+763,train,New Benzotrithiophene-Based Hole-Transporting Materials for Perovskite Solar Cells: Succinct Synthesis and PCE Improvement
+764,train,unmatched_row_764
+765,train,unmatched_row_765
+766,train,Dynamical Evolution of the 2D/3D Interface: A Hidden Driver behind Perovskite Solar Cell Instability
+767,train,"An, Q. et al., Nano Energy 39, 400–408 (2017)"
+768,train,"Batmunkh, M. et al., ACS Appl. Mater. Interfaces 9, 19945–19954 (2017)"
+769,train,"Ito, S. et al., ChemPhysChem 15, 1194–1200 (2014)"
+770,train,One-Source Strategy Boosting Dopant-Free Hole Transporting Layers for Highly Efficient and Stable CsPbI2Br Perovskite Solar Cells
+771,train,Highly Efficient Semitransparent Perovskite Solar Cells for Four Terminal PerovskiteSilicon Tandems
+772,train,"Heo, J. H. et al., Nat. Photonics 7, 486–491 (2013)"
+773,train,"Hao, F. et al., Nat. Photonics 8, 489–494 (2014)"
+774,train,unmatched_row_774
+775,train,Investigation of PCBM/ZnO and C60/BCP-based electron transport layer for high-performance p-i-n perovskite solar cells
+776,train,"Park, I. J. et al, J. Phys. Chem. C 119, 27285–27290 (2015)"
+777,train,"Krishna, A. et al., Chem. Sci. 5, 2702–2709 (2014)"
+778,train,"Heo, J. H. et al., Nat. Photonics 7, 486–491 (2013)"
+779,train,unmatched_row_779
+780,train,unmatched_row_780
+781,train,Intermolecular π–π Conjugation SelfAssembly to Stabilize Surface Passivation of Highly Efficient Perovskite Solar Cells
+782,train,unmatched_row_782
+783,train,Synergistic Defect Passivation by the Treatment of Ionic Liquids for Efficient and Stable Perovskite Solar Cells
+784,train,Molecular doping mechanism for efficient and stable formamidine-cesium perovskite solar cells
+785,train,"Chang, C. Y. et al., Chem. Mater. 27, 7119–7127 (2015)"
+786,train,"Wang, K.-C. et al., ACS Appl. Mater. Interfaces 6, 11851–11858 (2014)"
+787,train,unmatched_row_787
+788,train,"Chen, Y. et al., ACS Appl. Mater. Interfaces 7, 4471–4475 (2015)"
+789,train,Bilateral alkylamine for suppressing charge recombination and improving stability in bladecoated perovskite solar cells
+790,train,"Chen, H. et al., Nano Energy 15, 216–226 (2015)"
+791,train,Unveiling the operation mechanism of layered perovskite solar cells
+792,train,Surface Reconstruction Engineering with Synergistic Effect of Mixed‐Salt Passivation Treatment toward Efficient and Stable Perovskite Solar Cells
+793,train,Precise Stress Control of Inorganic Perovskite Films for Carbon-Based Solar Cells with an Ultrahigh Voltage of 1.622 V
+794,train,"Son, D.-Y. et al., J. Am. Chem. Soc. 140, jacs.7b10430 (2018)"
+795,train,Red-Carbon-Quantum-Dot-Doped SnO2 Composite with Enhanced Electron Mobility for Efficient and Stable Perovskite Solar Cells
+796,train,Investigation of Oxygen Passivation for HighPerformance AllInorganic Perovskite Solar Cells
+797,train,Enhanced Perovskite Solar Cell Stability and Efficiency via Multi-Functional Quaternary Ammonium Bromide Passivation
+798,train,"Niu, J. et al., Org. Electron. physics, Mater. Appl. 48, 165–171 (2017)"
+799,train,Functional molecule modified SnO2 nanocrystal films toward efficient and moisture-stable perovskite solar cells
+800,train,"Kim, J. et al., Sci. Rep. 6, 27773 (2016)"
+801,train,"Cai, B. et al., Energy Environ. Sci. 6, 1480 (2013)"
+802,train,Low-Temperature Processed Carbon Electrode-Based Inorganic Perovskite Solar Cells with Enhanced Photovoltaic Performance and Stability
+803,train,Improving Contact and Passivation of Buried Interface for High-Efficiency and Large-Area Inverted Perovskite Solar Cells
+804,train,"Hao, F. et al., Nat. Photonics 8, 489–494 (2014)"
+805,train,Chlorinated Fullerene Dimers for Interfacial EngineeringToward Stable Planar Perovskite Solar Cells with 22.3%Efficiency
+806,train,"Dao, V. D. et al., Thin Solid Films 593, 10–16 (2015)"
+807,train,Constructing All-Inorganic Perovskite/Fluoride Nanocomposites for Efficient and Ultra-Stable Perovskite Solar Cells
+808,train,"Zhang, J. and Pauporté, T., J. Phys. Chem. C 119, 14919–14928 (2015)"
+809,train,unmatched_row_809
+810,train,"Cai, F. et al., J. Mater. Chem. A 5, 9402–9411 (2017)"
+811,train,unmatched_row_811
+812,train,"Liu, Z. et al., J. Mater. Chem. A 5, 6597–6605 (2017)"
+813,train,"Chen, C. et al., ACS Energy Letters 2, 497–503 (2017)"
+814,train,"Lan, C. et al., CrystEngComm 18, 9243–9251 (2016)"
+815,train,"Niu, G. et al., Nano Energy 27, 87–94 (2016)"
+816,train,unmatched_row_816
+817,train,"Dar, M. I. et al., Adv. Funct. Mater. 27, 1701433 (2017)"
+818,train,"Ran, C. et al., J. Mater. Chem. A, 4, 8566–8572 (2016)."
+819,train,Amidinium additives for high-performance perovskite solar cells
+820,train,Fabrication of Efficient and Stable CsPbI3 Perovskite Solar Cells through Cation Exchange Process
+821,train,Planar p–n homojunction perovskite solar cells with efficiency exceeding 21.3%
+822,train,"Seo, Y. H. et al., Appl. Mater. Today, 9, 598–604 (2017)"
+823,train,Stable and High-Efficiency MethylammoniumFree Perovskite Solar Cells
+824,train,"Heo, J. H. et al., Nat. Photonics 7, 486–491 (2013)"
+825,train,"Choi, H. et al., Chem. - A Eur. J. 20, 10894–10899 (2014)"
+826,train,Ionic-Liquid-Perovskite Capping Layer for Stable 24.33%-Efficient Solar Cell
+827,train,Over 20% Efficiency in MethylammoniumLead Iodide Perovskite Solar Cells with Enhanced Stability via “in Situ Solidification” of the TiO2 Compact Layer
+828,train,Improvements in Efficiency and Stability of Perovskite Solar Cells Using a Cesium Chloride Additive
+829,train,Influence of Cl Incorporation in Perovskite Precursor on the Crystal Growth and Storage
+830,train,"Wang, Q. et al., Energy Environ. Sci. 7, 2359–2365 (2014)"
+831,train,"Dai, S.-M. et al., Inorganica Chim. Acta 468, 146–151 (2017)"
+832,train,Dimers of diethynyl-conjugated zinc-phthalocyanine as hole selective layers for perovskite solar cell fabrication
+833,train,unmatched_row_833
+834,train,"Zhao, D. et al., Nat. Energy 2, 17018 (2017)"
+835,train,"Mohd Yusoff, A. R. bin et al., Nanoscale 8, 6328–6334 (2016)"
+836,train,"Zhou, Z. et al., RSC Adv. 6, 78585–78594 (2016)"
+837,train,"Lv, S. et al., Chem. Commun. 50, 6931 (2014)"
+838,train,"Bi, D. et al., J. Phys. Chem. Lett. 4, 1532–1536 (2013)"
+839,train,Alkali Chlorides for the Suppression of the Interfacial Recombination in Inverted Planar Perovskite Solar Cells
+840,train,"Son, D.-Y. et al., J. Am. Chem. Soc. 140, jacs.7b10430 (2018)"
+841,train,"Lee, H. et al., Sci. Rep. 8, 5590 (2018)"
+842,train,"Heo, J. H. et al., Nano Energy 15, 530–539 (2015)"
+843,train,RbCs(MAFA)PbI3 perovskite solar cell with 22.81% efficiency using the precise ions cascade regulation
+844,train,High-Performance Perovskite Solar Cells with Enhanced Environmental Stability Based on a (p-FC6H4C2H4NH3)2[PbI4] Capping Layer
+845,train,"Wu, H. et al., Org. Electron. physics, Mater. Appl. 45, 302–307 (2017)"
+846,train,Interfacial Residual Stress Relaxation in Perovskite Solar Cells with Improved Stability
+847,train,"Liu, C. et al., J. Am. Chem. Soc., 140, 3825–3828 (2018)"
+848,train,"Yang, L. et al., ACS Appl. Mater. Interfaces 7, 14614–14619 (2015)"
+849,train,"Bai, S. et al., Electrochim. Acta 190, 775–779 (2016)"
+850,train,"Jeon, N. J. et al., J. Am. Chem. Soc. 135, 19087–19090 (2013)"
+851,train,"Gao, L.-L. et al., J. Mater. Chem. A 5, 1548–1557 (2017)"
+852,train,Artemisinin-passivated mixed-cation perovskite films for durable flexible perovskite solar cells with over 21% efficiency
+853,train,unmatched_row_853
+854,train,Hydroxylated non-fullerene acceptor for highly efficient inverted perovskite solar cells
+855,train,High-performance large-area blade-coated perovskite solar cells with low ohmic loss for low lighting indoor applications
+856,train,unmatched_row_856
+857,train,"Liu, Y. et al., RSC Adv. 7, 1206–1214 (2017)"
+858,train,"Liu, J. et al., ChemPhysChem 18, 617–625 (2017)"
+859,train,Controlling competing photochemical reactions stabilizes perovskite solar cells
+860,train,Planar perovskite solar cells with long-term stability using ionic liquid additives
+861,train,unmatched_row_861
+862,train,"Zhang, Y. et al., Org. Electron. physics, Mater. Appl. 30, 281–288 (2016)"
+863,train,Linked Nickel Oxide/Perovskite Interface Passivation for High-Performance Textured Monolithic Tandem Solar Cells
+864,train,unmatched_row_864
+865,train,"Chen, W.-Y. et al., J. Mater. Chem. A 3, 19353–19359 (2015)"
+866,train,"Ye, J. et al., Sol. Energy 136, 505–514 (2016)"
+867,train,Polymethyl Methacrylate as an Interlayer Between the Halide Perovskite and Copper Phthalocyanine Layers for Stable and Efficient Perovskite Solar Cells
+868,train,Stable α-FAPbI3 in Inverted Perovskite Solar Cells with Efficiency Exceeding 22% via a Self-Passivation Strategy
+869,train,"Jiang, X. et al., J. Phys. Chem. Lett. 7, 4142–4146 (2016)"
+870,train,Critical role of interface contact modulation in realizing low-temperaturefabrication of efficient and stable CsPbIBr2perovskite solar cells
+871,train,Enhancing efficiency and stability of inverted structure perovskite solar cells with fullerene C60 doped PC61BM electron transport layer
+872,train,unmatched_row_872
+873,train,unmatched_row_873
+874,train,"Bashir, A. et al., Nanoscale 10, 2341–2350 (2018)"
+875,train,Modifying SnO2 with Polyacrylamide to Enhance the Performance of Perovskite Solar Cells
+876,train,Effective Passivation with Self-Organized Molecules for Perovskite Photovoltaics
+877,train,"Aeineh, N. et al., ACS Appl. Mater. Interfaces 9, 13181–13187 (2017)"
+878,train,"Consistent Device Simulation Model Describing Perovskite Solar Cells in SteadyState, Transient, and Frequency Domain"
+879,train,Combustion Synthesized Zinc Oxide ElectronTransport Layers for Efficient and Stable Perovskite Solar Cells
+880,train,"Seo, Y. H. et al., Appl. Mater. Today, 9, 598–604 (2017)"
+881,train,"Kang, R. et al., Nano Energy 27, 175–184 (2016)"
+882,train,unmatched_row_882
+883,train,"Qing, J. et al., Org. Electron. physics, Mater. Appl. 38, 144–149 (2016)"
+884,train,Perovskite Ink with an Ultrawide Processing Window for Efficient and Scalable Perovskite Solar Cells in Ambient Air
+885,train,LiTFSI-Free spiro-OMeTAD-Based Perovskite Solar Cells with Power ConversionEfficiencies Exceeding 19%
+886,train,25.24%-Efficiency FACsPbI3 Perovskite Solar Cells Enabled by Intermolecular Esterification Reaction of DL-Carnitine Hydrochloride
+887,train,"Wang, N. et al., Adv. Energy Mater. 7, 1700522 (2017)"
+888,train,Chlorinated Fullerene Dimers for Interfacial EngineeringToward Stable Planar Perovskite Solar Cells with 22.3%Efficiency
+889,train,Heterogeneous lead iodide obtains perovskite solar cells with efficiency of 24.27%
+890,train,"Hu, W. et al., J. Mater. Chem. A 5, 1434–1441 (2017)"
+891,train,Mesostructured perovskite solar cells based on Zn2SnO4 Single Crystal Mesoporous Layer with efficiency of 18.32%
+892,train,"Alsari, M. et al., Sci. Rep., 8, 5977 (2018)"
+893,train,Defect control for high-efficiency all-inorganic CsPbBr3 perovskite solar cells via hydrophobic polymer interface passivation
+894,train,"Wozny, S. et al., Chem. Mater. 27, 4814–4820 (2015)"
+895,train,"Liu, D., Yang, J. and Kelly, T. L., J. Am. Chem. Soc. 136, 17116–17122 (2014)"
+896,train,Fluorine-Containing Passivation Layer via Surface Chelation for Inorganic Perovskite Solar Cells
+897,train,CsPbCl3-Cluster-Widened Bandgap and Inhibited Phase Segregation in a Wide-Bandgap Perovskite and its Application to NiOx-Based Perovskite/Silicon Tandem Solar Cells
+898,train,unmatched_row_898
+899,train,"Behrouznejad, F. et al., J. Mater. Chem. A 4, 13488–13498 (2016)"
+900,train,Bication Thiocyanate Salts for Advanced Performance of Wide-Band Gap Perovskite Solar Cells
+901,train,"Liu, X. et al., ChemSusChem 10, 968–975 (2017)"
+902,train,Homologous Bromides Treatment for Improving the Open-Circuit Voltage of Perovskite Solar Cells
+903,train,"Kırbıyık, Ç. et al., Appl. Surf. Sci. 423, 521–527 (2017)"
+904,train,"Lin, W. K. et al., Vaccum 140, 82–88 (2017)"
+905,train,Coordination modulated passivation for stable organic-inorganic perovskite solar cells
+906,train,Toward high-performance semitransparent perovskite solar cells: interfacial modification and charge extraction perspectives
+907,train,"Lin, Y. et al., Adv. Mater., 29, 1700607 (2017)"
+908,train,"Xue, Q. et al., Adv. Energy Mater. 7, 1602333 (2017)"
+909,train,Grain Boundary and Interface Passivation with Core–Shell Au@ CdS Nanospheres for High‐Efficiency Perovskite Solar Cells
+910,train,unmatched_row_910
+911,train,"Liu, C. et al., J. Am. Chem. Soc., 140, 3825–3828 (2018)"
+912,train,A Multifunctional Polymer as an Interfacial Layer for Efficient and Stable Perovskite Solar Cells
+913,train,"Ng, C. H. et al., Sci. Rep. 8, 2482 (2018)"
+914,train,Interfacial Molecular Doping and Energy Level Alignment Regulation for Perovskite Solar Cells with Efficiency Exceeding 23%
+915,train,"Zhang, Y. et al., Chem. Commun. 52, 5674–5677 (2016)"
+916,train,"Chen, Z. et al., J. Power Sources 351, 123–129 (2017)"
+917,train,unmatched_row_917
+918,train,unmatched_row_918
+919,train,Bilateral alkylamine for suppressing charge recombination and improving stability in bladecoated perovskite solar cells
+920,train,Highly stable and Efficient Perovskite Solar Cells Based on FAMA-Perovskite-Cu:NiO Composites with 20.7% Efficiency and 80.5% Fill Factor
+921,train,"Liang, L. et al., ACS Appl. Mater. Interfaces 6, 20585–20589 (2014)"
+922,train,"Yue, Y. et al., J. Phys. Chem. C 119, 22847–22854 (2015)"
+923,train,"Pratyusha, T. et al., Mater. Today Proc. 4, 6820–6826 (2017)"
+924,train,"Zhao, X. et al., Nano Lett. 18, 2442–2449 (2018)"
+925,train,Influence of hole transport material ionization energy on the performance of perovskite solar cells
+926,train,High-Performance Perovskite Solar Cells with Enhanced Environmental Stability Based on a (p-FC6H4C2H4NH3)2[PbI4] Capping Layer
+927,train,"Kavadiya, S. et al., Adv. Energy Mater. 7, 1700210 (2017)"
+928,train,Effect of Fluorine Substitution in a Hole Dopant on the Photovoltaic Performance of Perovskite Solar Cells
+929,train,unmatched_row_929
+930,train,unmatched_row_930
+931,train,"Kim, J. H. et al., Adv. Mater. 27, 695–701 (2015)"
+932,train,Effective Passivation with Self-Organized Molecules for Perovskite Photovoltaics
+933,train,High-Efficiency Perovskite Solar Cells with Imidazolium-Based Ionic Liquid for Surface Passivation and Charge Transport
+934,train,"Zhang, J. and Pauporté, T., J. Phys. Chem. C 119, 14919–14928 (2015)"
+935,train,Highly stable and Efficient Perovskite Solar Cells Based on FAMA-Perovskite-Cu:NiO Composites with 20.7% Efficiency and 80.5% Fill Factor
+936,train,"Dopant‐Free, Donor–Acceptor‐Type Polymeric Hole‐Transporting Materials for the Perovskite Solar Cells with Power ConversionEfficiencies over 20%"
+937,train,Improved perovskite crystallization via antisolvent-assisted processed using additive engineering for efficient perovskite solar cells
+938,train,unmatched_row_938
+939,train,Constructing All-Inorganic Perovskite/Fluoride Nanocomposites for Efficient and Ultra-Stable Perovskite Solar Cells
+940,train,Controllable Heterogenous Seeding-Induced Crystallization for High-Efficiency FAPbI3-Based Perovskite Solar Cells Over 24%
+941,train,"Gu, Z. et al., Sol. Energy Mater. Sol. Cells 140, 396–404 (2015)"
+942,train,"Niu, G. et al., J. Mater. Chem. A , 6, 4721–4728 (2018)"
+943,train,unmatched_row_943
+944,train,In-Situ Surface Regulation of 3D Perovskite Using Diethylammonium Iodide for High-efficient Perovskite Solar Cells
+945,train,unmatched_row_945
+946,train,unmatched_row_946
+947,train,"Ito, S. et al., J. Phys. Chem. Lett. 6, 881–886 (2015)"
+948,train,"Yang, S. et al., J. Mater. Chem. A 4, 9430–9436 (2016)"
+949,train,"Li, J. et al., Nano Energy, 46, 331–337 (2018)"
+950,train,unmatched_row_950
+951,train,unmatched_row_951
+952,train,Highly efficient and stable ZnO-based perovskite solar cells enabled by a self-assembled monolayer as the interface linker
+953,train,"Dopant-Free, Amorphous–Crystalline Heterophase SnO2 Electron Transport Bilayer Enables >20% Efficiency in Triple-Cation Perovskite Solar Cells"
+954,train,Enhancing Efficiency and Stability of Perovskite Solar Cells via Photosensitive Molecule-Assisted Defect Passivation
+955,train,Manipulating the film morphology evolution toward green solvent-processed perovskite solar cells
+956,train,"Dharani, S. et al., Nanoscale 6, 1675–1679 (2014)"
+957,train,Surface Passivation of Lead Halide Perovskite Solar Cells by a Bifacial Donor−π–Donor Molecule
+958,train,Tailoring Passivation Molecular Structures for Extremely Small Open-Circuit Voltage Loss in Perovskite Solar Cells
+959,train,"Perumallapelli, G. R. et al., Org. Electron. physics, Mater. Appl. 31, 142–148 (2016)"
+960,train,"Tian, H. et al., ChemSusChem 7, 2150–2153 (2014)"
+961,train,unmatched_row_961
+962,train,unmatched_row_962
+963,train,High-performance perovskite solar cells based on dopant-free hole-transporting material fabricated by a thermal-assisted blade-coating method with efficiency exceeding 21%
+964,train,"Brus, V. V. et al., Adv. Electron. Mater., 3, 1600438 (2017)"
+965,train,Ionic Liquid Stabilized Perovskite Solar Modules with Power Conversion Efficiency Exceeding 20%
+966,train,Cyclopentadiene-Based Hole-Transport Material for Cost-Reduced Stabilized Perovskite Solar Cells with Power Conversion Efficiencies Over 23%
+967,train,Highly electroluminescent and stable inorganic CsPbI2Br perovskite solar cell enabled by balanced charge transfer
+968,train,Lewis-Base Containing spiro Type Hole Transporting Materials for High-Performance Perovskite Solar Cells with Efficiency Approaching 20%
+969,train,"Ng, C. H. et al., Sci. Rep. 8, 2482 (2018)"
+970,train,Solvent selection for highly reproducible carbon-based mixed-cation hybridlead halide perovskite solar cells via adduct approach
+971,train,The Effect of Cs/FA Ratio on the Long-Term Stability of Mixed Cation Perovskite Solar Cells
+972,train,"A holistic approach to interface stabilization for efficient perovskite solar modules with over 2,000-hour operational stability"
+973,train,Polymethyl Methacrylate as an Interlayer Between the Halide Perovskite and Copper Phthalocyanine Layers for Stable and Efficient Perovskite Solar Cells
+974,train,"Lan, C. et al., CrystEngComm 18, 9243–9251 (2016)"
+975,train,"Kang, M. S. et al., ACS Appl. Mater. Interfaces 7, 22213–22217 (2015)"
+976,train,"Cheng, N. et al., Electrochim. Acta 246, 990–996 (2017)"
+977,train,Balancing crystallization rate in a mixed Sn–Pb perovskite film for efficient and stable perovskite solar cells of more than 20% efficiency
+978,train,"Wang, F. et al., Nanoscale 8, 11882–11888 (2016)"
+979,train,Bulk Restructure of Perovskite Films via Surface Passivation for High-Performance Solar Cells
+980,train,Tetrahydrofuran as Solvent for P3HT:F4- TCNQ Hole-TransportingLayer to Increase the Efficiency and Stability of FAPbI3-basedPerovskite Solar Cell
+981,train,"Tavakoli, M. M. et al., J. Phys. Chem. C 120, 19531–19536 (2016)"
+982,train,"Ryu, S. et al., Energy Environ. Sci. 7, 2614–2618 (2014)"
+983,train,"Krishna, A. et al., Chem. Sci. 5, 2702–2709 (2014)"
+984,train,Combustion Synthesized Zinc Oxide ElectronTransport Layers for Efficient and Stable Perovskite Solar Cells
+985,train,"Liu, J. et al., ChemPhysChem 18, 617–625 (2017)"
+986,train,Promoting the Efficiency and Stability of CsPbIBr2-Based AllInorganic Perovskite Solar Cells through a Functional Cu2+DopingStrategy
+987,train,Enhancing efficiency and stability of inverted structure perovskite solar cells with fullerene C60 doped PC61BM electron transport layer
+988,train,"Xu, X. et al., J. Power Sources 360, 157–165 (2017)"
+989,train,Indium doped CsPbI3 films for inorganic perovskite solar cells with efficiency exceeding 17%
+990,train,"Qin, P. et al., Nanoscale 6, 1508–1514 (2014)"
+991,train,"Gong, G. et al., Org. Electron. physics, Mater. Appl. 35, 171–175 (2016)"
+992,train,"Nejand, B. A. et al., Sci. Rep. 6, 33649 (2016)"
+993,train,unmatched_row_993
+994,train,"Chang, C.-Y. et al., J. Mater. Chem. A, 6, 4179–4188 (2018)"
+995,train,"Erten-Ela, S. et al., New J. Chem. 40, 2829–2834 (2016)"
+996,train,"Islavath, N. et al., J. Energy Chem. 26, 584–591 (2017)"
+997,train,unmatched_row_997
+998,train,"An, Q. et al., Nano Energy 39, 400–408 (2017)"
+999,train,"An, Q. et al., Nano Energy 39, 400–408 (2017)"
+1000,train,"Sun, W. et al., Nanoscale 8, 15954–15960 (2016)"
+1001,train,Balancing crystallization rate in a mixed Sn–Pb perovskite film for efficient and stable perovskite solar cells of more than 20% efficiency
+1002,train,Mesostructured perovskite solar cells based on Zn2SnO4 Single Crystal Mesoporous Layer with efficiency of 18.32%
+1003,train,25.24%-Efficiency FACsPbI3 Perovskite Solar Cells Enabled by Intermolecular Esterification Reaction of DL-Carnitine Hydrochloride
+1004,train,High-performance perovskite solar cells based on dopant-free hole-transporting material fabricated by a thermal-assisted blade-coating method with efficiency exceeding 21%
+1005,train,"Bag, M. et al., Mater. Lett. 164, 472–475 (2016)"
+1006,train,"Yang, Z. et al., Nano Energy 15, 670–678 (2015)"
+1007,train,"Wu, C.-G. et al., Energy Environ. Sci. 8, 2725–2733 (2015)"
+1008,train,"Wu, W.-Q. et al., Nat. Commun., 9, 1625 (2018)"
+1009,train,"Ding, B. et al., J. Mater. Chem. A 5, 6840–6848 (2017)"
+1010,train,"Zhou, Z. et al., Sol. Energy 136, 210–216 (2016)"
+1011,train,1000 h Operational Lifetime Perovskite SolarCells by Ambient Melting Encapsulation
+1012,train,"Wang, C. et al., RSC Adv. 7, 29944–29952 (2017)"
+1013,train,unmatched_row_1013
+1014,train,"Cao, D. H. et al., J. Am. Chem. Soc. 137, 7843–7850 (2015)"
+1015,train,Efficient and stable perovskite solar cells via shortwave infrared polymer passivation
+1016,train,"Aeineh, N. et al., ACS Appl. Mater. Interfaces 9, 13181–13187 (2017)"
+1017,train,"Liu, X. et al., ChemSusChem 10, 968–975 (2017)"
+1018,train,Novel Surface Passivation for Stable FA0.85MA0.15PbI3 Perovskite Solar Cells with 21.6% Efficiency
+1019,train,"Kwon, Y. S. et al., Energy Environ. Sci. 7, 1454 (2014)"
+1020,train,"Hao, F. et al., J. Am. Chem. Soc. 136, 8094–8099 (2014)"
+1021,train,Bication Thiocyanate Salts for Advanced Performance of Wide-Band Gap Perovskite Solar Cells
+1022,train,Inverted All-Inorganic CsPbI2Br Perovskite Solar Cells with Promoted Efficiency and Stability by Nickel Incorporation
+1023,train,"Ke, W. et al., Adv. Mater. 28, 5214–5221 (2016)"
+1024,train,Novel dopant-free hole transport materials enabling 20.9% efficiency in perovskite solar cells
+1025,train,"Guo, Y. et al., Sol. Energy Mater. Sol. Cells 178, 186–192 (2018)"
+1026,train,Strain Relaxation and Light Management in Tin-Lead Perovskite Solar Cells to Achieve High Efficiencies
+1027,train,"Huang, Y. T. et al., Electrochim. Acta 236, 131–139 (2017)"
+1028,train,Dual-Protection Strategy for High-Efficiency and Stable CsPbI2Br Inorganic Perovskite Solar Cells
+1029,train,"Wu, W. Q. et al., J. Power Sources 329, 17–22 (2016)"
+1030,train,unmatched_row_1030
+1031,train,Simultaneous Passivation of the SnO2/Perovskite Interface and Perovskite Absorber Layer in Perovskite Solar Cells Using KF Surface Treatment
+1032,train,Optimization of TiO2 paste concentration employed as electron transport layers in fully ambient air processed perovskite solar cells with a low-cost architecture
+1033,train,"Cohen, B.-E. et al., Adv. Funct. Mater. 27, 1604733 (2017)"
+1034,train,"Song, J. et al., Sol. Energy Mater. Sol. Cells 144, 623–630 (2016)"
+1035,train,"Zhang, M.-D. et al., Dye. Pigment. 146, 589–595 (2017)"
+1036,train,"Son, D. Y. et al., J. Phys. Chem. C 119, 10321–10328 (2015)"
+1037,train,"Chen, W. et al., Energy Environ. Sci. 8, 629–640 (2015)"
+1038,train,"Li, D. et al., Sol. Energy 131, 176–182 (2016)"
+1039,train,"Hsu, K. C. et al., Org. Electron. physics, Mater. Appl., 57, 221–225 (2018)"
+1040,train,unmatched_row_1040
+1041,train,"Zhang, C. et al., Nanoscale 9, 2852–2864 (2017)"
+1042,train,Revealing the Mechanism of π Aromatic Molecule as an Effective Passivator and Stabilizer in Highly Efficient Wide-Bandgap Perovskite Solar Cells
+1043,train,"Wang, Z. et al., Chem. Mater. 27, 7149–7155 (2015)"
+1044,train,"Zhang, H. et al., Adv. Mater. 29, 1604695 (2017)"
+1045,train,Bonding Strength Regulates Anchoring-Based SelfAssembly Monolayers for Efficient and Stable Perovskite Solar Cells
+1046,train,Chlorinated Fullerene Dimers for Interfacial EngineeringToward Stable Planar Perovskite Solar Cells with 22.3%Efficiency
+1047,train,Morphology control of SnO2 layer by solvent engineering for efficient perovskite solar cells
+1048,train,Precise Control of Crystal Growth for Highly Efficient CsPbI2Br Perovskite Solar Cells
+1049,train,"Jeon, N. J. et al., Nature 517, 476–480 (2015)"
+1050,train,unmatched_row_1050
+1051,train,Compositional and Interfacial Engineering Yield High-Performance and Stable p-i-n Perovskite Solar Cells and Mini-Modules
+1052,train,"Luo, Q. et al., J. Mater. Chem. A 3, 15996–16004 (2015)"
+1053,train,"Cheng, N. et al., Electrochim. Acta 246, 990–996 (2017)"
+1054,train,Multifunctional potassium thiocyanate interlayer for eco-friendly tin perovskite indoor and outdoor photovoltaics
+1055,train,unmatched_row_1055
+1056,train,"Kulbak, M. et al., J. Phys. Chem. Lett. 6, 2452–2456 (2015)"
+1057,train,FAPbI3-Based Perovskite Solar Cells Employing Hexyl-Based Ionic Liquid with an Efficiency Over 20% and Excellent Long-Term Stability
+1058,train,Vacuum-Assisted Growth of Low-Bandgap Thin Films(FA0.8MA0.2Sn0.5Pb0.5I3) for All-Perovskite T andem Solar Cells
+1059,train,"Duan, J. et al., Int. J. Energy Res. 40, 806–813 (2016)"
+1060,train,"Alsari, M. et al., Sci. Rep., 8, 5977 (2018)"
+1061,train,"Hwang, K. et al., Adv. Mater. 27, 1241–1247 (2015)"
+1062,train,Interface engineering of low temperature processed all-inorganic CsPbI2Br perovskite solar cells toward PCE exceeding 14%
+1063,train,"Mabrouk, S. et al., Sustain. Energy Fuels 1, 2162–2171 (2017)"
+1064,train,"Malinkiewicz, O. et al., Adv. Energy Mater. 4, 1400345 (2014)"
+1065,train,Highly Efficient Semitransparent Perovskite Solar Cells for Four Terminal PerovskiteSilicon Tandems
+1066,train,Improved comprehensive performance of CsPbI2Br perovskite solar cells by modifying the photoactive layers with carbon nanodots
+1067,train,Chemical Composition and Phase Evolution in DMAI-Derived Inorganic Perovskite SolarCells
+1068,train,"Zhang, H. et al., Chem. Commun. 50, 5020 (2014)"
+1069,train,"Huang, Y. T. et al., Electrochim. Acta 236, 131–139 (2017)"
+1070,train,unmatched_row_1070
+1071,train,Linked Nickel Oxide/Perovskite Interface Passivation for High-Performance Textured Monolithic Tandem Solar Cells
+1072,train,Investigation of PCBM/ZnO and C60/BCP-based electron transport layer for high-performance p-i-n perovskite solar cells
+1073,train,"Bao, X. et al., J. Power Sources 297, 53–58 (2015)"
+1074,train,"Pang, S. et al., Chem. Mater. 26, 1485–1491 (2014)"
+1075,train,unmatched_row_1075
+1076,train,Pb-Reduced CsPb0.9Zn0.1I2Br Thin Films for Efficient Perovskite Solar Cells
+1077,train,"Mohd Yusoff, A. R. bin et al., Nanoscale 8, 6328–6334 (2016)"
+1078,train,Low-Temperature Processed Carbon Electrode-Based Inorganic Perovskite Solar Cells with Enhanced Photovoltaic Performance and Stability
+1079,train,"Zong, X. et al., Tetrahedron 73, 3398–3405 (2017)"
+1080,train,unmatched_row_1080
+1081,train,"Mali, S. S. et al.,  J. Mater. Chem. A 5, 12340–12353 (2017)"
+1082,train,"Ryu, S. et al., Energy Environ. Sci. 7, 2614–2618 (2014)"
+1083,train,Perovskite-polymer composite cross-linker approach for highly-stable and efficient perovskite solar cellsapproach for highly-stable and efficient perovskitesolar cells
+1084,train,High-performance perovskite solar cells based on dopant-free hole-transporting material fabricated by a thermal-assisted blade-coating method with efficiency exceeding 21%
+1085,train,unmatched_row_1085
+1086,train,"Li, C. et al., ACS Appl. Mater. Interfaces 7, 15117–15122 (2015)"
+1087,train,"Li, F. et al., Adv. Funct. Mater. 28, 1706377 (2018)"
+1088,train,Ionic additive engineering for stable planar perovskite solar cells with efficiency >22%
+1089,train,Simultaneous Enhanced Efficiency and Stability of Perovskite Solar Cells Using Adhesive Fluorinated Polymer Interfacial Material
+1090,train,"Wang, Z. et al., Chem. Mater. 27, 7149–7155 (2015)"
+1091,train,Unraveling Doping Capability of Conjugated Polymersfor Strategic Manipulation of Electric Dipole Layer towardEfficient Charge Collection in Perovskite Solar Cells
+1092,train,"Ye, S. et al., Nano Lett. 15, 3723–3728 (2015)"
+1093,train,Enhancing Efficiency and Stability of Perovskite Solar Cells via Photosensitive Molecule-Assisted Defect Passivation
+1094,train,Fluorinated Interfaces for Efficient and Stable Low-Temperature Carbon-Based CsPbI2Br Perovskite Solar Cells
+1095,train,"Nagarjuna, P. et al., Electrochim. Acta 151, 21–26 (2014)"
+1096,train,Efficient and Stable Perovskite Solar Cells Using Bathocuproine Bilateral-Modified Perovskite Layers
+1097,train,High-performance hole conductor-free perovskitesolar cell using a carbon nanotube counter electrode
+1098,train,"Park, S. M. et al., Sol. Energy Mater. Sol. Cells 155, 14–19 (2016)"
+1099,train,"Chang, C. Y. et al., Chem. Mater. 27, 5122–5130 (2015)"
+1100,train,Vacuum-Free and Solvent-Free Deposition of Electrodes for Roll-to-Roll Fabricated Perovskite Solar Cells
+1101,train,"Ng, C. H. et al., Sci. Rep. 8, 2482 (2018)"
+1102,train,"Yao, K. et al., Chem. Mater. 28, 3131–3138 (2016)"
+1103,train,"Hao, Q. et al., J. Alloys Compd. 671, 11–16 (2016)"
+1104,train,"Juarez-Perez, E. J. et al., J. Phys. Chem. Lett. 5, 680–685 (2014)"
+1105,train,unmatched_row_1105
+1106,train,Fluorinated Interfaces for Efficient and Stable Low-Temperature Carbon-Based CsPbI2Br Perovskite Solar Cells
+1107,train,Solvent selection for highly reproducible carbon-based mixed-cation hybridlead halide perovskite solar cells via adduct approach
+1108,train,Caffeine Improves the Performance and Thermal Stability of Perovskite Solar Cells
+1109,train,Combustion Procedure Deposited SnO2 Electron Transport Layers for High Efficient Perovskite Solar Cells
+1110,train,Dual Interfacial Design for Efficient CsPbI2Br Perovskite Solar Cells with Improved Photostability
+1111,train,unmatched_row_1111
+1112,train,unmatched_row_1112
+1113,train,Interfacial Defect Passivation and Stress Release via Multi-Active-Site Ligand Anchoring Enables Efficient and Stable Methylammonium-Free Perovskite Solar Cells
+1114,train,Stable 24.29%-Efficiency FA0.85MA0.15PbI3 Perovskite Solar Cells Enabled by Methyl Haloacetate-Lead Dimer Complex
+1115,train,Ionic Liquid Stabilized Perovskite Solar Modules with Power Conversion Efficiency Exceeding 20%
+1116,train,"Huang, J. et al., RSC Adv. 6, 55720–55725 (2016)"
+1117,train,Stable α-FAPbI3 in Inverted Perovskite Solar Cells with Efficiency Exceeding 22% via a Self-Passivation Strategy
+1118,train,"Kumar, M. H. et al., Chem. Commun. 49, 11089 (2013)"
+1119,train,Effect of Fluorine Substitution in a Hole Dopant on the Photovoltaic Performance of Perovskite Solar Cells
+1120,train,"Han, F. et al., Appl. Surf. Sci. 408, 34–37 (2017)"
+1121,train,"Krishna, A. et al., Chem. Sci. 5, 2702–2709 (2014)"
+1122,train,"Jung, K.-H. et al., J. Mater. Chem. A 5, 24790–24803 (2017)"
+1123,train,unmatched_row_1123
+1124,train,unmatched_row_1124
+1125,train,Synergistic trifluoroacetamide regulating crystal orientation and energy alignment for tin-based perovskite solar cells
+1126,train,"Cai, B. et al., Chinese J. Catal. 36, 1183–1190 (2015)"
+1127,train,A new polytriarylamine derivative for dopantfree high-efficiency perovskite solar cells
+1128,train,unmatched_row_1128
+1129,train,"Mali, S. S. et al.,  J. Mater. Chem. A 5, 12340–12353 (2017)"
+1130,train,"Xue, Q. et al., Adv. Energy Mater. 6, 1502021 (2016)"
+1131,train,"Edri, E. et al., J. Phys. Chem. Lett. 4, 897–902 (2013)"
+1132,train,"Peng, J. et al., Adv. Energy Mater. 7, 1601768 (2017)"
+1133,train,A Low-temperature carbon electrode with benign perovskite compatibility and high flexibility in Carbon based perovskite solar cells
+1134,train,unmatched_row_1134
+1135,train,Passivation functionalized phenothiazine-based hole transport material for highly efficient perovskite solar cell with efficiency exceeding 22%
+1136,train,"Wang, C. et al., RSC Adv. 7, 29944–29952 (2017)"
+1137,train,Stable perovskite solar cells with efficiency exceeding 24.8% and 0.3-V voltage loss
+1138,train,unmatched_row_1138
+1139,train,Low-Bandgap Organic Bulk-Heterojunction Enabled Efficient and Flexible Perovskite Solar Cells
+1140,train,unmatched_row_1140
+1141,train,Interfacial Defect Passivation and Stress Release via Multi-Active-Site Ligand Anchoring Enables Efficient and Stable Methylammonium-Free Perovskite Solar Cells
+1142,train,unmatched_row_1142
+1143,train,unmatched_row_1143
+1144,train,"Ge, J. et al., J. Mater. Chem. A 5, 2920–2928 (2017)"
+1145,train,unmatched_row_1145
+1146,train,Over 24% Efficient Poly(vinylidene fluoride) (PVDF)-Coordinated Perovskite Solar Cells with a Photovoltage up to 1.22 V
+1147,train,unmatched_row_1147
+1148,train,Trap state passivation by rational ligand molecule engineering toward efficient and stable perovskite solar cells exceeding 23% efficiency
+1149,train,"Mahmud, M. A. et al., Sol. Energy Mater. Sol. Cells 159, 251–264 (2017)"
+1150,train,"Nagarjuna, P. et al., Electrochim. Acta 151, 21–26 (2014)"
+1151,train,Revealing the Mechanism of π Aromatic Molecule as an Effective Passivator and Stabilizer in Highly Efficient Wide-Bandgap Perovskite Solar Cells
+1152,train,unmatched_row_1152
+1153,train,Effective Passivation with Self-Organized Molecules for Perovskite Photovoltaics
+1154,train,unmatched_row_1154
+1155,train,Optimal Interfacial Engineering with Different Length of Alkylammonium Halide for Efficient and Stable Perovskite Solar Cells
+1156,train,unmatched_row_1156
+1157,train,Mesostructured perovskite solar cells based on Zn2SnO4 Single Crystal Mesoporous Layer with efficiency of 18.32%
+1158,train,Direct Deposition of Nonaqueous SnO2 Dispersion by Blade Coating on Perovskites for the Scalable Fabrication of p–i–n Perovskite Solar Cells
+1159,train,unmatched_row_1159
+1160,train,"Pascoe, A. R. et al., Nano Energy 22, 439–452 (2016)"
+1161,train,"Kim, J. et al., Sci. Rep. 6, 27773 (2016)"
+1162,train,unmatched_row_1162
+1163,train,unmatched_row_1163
+1164,train,unmatched_row_1164
+1165,train,Passivating buried interface via self-assembled novel sulfonium salt toward stable and efficient perovskite solar cells
+1166,train,"An, Q. et al., Nano Energy 39, 400–408 (2017)"
+1167,train,"Mu, C. et al.,  Adv. Energy Mater. 7, 1601297 (2017)"
+1168,train,unmatched_row_1168
+1169,train,Bilateral alkylamine for suppressing charge recombination and improving stability in bladecoated perovskite solar cells
+1170,train,unmatched_row_1170
+1171,train,"Chen, L.-C. et al., Mater. Sci. Semicond. Process. 56, 179–182 (2016)"
+1172,train,unmatched_row_1172
+1173,train,"Luo, Q. et al., Adv. Funct. Mater. 27, 1702090 (2017)"
+1174,train,"Liang, P. W. et al., Adv. Energy Mater. 5, 1400960 (2015)"
+1175,train,Dual‐Site Synergistic Passivation for Highly Efficient and Stable Perovskite Solar Cells
+1176,train,Bonding Strength Regulates Anchoring-Based SelfAssembly Monolayers for Efficient and Stable Perovskite Solar Cells
+1177,train,"Peng, G. et al., J. Mater. Chem. A 4, 1520–1530 (2016)"
+1178,train,"Zheng, X. et al., Nano Energy 17, 269–278 (2015)"
+1179,train,"Su, P. Y. et al., Electrochim. Acta 209, 529–540 (2016)"
+1180,train,unmatched_row_1180
+1181,train,"Niu, G. et al., J. Mater. Chem. A , 6, 4721–4728 (2018)"
+1182,train,"Bag, M. et al., Mater. Lett. 164, 472–475 (2016)"
+1183,train,"Fujihara, T. et al., J. Mater. Chem. C 5, 1121–1127 (2017)"
+1184,train,Highly stable semi-transparent MAPbI3 perovskite solar cells with operational output for 4000 h
+1185,train,"Gil-Escrig, L. et al., J. Phys. Chem. Lett. 6, 3743–3748 (2015)"
+1186,train,"Chen, Z. et al., J. Power Sources 351, 123–129 (2017)"
+1187,train,unmatched_row_1187
+1188,train,"Choi, H. et al., Nano Energy 7, 80–85 (2014)"
+1189,train,"Raminafshar, C. et al., Electrochim. Acta 276, 261–267 (2018)"
+1190,train,"Wang, S. et al., Nanoscale 8, 6600–6608 (2016)"
+1191,train,"Qin, P. et al.,  J. Am. Chem. Soc. 136, 8516–8519 (2014)"
+1192,train,Combustion Synthesized Zinc Oxide ElectronTransport Layers for Efficient and Stable Perovskite Solar Cells
+1193,train,"Chen, Z. et al., Nat. Commun., 8, 1890 (2017)"
+1194,train,Stable α-FAPbI3 in Inverted Perovskite Solar Cells with Efficiency Exceeding 22% via a Self-Passivation Strategy
+1195,train,"Yin, X. et al., J. Mater. Chem. A 3, 24495–24503 (2015)"
+1196,train,Merocyanine with Hole-Transporting Ability and Efficient Defect Passivation Effect for Perovskite Solar Cells
+1197,train,unmatched_row_1197
+1198,train,Chlorinated Fullerene Dimers for Interfacial EngineeringToward Stable Planar Perovskite Solar Cells with 22.3%Efficiency
+1199,train,"A holistic approach to interface stabilization for efficient perovskite solar modules with over 2,000-hour operational stability"
+1200,train,Deciphering the Morphology Change and Performance Enhancement for Perovskite Solar Cells Induced by Surface Modification
+1201,train,"Sun, M. et al., Appl. Surf. Sci. 416, 124–132 (2017)"
+1202,train,Highly Efficient and Stable Perovskite Solar Cells via Modification of Energy Levels at the Perovskite/Carbon Electrode Interface
+1203,train,unmatched_row_1203
+1204,train,"Cao, J. et al., J. Am. Chem. Soc. 137, 10914–10917 (2015)"
+1205,train,"Liu, X. et al., ChemSusChem 10, 968–975 (2017)"
+1206,train,"Wang, K. et al., ACS Omega, 2, 6250–6258 (2017)"
+1207,train,"Tombe, S. et al., J. Mater. Chem. C 5, 1714–1723 (2017)"
+1208,train,"Zhang, Z. et al., Sol. Energy 122, 97–103 (2015)"
+1209,train,"Yao, K. et al., Nano Energy, 40, 155–162 (2017)"
+1210,train,Synergistic Cascade Carrier Extraction via Dual Interfacial Positioning of Ambipolar Black Phosphorene for High-Efficiency Perovskite Solar Cells
+1211,train,Intermolecular π–π Conjugation SelfAssembly to Stabilize Surface Passivation of Highly Efficient Perovskite Solar Cells
+1212,train,unmatched_row_1212
+1213,train,CsPbBr3 perovskite nanoparticles as additive for environmentally stable perovskite solar cells with 20.46% efficiency
+1214,train,unmatched_row_1214
+1215,train,"Li, D. et al., Sol. Energy 131, 176–182 (2016)"
+1216,train,"Wang, B. et al., Journal of Energy Chemistry 27, 736–741 (2017)"
+1217,train,"Tong, G. et al., RSC Adv. 7, 19457–19463 (2017)"
+1218,train,Synergistic Effect of Anti-Solvent and Component Engineering for Effective Passivation to Attain Highly Stable Perovskite Solar Cells
+1219,train,CsPbBr3 perovskite nanoparticles as additive for environmentally stable perovskite solar cells with 20.46% efficiency
+1220,train,"Liu, Z. et al., Dalt. Trans. 44, 3967–3973 (2015)"
+1221,train,"Chen, H. N. et al., Adv. Energy Mater. 6, 1502087 (2016)"
+1222,train,"Tripathi, B. et al.,Sol. Energy Mater. Sol. Cells 132, 615–622 (2015)"
+1223,train,"Seo, Y. H. et al., Appl. Mater. Today, 9, 598–604 (2017)"
+1224,train,UV-Inert ZnTiO3 Electron Selective Layer for Photostable Perovskite Solar Cells
+1225,train,"Cheng, N. et al., Electrochim. Acta 246, 990–996 (2017)"
+1226,train,Europium-Doped CsPbI2Br for Stable and Highly Efficient Inorganic Perovskite Solar Cells
+1227,train,Surface Reconstruction Engineering with Synergistic Effect of Mixed‐Salt Passivation Treatment toward Efficient and Stable Perovskite Solar Cells
+1228,train,unmatched_row_1228
+1229,train,"Yin, X. et al., ACS Nano 10, 3630–3636 (2016)"
+1230,train,"Fei, C. et al., Adv. Energy Mater. 7, 1602017 (2017)"
+1231,train,"Jeng, J. Y. et al., Adv. Mater. 26, 4107–4113 (2014)"
+1232,train,Efficient and Stable Perovskite Solar Cells with a High Open-Circuit Voltage Over 1.2 V Achieved by a Dual-Side Passivation Layer
+1233,train,Fluorine-Containing Passivation Layer via Surface Chelation for Inorganic Perovskite Solar Cells
+1234,train,"Yang, Y. and Wang, W., J. Power Sources 293, 577–584 (2015)"
+1235,train,unmatched_row_1235
+1236,train,"Luo, D. et al., Adv. Mater. 29, 1604758 (2017)"
+1237,train,unmatched_row_1237
+1238,train,"Ito, N. et al., J. Phys. Chem. Lett., 9, 1682–1688 (2018)"
+1239,train,"Cui, J. et al., Interfaces 6, 22862–22870 (2014)"
+1240,train,"Song, J. et al., J. Mater. Chem. A 4, 8435–8443 (2016)"
+1241,train,unmatched_row_1241
+1242,train,Dual‐Site Synergistic Passivation for Highly Efficient and Stable Perovskite Solar Cells
+1243,train,Efficient defect-passivation and chargetransfer with interfacial organophosphorus ligand modification for enhanced performance of perovskite solar cells
+1244,train,unmatched_row_1244
+1245,train,Efficient defect-passivation and chargetransfer with interfacial organophosphorus ligand modification for enhanced performance of perovskite solar cells
+1246,train,unmatched_row_1246
+1247,train,"Ramos, F. J. et al., ChemPhysChem 15, 1148–1153 (2014)"
+1248,train,"Jiang, J. et al., J. Mater. Chem. A 5, 9514–9522 (2017)"
+1249,train,Effect of Chemical Bonding Nature of Post-Treatment Materials on Photovoltaic Performance of Perovskite Solar Cells
+1250,train,"Liu, Z. et al., Nanoscale 8, 7017–7023 (2016)"
+1251,train,Highly electroluminescent and stable inorganic CsPbI2Br perovskite solar cell enabled by balanced charge transfer
+1252,train,"Manseki, K. et al., RSC Adv. 4, 9652–9655 (2014)"
+1253,train,unmatched_row_1253
+1254,train,"Lee, Y. et al., J. Mater. Chem. A 5, 12729–12734 (2017)"
+1255,train,unmatched_row_1255
+1256,train,"Manseki, K. et al., RSC Adv. 4, 9652–9655 (2014)"
+1257,train,"Pascoe, A. R. et al., Nano Energy 22, 439–452 (2016)"
+1258,train,"Ramos, F. J. et al., ChemPhysChem 15, 1148–1153 (2014)"
+1259,train,unmatched_row_1259
+1260,train,"Kogo, A. et al., ACS Appl. Mater. Interfaces 10, 2224–2229 (2018)"
+1261,train,Highly efficient and stable ZnO-based perovskite solar cells enabled by a self-assembled monolayer as the interface linker
+1262,train,unmatched_row_1262
+1263,train,Synergistic Effect of Anti-Solvent and Component Engineering for Effective Passivation to Attain Highly Stable Perovskite Solar Cells
+1264,train,Multifunctional Organic Potassium Salt Additives as the Efficient Defect Passivator for High-Efficiency and Stable Perovskite Solar Cells
+1265,train,"Kulbak, M. et al., J. Phys. Chem. Lett. 6, 2452–2456 (2015)"
+1266,train,unmatched_row_1266
+1267,train,"Zuo, C. and Ding, L., Adv. Energy Mater. 7, 1601193 (2017)"
+1268,train,Effect of Chemical Bonding Nature of Post-Treatment Materials on Photovoltaic Performance of Perovskite Solar Cells
+1269,train,"Zhu, Z. et al., Adv. Funct. Mater. 24, 7357–7365 (2014)"
+1270,train,Gradient Energy Alignment Engineering for Planar Perovskite Solar Cells with Efficiency Over 23%
+1271,train,unmatched_row_1271
+1272,train,unmatched_row_1272
+1273,train,Facile and low-cost synthesis of a novel dopant-free hole transporting material that rivals Spiro-OMeTAD for high efficiency perovskite solar cells
+1274,train,Greatly enhanced power conversion efficiency ofhole-transport-layer-free perovskite solar cell via coherent interfacesof perovskite and carbon layers
+1275,train,unmatched_row_1275
+1276,train,Hydroxylated non-fullerene acceptor for highly efficient inverted perovskite solar cells
+1277,train,"Zhang, W. et al., ACS Appl. Mater. Interfaces 9, 38467–38476 (2017)"
+1278,train,"Lee, D.-Y. et al., Nanoscale 8, 1513–1522 (2016)"
+1279,train,Surface reaction for efficient and stable inverted perovskite solar cells
+1280,train,unmatched_row_1280
+1281,train,Manipulating the film morphology evolution toward green solvent-processed perovskite solar cells
+1282,train,Highly Stable and Efficient FASnI3-Based Perovskite Solar Cells by Introducing Hydrogen Bonding
+1283,train,Dual-side interfacial passivation of FAPbI3 perovskite film by Naphthylmethylammonium iodide for highly efficient and stable perovskite solar cells
+1284,train,unmatched_row_1284
+1285,train,"Niu, G. et al., Nano Energy 27, 87–94 (2016)"
+1286,train,"Yuan, D.-X. et al., Phys. Chem. Chem. Phys. 17, 26653–26658 (2015)"
+1287,train,Stability and efficiency improved perovskite solar cells through tuning the hydrophobicity of the hole transport layer with an organic semiconductor
+1288,train,unmatched_row_1288
+1289,train,"Luo, Q. et al., J. Mater. Chem. A 3, 15996–16004 (2015)"
+1290,train,"Hou, Y. et al., Adv. Energy Mater. 5, 1500543 (2015)"
+1291,train,Influence of Cl Incorporation in Perovskite Precursor on the Crystal Growth and Storage Stability of Perovskite Solar Cells
+1292,train,"Luo, Q. et al., J. Mater. Chem. A 3, 15996–16004 (2015)"
+1293,train,"Sepalage, G. A. et al., Adv. Funct. Mater. 25, 5650–5661 (2015)"
+1294,train,"Aharon, S. et al., J. Phys. Chem. C 118, 17160–17165 (2014)"
+1295,train,"Yeo, J.-S. et al., Nano Energy 12, 96–104 (2015)"
+1296,train,"Lee, W. et al., Org. Electron. 51, 404–409 (2017)"
+1297,train,Dual Interfacial Design for Efficient CsPbI2Br Perovskite Solar Cells with Improved Photostability
+1298,train,"Kang, M. S. et al., ACS Appl. Mater. Interfaces 7, 22213–22217 (2015)"
+1299,train,"Yusoff, A. R. bin M. et al., ChemSusChem,  9, 1736–1742 (2016)"
+1300,train,Improving stability and efficiency of perovskite solar cells via a cerotic acid interfacial layer
+1301,train,unmatched_row_1301
+1302,train,"Wu, T. et al., J. Power Sources 365, 1–6 (2017)"
+1303,train,unmatched_row_1303
+1304,train,"Chai, G. et al., Mater. Des. 125, 222–229 (2017)"
+1305,train,Bication Thiocyanate Salts for Advanced Performance of Wide-Band Gap Perovskite Solar Cells
+1306,train,"Yin, X. et al., J. Mater. Chem. A 3, 24495–24503 (2015)"
+1307,train,Efficient defect-passivation and chargetransfer with interfacial organophosphorus ligand modification for enhanced performance of perovskite solar cells
+1308,train,unmatched_row_1308
+1309,train,Methylammonium Chloride Induces Intermediate Phase Stabilization for Efficient Perovskite Solar Cells
+1310,train,"Choi, H. et al., Chem. - A Eur. J. 20, 10894–10899 (2014)"
+1311,train,"Choi, H. et al., Chem. - A Eur. J. 20, 10894–10899 (2014)"
+1312,train,Efficient and Stable Carbon-Based All-Inorganic CsPbIBr2 Perovskite Solar Cells Obtained via Treatment by Biological Active Substance Additive
+1313,train,"Ito, S. et al., J. Phys. Chem. Lett. 6, 881–886 (2015)"
+1314,train,"Mali, S. S. et al., Mater. Today Chem. 4, 53–63 (2017)."
+1315,train,unmatched_row_1315
+1316,train,Synergistic modification of benzimidazole and bromohexyl for highly efficient and stable perovskite solar cells
+1317,train,Record-Efficiency Flexible Perovskite Solar Cell and Module Enabled bya Porous-Planar Structure as an Electron Transport Layer
+1318,train,Stable 24.29%-Efficiency FA0.85MA0.15PbI3 Perovskite Solar Cells Enabled by Methyl Haloacetate-Lead Dimer Complex
+1319,train,"Adhikari, N. et al., Nanoscale 8, 2693–2703 (2016)"
+1320,train,Cyclopentadiene-Based Hole-Transport Material for Cost-Reduced Stabilized Perovskite Solar Cells with Power Conversion Efficiencies Over 23%
+1321,train,"Hao, F. et al., J. Am. Chem. Soc. 136, 8094–8099 (2014)"
+1322,train,"Cao, D. H. et al., J. Am. Chem. Soc. 137, 7843–7850 (2015)"
+1323,train,"Liu, X. et al., Nano Energy 30, 417–425 (2016)"
+1324,train,unmatched_row_1324
+1325,train,"Sun, W. et al., Nanoscale 8, 10806–10813 (2016)"
+1326,train,"Son, D.-Y. et al., J. Am. Chem. Soc. 140, jacs.7b10430 (2018)"
+1327,train,Efficient and Stable Carbon-Based Perovskite Solar Cells via Passivation by a Multifunctional Hydrophobic Molecule with Bidentate Anchors
+1328,train,Large-area perovskite solar cells employing spiro-Naph hole transport material
+1329,train,"Lin, Q. et al., Interfaces, 9, 9096–9101 (2017)"
+1330,train,Low-Temperature-Processed WOxas Electron Transfer Layer for Planar Perovskite Solar Cells Exceeding 20% Efficiency
+1331,train,"Lv, M. et al., ACS Appl. Mater. Interfaces 7, 17482–17488 (2015)"
+1332,train,A Low-temperature carbon electrode with benign perovskite compatibility and high flexibility in Carbon based perovskite solar cells
+1333,train,Enhanced Efficiency and Stability of n-i-p Perovskite Solar Cells by Incorporation of Fluorinated Graphene in the Spiro-OMeTAD Hole Transport Layer
+1334,train,Atomic-level passivation mechanism of ammonium salts enabling highly efficient perovskite solar cells
+1335,train,unmatched_row_1335
+1336,train,Influence of hole transport material ionization energy on the performance of perovskite solar cells
+1337,train,"Ye, T. et al., ACS Appl. Mater. Interfaces 9, 2358–2368 (2017)"
+1338,train,"Lin, Q. et al., Adv. Opt. Mater., 5, 1600819 (2017)"
+1339,train,Bifunctional Cellulose Interlayer Enabled Efficient Perovskite Solar Cells with Simultaneously Enhanced Efficiency and Stability
+1340,train,Synthesis methods of NiOx nanoparticles and its effect on hole conductivity and stability of n-i-p perovskite solar cells
+1341,train,"Christians, J. A. et al., Nat. Energy 3, 68–74 (2018)"
+1342,train,Ionic-Liquid-Perovskite Capping Layer for Stable 24.33%-Efficient Solar Cell
+1343,train,"He, X. et al., J. Power Sources 332, 366–371 (2016)"
+1344,train,unmatched_row_1344
+1345,train,unmatched_row_1345
+1346,train,unmatched_row_1346
+1347,train,Novel dopant-free hole transport materials enabling 20.9% efficiency in perovskite solar cells
+1348,train,"Sidhik, S. et al., J. Phys. Chem. C 121, 4239–4245 (2017)"
+1349,train,unmatched_row_1349
+1350,train,"Yang, Y. et al., J. Alloys Compd. 684, 84–90 (2016)"
+1351,train,unmatched_row_1351
+1352,train,unmatched_row_1352
+1353,train,unmatched_row_1353
+1354,train,"Wei, H. et al., Carbon  93, 861–868 (2015)"
+1355,train,Manipulating the film morphology evolution toward green solvent-processed perovskite solar cells
+1356,train,unmatched_row_1356
+1357,train,"An, Q. et al., Nano Energy 39, 400–408 (2017)"
+1358,train,Improving Contact and Passivation of Buried Interface for High-Efficiency and Large-Area Inverted Perovskite Solar Cells
+1359,train,unmatched_row_1359
+1360,train,"Chen, B.-X. et al., J. Mater. Chem. A 4, 15662–15669 (2016)"
+1361,train,unmatched_row_1361
+1362,train,unmatched_row_1362
+1363,train,Critical role of interface contact modulation in realizing low-temperaturefabrication of efficient and stable CsPbIBr2perovskite solar cells
+1364,train,"Behrouznejad, F. et al., J. Mater. Chem. A 4, 13488–13498 (2016)"
+1365,train,"Chang, C.-Y. et al., J. Mater. Chem. A, 6, 4179–4188 (2018)"
+1366,train,"Zheng, X. et al., Nat. Energy, 2, 17102 (2017)"
+1367,train,"Malinkiewicz, O. et al., Adv. Energy Mater. 4, 1400345 (2014)"
+1368,train,unmatched_row_1368
+1369,train,"Guo, J. J. et al., Sol. Energy 155, 121–129 (2017)"
+1370,train,Dual-side interfacial passivation of FAPbI3 perovskite film by Naphthylmethylammonium iodide for highly efficient and stable perovskite solar cells
+1371,train,"Sun, C. et al., J. Alloys Compd. 722, 196–206 (2017)"
+1372,train,unmatched_row_1372
+1373,train,"Heo, J. H. et al., Nano Energy 15, 530–539 (2015)"
+1374,train,"Huang, J. et al., RSC Adv. 6, 55720–55725 (2016)"
+1375,train,"Sarkar, A. et al., J. Phys. Chem. C 118, 16688–16693 (2014)"
+1376,train,"Kulbak, M. et al., J. Phys. Chem. Lett. 6, 2452–2456 (2015)"
+1377,train,unmatched_row_1377
+1378,train,"Zhou, Z. et al., Chem. Commun. 52, 3828–3831 (2016)"
+1379,train,"Cheng, M. et al., Chem. Mater. 27, 1808–1814 (2015)"
+1380,train,"Jiang, Z. et al., Sol. Energy Mater. Sol. Cells 146, 35–43 (2016)"
+1381,train,Heterogeneous lead iodide obtains perovskite solar cells with efficiency of 24.27%
+1382,train,Linked Nickel Oxide/Perovskite Interface Passivation for High-Performance Textured Monolithic Tandem Solar Cells
+1383,train,FAPbI3-Based Perovskite Solar Cells Employing Hexyl-Based Ionic Liquid with an Efficiency Over 20% and Excellent Long-Term Stability
+1384,train,Self-Assembled Amphiphilic Monolayer for Efficient and Stable Wide-Bandgap Perovskite Solar Cells
+1385,train,Chlorinated Fullerene Dimers for Interfacial EngineeringToward Stable Planar Perovskite Solar Cells with 22.3%Efficiency
+1386,train,Highly stable and Efficient Perovskite Solar Cells Based on FAMA-Perovskite-Cu:NiO Composites with 20.7% Efficiency and 80.5% Fill Factor
+1387,train,Enhanced Efficiency and Stability of n-i-p Perovskite Solar Cells by Incorporation of Fluorinated Graphene in the Spiro-OMeTAD Hole Transport Layer
+1388,train,unmatched_row_1388
+1389,train,High‐Performance Flexible Perovskite Solar Cells via Precise Control of Electron Transport Layer
+1390,train,"Luo, H. et al., Energy Technol. 5, 1814–1819 (2017)"
+1391,train,"Lv, M. et al., ACS Appl. Mater. Interfaces 7, 17482–17488 (2015)"
+1392,train,Chlorobenzenesulfonic Potassium Salts as the Efficient Multifunctional Passivator for the Buried Interface in Regular Perovskite Solar Cells
+1393,train,"Chang, C.-Y. et al., J. Mater. Chem. A, 6, 4179–4188 (2018)"
+1394,train,Efficient and Stable Inverted Perovskite Solar Cells Incorporating Secondary Amines
+1395,train,"Que, M. et al.,  J. Power Sources 383, 42–49 (2018)"
+1396,train,"Yeo, J.-S. et al., Nano Energy 12, 96–104 (2015)"
+1397,train,"Heo, J. H. et al., Nat. Photonics 7, 486–491 (2013)"
+1398,train,unmatched_row_1398
+1399,train,"Gao, C. et al., Chem. Eng. J. 325, 378–385 (2017)"
+1400,train,"Erten-Ela, S. et al., New J. Chem. 40, 2829–2834 (2016)"
+1401,train,"McMeekin, D. P. et al., Science 351, 151–5 (2016)"
+1402,train,"Kwon, Y. S. et al., Energy Environ. Sci. 7, 1454 (2014)"
+1403,train,unmatched_row_1403
+1404,train,Improving Contact and Passivation of Buried Interface for High-Efficiency and Large-Area Inverted Perovskite Solar Cells
+1405,train,unmatched_row_1405
+1406,train,"Nguyen, W. H. et al.,  J. Am. Chem. Soc. 136, 10996–11001 (2014)"
+1407,train,Multifunctional CNT:TiO2 additives in spiro-OMeTAD layer for highly efficient and stable perovskite solar cells
+1408,train,"Dopant‐Free, Donor–Acceptor‐Type Polymeric Hole‐Transporting Materials for the Perovskite Solar Cells with Power ConversionEfficiencies over 20%"
+1409,train,"He, M. et al., Nat. Commun. 8, 16045 (2017)"
+1410,train,unmatched_row_1410
+1411,train,In-situ fabrication of P3HT passivating layer with hole extraction ability for enhanced performance of perovskite solar cell
+1412,train,Lewis-Base Containing spiro Type Hole Transporting Materials for High-Performance Perovskite Solar Cells with Efficiency Approaching 20%
+1413,train,"Wang, Q. et al., Nano Energy 15, 275–280 (2015)"
+1414,train,Defect healing via a gradient cooling strategy for efficient all-inorganic perovskite solar cells
+1415,train,Improved perovskite crystallization via antisolvent-assisted processed using additive engineering for efficient perovskite solar cells
+1416,train,Dimers of diethynyl-conjugated zinc-phthalocyanine as hole selective layers for perovskite solar cell fabrication
+1417,train,"Zhu, Z. et al., Adv. Funct. Mater. 24, 7357–7365 (2014)"
+1418,train,Efficient and Stable Perovskite Solar Cells Using Bathocuproine Bilateral-Modified Perovskite Layers
+1419,train,Mesostructured perovskite solar cells based on Zn2SnO4 Single Crystal Mesoporous Layer with efficiency of 18.32%
+1420,train,"Du, T. et al.,  ACS Appl. Mater. Interfaces 7, 3382–3388 (2015)"
+1421,train,"Wang, F. et al., Adv. Funct. Mater. 25, 1120–1126 (2015)"
+1422,train,unmatched_row_1422
+1423,train,A Multifaceted Ferrocene Interlayer for Highly Stable and Efficient Lithium Doped Spiro-OMeTAD-based Perovskite Solar Cells
+1424,train,"Yang, G. et al., Small 13, 1601769 (2017)"
+1425,train,"Kim, J. et al., J. Phys. Chem. C 120, 11262–11267 (2016)"
+1426,train,Perovskite solar cells with PCE over 19% fabricated under air environment by using a dye molecule additive
+1427,train,"Chung, C.-C. et al., J. Mater. Chem. A 5, 13957–13965 (2017)"
+1428,train,unmatched_row_1428
+1429,train,Efficient and Stable FASnI3 Perovskite Solar Cells with Effective Interface Modulation by Low-Dimensional Perovskite Layer
+1430,train,Effect of Fluorine Substitution in a Hole Dopant on the Photovoltaic Performance of Perovskite Solar Cells
+1431,train,Methylammonium Chloride Induces Intermediate Phase Stabilization for Efficient Perovskite Solar Cells
+1432,train,"Chen, J. Y. et al., Sol. Energy Mater. Sol. Cells 164, 47–55 (2017)"
+1433,train,Reducing Energy Disorder of Hole Transport Layer by Charge Transfer Complex for High Performance p–i–n Perovskite Solar Cells
+1434,train,"Liu, J. et al., Energy Environ. Sci. 7, 2963–2967 (2014)"
+1435,train,"Zheng, X. et al., Nat. Energy, 2, 17102 (2017)"
+1436,train,"Gamliel, S. et al., J. Phys. Chem. C 119, 19722–19728 (2015)"
+1437,train,"Yu, W. et al., Nanoscale 8, 6173–6179 (2016)"
+1438,train,Optimal Interfacial Engineering with Different Length of Alkylammonium Halide for Efficient and Stable Perovskite Solar Cells
+1439,train,"Sepalage, G. A. et al., Adv. Funct. Mater. 25, 5650–5661 (2015)"
+1440,train,"Du, Y. et al., RSC Adv. 6, 83264–83272 (2016)"
+1441,train,"Mabrouk, S. et al., Sustain. Energy Fuels 1, 2162–2171 (2017)"
+1442,train,"Chang, C. Y. et al., Chem. Mater. 27, 7119–7127 (2015)"
+1443,train,"Heo, J. H. et al., J. Mater. Chem. A, 5, 21146–21152 (2017)"
+1444,train,"Chen, S. et al., J. Power Sources 353, 123–130 (2017)"
+1445,train,Enhancing Efficiency and Stability of Perovskite Solar Cells via Photosensitive Molecule-Assisted Defect Passivation
+1446,train,"Murugadoss, G. et al., J. Power Sources 307, 891–897 (2016)"
+1447,train,Surface Stabilization of a Formamidinium Perovskite Solar Cell Using Quaternary Ammonium Salt
+1448,train,Efficient and Stable Carbon-Based Perovskite Solar Cells via Passivation by a Multifunctional Hydrophobic Molecule with Bidentate Anchors
+1449,train,"Aharon, S. et al., Phys. Chem. Chem. Phys. 16, 10512–10518 (2014)"
+1450,train,"Lee, D.-Y. et al., Nanoscale 8, 1513–1522 (2016)"
+1451,train,Low-Temperature Processed Carbon Electrode-Based Inorganic Perovskite Solar Cells with Enhanced Photovoltaic Performance and Stability
+1452,train,"Zhang, H. et al., Chem. Commun. 50, 5020 (2014)"
+1453,train,A Selective Targeting Anchor Strategy Affords Efficient and Stable Ideal-Bandgap Perovskite Solar Cells
+1454,train,Bication Thiocyanate Salts for Advanced Performance of Wide-Band Gap Perovskite Solar Cells
+1455,train,"Kogo, A. et al., ACS Appl. Mater. Interfaces 10, 2224–2229 (2018)"
+1456,train,Strain Relaxation and Light Management in Tin-Lead Perovskite Solar Cells to Achieve High Efficiencies
+1457,train,unmatched_row_1457
+1458,train,The Effect of Cs/FA Ratio on the Long-Term Stability of Mixed Cation Perovskite Solar Cells
+1459,train,Tetrathienopyrrole-based hole-transporting materials for highly efficient and robust perovskite solar cells
+1460,train,unmatched_row_1460
+1461,train,Simultaneous achievement of defect passivation and carrier transport promotion by using emerald salt for methylammonium-free perovskite solar cells
+1462,train,"Chen, W.-Y. et al., J. Mater. Chem. A 3, 19353–19359 (2015)"
+1463,train,"Chen, Q. et al., Dye. Pigment., 147, 113–119 (2017)"
+1464,train,LiTFSI-Free spiro-OMeTAD-Based Perovskite Solar Cells with Power ConversionEfficiencies Exceeding 19%
+1465,train,"Dubey, A. et al, Sol. Energy Mater. Sol. Cells 145, 193–199 (2016)"
+1466,train,"Yin, X. et al., J. Power Sources 329, 398–405 (2016)"
+1467,train,Controllable Heterogenous Seeding-Induced Crystallization for High-Efficiency FAPbI3-Based Perovskite Solar Cells Over 24%
+1468,train,"Zhang, J. and Pauporté, T., J. Phys. Chem. C 119, 14919–14928 (2015)"
+1469,train,"Yuan, D.-X. et al., Phys. Chem. Chem. Phys. 17, 26653–26658 (2015)"
+1470,train,unmatched_row_1470
+1471,train,Immediate and Temporal Enhancement of Power Conversion Efficiency in Surface-Passivated Perovskite Solar Cells
+1472,train,Efficient all-inorganic CsPbI2Br perovskite solar cell with carbon electrode by revealing crystallization kinetics and improving crystal quality
+1473,train,"Wang, F. et al., J. Phys. Chem. C 121, 1562–1568 (2017)"
+1474,train,"Nagarjuna, P. et al., Electrochim. Acta 151, 21–26 (2014)"
+1475,train,"Kulbak, M. et al., J. Phys. Chem. Lett. 7, 167–172 (2016)"
+1476,train,Promoting the Efficiency and Stability of CsPbIBr2-Based AllInorganic Perovskite Solar Cells through a Functional Cu2+DopingStrategy
+1477,train,"Cho, A.-N. et al., J. Mater. Chem. A 5, 7603–7611 (2017)"
+1478,train,"Ye, Q.-Q. et al., ACS Energy Lett. 3, 875–882 (2018)"
+1479,train,"Zhang, J. and Pauporté, T., J. Phys. Chem. C 119, 14919–14928 (2015)"
+1480,train,"Yao, K. et al., Nano Energy, 40, 155–162 (2017)"
+1481,train,Synergistic enhancement of efficiency and stability of perovskite solar cells via dual interface modification
+1482,train,Linked Nickel Oxide/Perovskite Interface Passivation for High-Performance Textured Monolithic Tandem Solar Cells
+1483,train,Manipulating the film morphology evolution toward green solvent-processed perovskite solar cells
+1484,train,"Zhao, Q. et al., Sci. Rep. 6, 38670 (2016)"
+1485,train,Carbazole-Based Hole Transport Polymer for Methylammonium-Free Tin–Lead Perovskite Solar Cells with Enhanced Efficiency and Stability
+1486,train,"Peng, G. et al., J. Mater. Chem. A 4, 1520–1530 (2016)"
+1487,train,One-Source Strategy Boosting Dopant-Free Hole Transporting Layers for Highly Efficient and Stable CsPbI2Br Perovskite Solar Cells
+1488,train,"Ling, L. et al., Adv. Funct. Mater. 26, 5028–5034 (2016)"
+1489,train,"Wang, X. et al., Mater. Sci. Semicond. Process. 27, 569–576 (2014)"
+1490,train,"Liang, P. W. et al., Adv. Energy Mater. 5, 1400960 (2015)"
+1491,train,"Bag, S. and Durstock, M. F., Nano Energy 30, 542–548 (2016)"
+1492,train,unmatched_row_1492
+1493,train,"He, M. et al., Nat. Commun. 8, 16045 (2017)"
+1494,test,Dopant-free methoxy substituted copper(II) phthalocyanine for highlyefficient and stable perovskite solar cells
+1495,test,"Cheng, M. et al., Chem. Mater. 27, 1808–1814 (2015)"
+1496,test,"Chen, Q. et al., Nano Lett. 17, 3231–3237 (2017)"
+1497,test,"Liu, J. et al., J. Mater. Chem. A 3, 11750–11755 (2015)"
+1498,test,Chlorinated Fullerene Dimers for Interfacial EngineeringToward Stable Planar Perovskite Solar Cells with 22.3%Efficiency
+1499,test,unmatched_row_1499
+1500,test,Enhanced performance of CH3NH3PbI3 perovskite solar cells by excess halide modification
+1501,test,"Ng, C. H. et al., Sci. Rep. 8, 2482 (2018)"
+1502,test,Multifunctional Organic Potassium Salt Additives as the Efficient Defect Passivator for High-Efficiency and Stable Perovskite Solar Cells
+1503,test,"Xue, Q. et al., Adv. Energy Mater. 6, 1502021 (2016)"
+1504,test,Perovskite-polymer composite cross-linker approach for highly-stable and efficient perovskite solar cellsapproach for highly-stable and efficient perovskitesolar cells
+1505,test,unmatched_row_1505
+1506,test,A Novel Anion Doping for Stable CsPbI2Br Perovskite Solar Cells with an Efficiency of 15.56% and an Open Circuit Voltage of 1.30 V
+1507,test,"Juarez-Perez, E. J. et al., J. Phys. Chem. Lett. 5, 680–685 (2014)"
+1508,test,"Etgar, L. et al., J. Mater. Chem. A 2, 11586–11590 (2014)"
+1509,test,"Jiang, X. et al., J. Phys. Chem. Lett. 7, 4142–4146 (2016)"
+1510,test,Tailored Phase Transformation of CsPbI2Br Films by Copper (II) Bromide for HighPerformance All-Inorganic Perovskite
+1511,test,unmatched_row_1511
+1512,test,"Kwon, Y. S. et al., Energy Environ. Sci. 7, 1454 (2014)"
+1513,test,New Benzotrithiophene-Based Hole-Transporting Materials for Perovskite Solar Cells: Succinct Synthesis and PCE Improvement
+1514,test,"Su, P. Y. et al., Electrochim. Acta 209, 529–540 (2016)"
+1515,test,unmatched_row_1515
+1516,test,"Liu, X. et al., ChemSusChem 10, 968–975 (2017)"
+1517,test,unmatched_row_1517
+1518,test,"Park, S. M. et al., Sol. Energy Mater. Sol. Cells 155, 14–19 (2016)"
+1519,test,"Li, B. et al., Nat. Commun. 9, 1076 (2018)"
+1520,test,"Hou, X. et al., Electrochim. Acta 236, 351–358 (2017)"
+1521,test,"Mali, S. S. et al.,  J. Mater. Chem. A 5, 12340–12353 (2017)"
+1522,test,unmatched_row_1522
+1523,test,Synergistic Effect of Anti-Solvent and Component Engineering for Effective Passivation to Attain Highly Stable Perovskite Solar Cells
+1524,test,unmatched_row_1524
+1525,test,Synergistic enhancement of efficiency and stability of perovskite solar cells via dual interface modification
+1526,test,Air-Stable Hybrid Perovskite Solar Cell by Sequential VaporDeposition in a Single Reactor
+1527,test,Tailoring Passivation Molecular Structures for Extremely Small Open-Circuit Voltage Loss in Perovskite Solar Cells
+1528,test,"Lee, J.-W. et al., ChemPhysChem 15, 2595–2603 (2014)"
+1529,test,unmatched_row_1529
+1530,test,unmatched_row_1530
+1531,test,unmatched_row_1531
+1532,test,Gradient Energy Alignment Engineering for Planar Perovskite Solar Cells with Efficiency Over 23%
+1533,test,Low-Temperature-Processed WOxas Electron Transfer Layer for Planar Perovskite Solar Cells Exceeding 20% Efficiency
+1534,test,Niobium Incorporation into CsPbI2Br for Stable and Efficient Allinorganic Perovskite Solar Cells
+1535,test,unmatched_row_1535
+1536,test,"Mahmood, K. et al., Nanoscale 6, 9127 (2014)"
+1537,test,Effective Passivation with Self-Organized Molecules for Perovskite Photovoltaics
+1538,test,Manipulating the film morphology evolution toward green solvent-processed perovskite solar cells
+1539,test,"Lee, W. et al., Org. Electron. 51, 404–409 (2017)"
+1540,test,Passivating buried interface via self-assembled novel sulfonium salt toward stable and efficient perovskite solar cells
+1541,test,"Guo, Y. et al., Nano Energy 38, 193–200 (2017)"
+1542,test,"Akbulatov, A. F. et al., Adv. Energy Mater., 7, 1700476 (2017)"
+1543,test,"Mali, S. S. et al.,  J. Mater. Chem. A 5, 12340–12353 (2017)"
+1544,test,"Yan, W. et al., RSC Adv. 4, 33039 (2014)"
+1545,test,unmatched_row_1545
+1546,test,unmatched_row_1546
+1547,test,"Kim, H.-B. et al., Nanoscale 6, 6679 (2014)"
+1548,test,"Zheng, L. et al., ACS Appl. Mater. Interfaces 9, 14129–14135 (2017)"
+1549,test,"Qiu, W. et al., Adv. Funct. Mater. 27, 1700920 (2017)"
+1550,test,Bilateral alkylamine for suppressing charge recombination and improving stability in bladecoated perovskite solar cells
+1551,test,One-step synthesis of low-cost perylenediimide-based cathode interfacial materials for efficient inverted perovskite solar cells
+1552,test,"Sun, M. et al., J. Mater. Chem. A 5, 13448–13456 (2017)"
+1553,test,Strain Relaxation and Light Management in Tin-Lead Perovskite Solar Cells to Achieve High Efficiencies
+1554,test,"Bae, S. et al., J. Phys. Chem. Lett. 7, 3091–3096 (2016)"
+1555,test,unmatched_row_1555
+1556,test,"Zhu, Z. et al., Adv. Funct. Mater. 24, 7357–7365 (2014)"
+1557,test,High-Performance Perovskite Solar Cells with Excellent Humidity and Thermo-Stability via
+1558,test,Multifunctional Enhancement for Highly Stable and Efficient Perovskite Solar Cells
+1559,test,Enhancing electron diffusion length in narrowbandgap perovskites for efficient monolithic perovskite tandem solar cells
+1560,test,"Edri, E. et al., J. Phys. Chem. Lett. 5, 429–433 (2014)"
+1561,test,"Lee, J.-W. et al., J. Mater. Chem. A 2, 9251 (2014)"
+1562,test,unmatched_row_1562
+1563,test,Simultaneous defect passivation and hole mobility enhancement of perovskite solar cells by incorporating anionic metal-organic framework into hole transport materials
+1564,test,Direct Deposition of Nonaqueous SnO2 Dispersion by Blade Coating on Perovskites for the Scalable Fabrication of p–i–n Perovskite Solar Cells
+1565,test,MultifunctionalPhosphorus-Containing Lewis Acid and Base Passivation Enabling Efficient and Moisture-Stable Perovskite Solar Cells
+1566,test,"Zhang, H. et al., Chem. Commun. 50, 5020 (2014)"
+1567,test,Surface passivation using pyridinium iodide for highly efficient planar perovskite solar cells
+1568,test,Low-Temperature-Processed WOxas Electron Transfer Layer for Planar Perovskite Solar Cells Exceeding 20% Efficiency
+1569,test,"Su, P. Y. et al., Electrochim. Acta 209, 529–540 (2016)"
+1570,test,"Werner, J. et al., Sol. Energy Mater. Sol. Cells 141, 407–413 (2015)"
+1571,test,"Sun, H. et al, Solid State Sci. 40, 60–66 (2015)"
+1572,test,"Qin, P. et al., Nat. Commun. 5, 3834 (2014)"
+1573,test,"Gong, G. et al., J. Mater. Chem. A 4, 3661–3666 (2016)"
+1574,test,Ge Incorporation to Stabilize Efficient Inorganic CsPbI3 Perovskite Solar Cells
+1575,test,"Li, C. et al., Org. Electron. physics, Mater. Appl. 33, 194–200 (2016)"
+1576,test,Methylammonium Chloride Induces Intermediate Phase Stabilization for Efficient Perovskite Solar Cells
+1577,test,"Lv, S. et al., Chem. Commun. 50, 6931 (2014)"
+1578,test,"Cui, J. et al., Interfaces 6, 22862–22870 (2014)"
+1579,test,unmatched_row_1579
+1580,test,"Wei, Q. et al., RSC Adv. 6, 56807–56811 (2016)"
+1581,test,Cation influence on carrier dynamics in perovskite solar cells
+1582,test,"Cai, F. et al., J. Mater. Chem. A 5, 9402–9411 (2017)"
+1583,test,unmatched_row_1583
+1584,test,"Chen, W. et al., Energy Environ. Sci. 8, 629–640 (2015)"
+1585,test,unmatched_row_1585
+1586,test,unmatched_row_1586
+1587,test,"Zhang, J. and Pauporté, T., J. Phys. Chem. C 119, 14919–14928 (2015)"
+1588,test,Nanoscale interfacial engineering enables highly stable and efficient perovskite photovoltaics
+1589,test,"Hao, F. et al., J. Am. Chem. Soc. 136, 16411–16419 (2014)"
+1590,test,"Akbulatov, A. F. et al., Adv. Energy Mater., 7, 1700476 (2017)"
+1591,test,"Yuan, M. et al., Electrochim. Acta 215, 374–379 (2016)"
+1592,test,Slot-die coated methylammonium-free perovskite solar cells with 18% efficiency
+1593,test,Compositional and Interfacial Engineering Yield High-Performance and Stable p-i-n Perovskite Solar Cells and Mini-Modules
+1594,test,"Christians, J. A. et al., J. Am. Chem. Soc. 136, 758–764 (2014)"
+1595,test,Tetrathienopyrrole-based hole-transporting materials for highly efficient and robust perovskite solar cells
+1596,test,"Gil-Escrig, L. et al., J. Phys. Chem. Lett. 6, 3743–3748 (2015)"
+1597,test,Fluorinated Interfaces for Efficient and Stable Low-Temperature Carbon-Based CsPbI2Br Perovskite Solar Cells
+1598,test,"Niu, G. et al., J. Mater. Chem. A 2, 705–710 (2014)"
+1599,test,Optimization of CH3NH3PbI3perovskite solar cells: A theoretical andexperimental study
+1600,test,Stable 24.29%-Efficiency FA0.85MA0.15PbI3 Perovskite Solar Cells Enabled by Methyl Haloacetate-Lead Dimer Complex
+1601,test,unmatched_row_1601
+1602,test,"Seo, Y. H. et al., Appl. Mater. Today, 9, 598–604 (2017)"
+1603,test,unmatched_row_1603
+1604,test,Synergistic enhancement of efficiency and stability of perovskite solar cells via dual interface modification
+1605,test,"Liu, C. et al., Nanoscale, 9, 13967–13975 (2017)"
+1606,test,Acetic Acid Assisted Crystallization Strategy for High Efficiency and Long-T erm Stable Perovskite Solar Cell
+1607,test,"Xie, X. et al., Org. Electron. 44, 120–125 (2017)"
+1608,test,"Do, K. et al., Chem. Commun. 50, 10971–10974 (2014)"
+1609,test,"Chen, W.-Y. et al., J. Mater. Chem. A 3, 19353–19359 (2015)"
+1610,test,"Wei, W. et al., J. Mater. Chem. A 5, 7749–7752 (2017)"
+1611,test,Simultaneous achievement of defect passivation and carrier transport promotion by using emerald salt for methylammonium-free perovskite solar cells
+1612,test,unmatched_row_1612
+1613,test,"Kulbak, M. et al., J. Phys. Chem. Lett. 7, 167–172 (2016)"
+1614,test,"Barbé, J. et al., ACS Appl. Mater. Interfaces 9, 11828–11836 (2017)"
+1615,test,"Tu, Y. et al., Sci. Rep. 7, 44603 (2017)"
+1616,test,Synergistic trifluoroacetamide regulating crystal orientation and energy alignment for tin-based perovskite solar cells
+1617,test,unmatched_row_1617
+1618,test,Synergistic Effect of Fluorinated Passivator and Hole Transport Dopant Enables Stable Perovskite Solar Cells with an Efficiency Near 24%
+1619,test,"Heo, J. H. et al., Nano Energy 15, 530–539 (2015)"
+1620,test,"Pelicano, C. M. and Yanagi, H., J. Energy Chem. 27, 455–462 (2018)"
+1621,test,unmatched_row_1621
+1622,test,One-Source Strategy Boosting Dopant-Free Hole Transporting Layers for Highly Efficient and Stable CsPbI2Br Perovskite Solar Cells
+1623,test,unmatched_row_1623
+1624,test,"Huang, J. et al., Sol. Energy 133, 331–338 (2016)"
+1625,test,"Ke, W. et al., J. Mater. Chem. A 4, 14276–14283 (2016)"
+1626,test,Record-Efficiency Flexible Perovskite Solar Cells Enabled by Multifunctional Organic Ions Interface Passivation
+1627,test,"Zong, X. et al., Tetrahedron 73, 3398–3405 (2017)"
+1628,test,unmatched_row_1628
+1629,test,Bilateral alkylamine for suppressing charge recombination and improving stability in bladecoated perovskite solar cells
+1630,test,Tailored Amphiphilic Molecular Mitigators for Stable Perovskite Solar Cells with 23.5%
+1631,test,"Zuo, C. and Ding, L., Adv. Energy Mater. 7, 1601193 (2017)"
+1632,test,Lewis-Base Containing spiro Type Hole Transporting Materials for High-Performance Perovskite Solar Cells with Efficiency
+1633,test,"Lee, J. W. et al., Acc. Chem. Res. 49, 311–319 (2016)"
+1634,test,Effect of Fluorine Substitution in a Hole Dopant on the Photovoltaic Performance of Perovskite Solar Cells
+1635,test,Hydroxylated non-fullerene acceptor for highly efficient inverted perovskite solar cells
+1636,test,unmatched_row_1636
+1637,test,unmatched_row_1637
+1638,test,"Krishnamoorthy, T. et al., J. Mater. Chem. A 2, 6305–6309 (2014)"
+1639,test,Surface passivation using pyridinium iodide for highly efficient planar perovskite solar cells
+1640,test,"Yuan, M. et al., Electrochim. Acta 215, 374–379 (2016)"
+1641,test,"Zhang, H. et al., Chem. Commun. 50, 5020 (2014)"
+1642,test,Effective Passivation with Self-Organized Molecules for Perovskite Photovoltaics
+1643,test,Highly Efficient Semitransparent Perovskite Solar Cells for Four Terminal PerovskiteSilicon Tandems
+1644,test,unmatched_row_1644
+1645,test,UV-Inert ZnTiO3 Electron Selective Layer for Photostable Perovskite Solar Cells
+1646,test,unmatched_row_1646
+1647,test,unmatched_row_1647
+1648,test,"Jeon, N. J. et al., J. Am. Chem. Soc. 135, 19087–19090 (2013)"
+1649,test,"Zuo, C. and Ding, L., Adv. Energy Mater. 7, 1601193 (2017)"
+1650,test,Indium doped CsPbI3 films for inorganic perovskite solar cells with efficiency exceeding 17%
+1651,test,"Edri, E. et al., J. Phys. Chem. Lett. 4, 897–902 (2013)"
+1652,test,"Kang, J. S. et al., Advanced Energy Materials 8, 1703114 (2018)"
+1653,test,Interface Engineering of Air-Stable n-Doping FullereneModified TiO2 Electron Transport Layer for HighlyEfficient and Stable Perovskite Solar Cells
+1654,test,Synergistic Effect of Fluorinated Passivator and Hole Transport Dopant Enables Stable Perovskite Solar Cells with an Efficiency Near 24%
+1655,test,"Ryu, S. et al., Energy Environ. Sci. 7, 2614–2618 (2014)"
+1656,test,"Wang, X. et al., Mater. Sci. Semicond. Process. 27, 569–576 (2014)"
+1657,test,Air-processed carbon-based perovskite solar cells with enhancedefficiency and stability: Effect of temperature control and using CuSCN
+1658,test,Multifunctional Reductive Molecular Modulator toward Efficient and Stable Perovskite Solar Cells
+1659,test,unmatched_row_1659
+1660,test,"Kulbak, M. et al., J. Phys. Chem. Lett. 6, 2452–2456 (2015)"
+1661,test,"Dong, Q. et al., J. Phys. Chem. C 119, 10212–10217 (2015)"
+1662,test,"Implicit Tandem Organic–Inorganic Hybrid Perovskite Solar Cells Based on Internal Dye Sensitization: Robotized Screening, Synthesis, Device Implementation, and …"
+1663,test,"Yao, K. et al., Nano Energy, 40, 155–162 (2017)"
+1664,test,"Jiang, J. et al., J. Mater. Chem. A 5, 9514–9522 (2017)"
+1665,test,unmatched_row_1665
+1666,test,"Cao, J. et al., J. Am. Chem. Soc. 137, 10914–10917 (2015)"
+1667,test,In situ growth of perovskite stacking layers for high-efficiency carbon-based hole conductor free perovskite solar cells
+1668,test,"Li, B. et al., Nat. Commun. 9, 1076 (2018)"
+1669,test,Phenethylamine-Based Interfacial Dipole Engineering for High Voc Triple-Cation Perovskite Solar Cells
+1670,test,unmatched_row_1670
+1671,test,"Son, D.-Y. et al., J. Phys. Chem. C 118, 16567–16573 (2014)"
+1672,test,unmatched_row_1672
+1673,test,"Zhang, Y. et al., Nano Energy 20, 126–133 (2016)"
+1674,test,Interpenetrating interfaces for efficient perovskite solar cells with high operational stability and mechanical robustness
+1675,test,"Wang, L.-Y. et al., Nanoscale 9, 17893–17901 (2017)"
+1676,test,Combustion Procedure Deposited SnO2 Electron Transport Layers for High Efficient Perovskite Solar Cells
+1677,test,"Suarez, B. et al., J. Phys. Chem. Lett. 5, 1628–1635 (2014)"
+1678,test,"Yuan, S. et al., RSC Adv. 6, 47459–47467 (2016)"
+1679,test,"Sun, W. et al., Nanoscale 8, 10806–10813 (2016)"
+1680,test,"Wang, B. et al.,Electrochim. Acta 218, 263–270 (2016)"
+1681,test,Highly stable and Efficient Perovskite Solar Cells Based on FAMA-Perovskite-Cu:NiO Composites with 20.7% Efficiency and 80.5% Fill Factor
+1682,test,A Selective Targeting Anchor Strategy Affords Efficient and Stable Ideal-Bandgap Perovskite Solar Cells
+1683,test,Dual-side interfacial passivation of FAPbI3 perovskite film by Naphthylmethylammonium iodide for highly efficient and stable perovskite solar cells
+1684,test,"Li, H. et al., Angew. Chemie - Int. Ed. 53, 4085–4088 (2014)"
+1685,test,unmatched_row_1685
+1686,test,"Kulbak, M. et al., J. Phys. Chem. Lett. 6, 2452–2456 (2015)"
+1687,test,Robust Tin-based Perovskite Solar cells with Hybrid Organic Cations to Attain Efficiency Approaching 10%
+1688,test,Highly Stable and Efficient FASnI3-Based Perovskite Solar Cells by Introducing Hydrogen Bonding
+1689,test,"Edri, E. et al., J. Phys. Chem. Lett. 4, 897–902 (2013)"
+1690,test,unmatched_row_1690
+1691,test,Passivating buried interface via self-assembled novel sulfonium salt toward stable and efficient perovskite solar cells
+1692,test,Effect of Fluorine Substitution in a Hole Dopant on the Photovoltaic Performance of Perovskite Solar Cells
+1693,test,Methylammonium Chloride Induces Intermediate Phase Stabilization for Efficient Perovskite Solar Cells
+1694,test,unmatched_row_1694
+1695,test,"Conings, B. et al., Adv. Mater. 26, 2041–2046 (2014)"
+1696,test,"Yusoff, A. R. bin M. et al., ChemSusChem,  9, 1736–1742 (2016)"
+1697,test,"Qiu, W. et al., Adv. Funct. Mater. 27, 1700920 (2017)"
+1698,test,"Zhao, J. et al.,  Adv. Energy Mater., 7, 1602599 (2017)"
+1699,test,"Chen, W. et al., Energy Environ. Sci. 8, 629–640 (2015)"
+1700,test,Interfacial Molecular Doping and Energy Level Alignment Regulation for Perovskite Solar Cells with Efficiency Exceeding 23%
+1701,test,"Fu, W. et al., Sol. Energy Mater. Sol. Cells 155, 331–340 (2016)"
+1702,test,"Kosta, I. et al., Electrochim. Acta 246, 1193–1199 (2017)"
+1703,test,unmatched_row_1703
+1704,test,"Ge, J. et al., J. Mater. Chem. A 5, 2920–2928 (2017)"
+1705,test,High-Efficiency Perovskite Solar Cells with Imidazolium-Based Ionic Liquid for Surface Passivation and Charge Transport
+1706,test,Large-grain and smooth cesium doped CH3NH3PbI3perovskite films bycesium iodide post-treatment for improved solar cells
+1707,test,unmatched_row_1707
+1708,test,unmatched_row_1708
+1709,test,"Mahmud, M. A. et al., Phys. Chem. Chem. Phys. 19, 21033–21045 (2017)"
+1710,test,unmatched_row_1710
+1711,test,Achieving Long‐Term Operational Stability of Perovskite Solar Cells with a Stabilized Efficiency Exceeding 20% after 1000 h
+1712,test,Mesostructured perovskite solar cells based on Zn2SnO4 Single Crystal Mesoporous Layer with efficiency of 18.32%
+1713,test,"Liu, Z. et al, Nano Energy, 28, 151–157 (2016)"
+1714,test,"Zhao, X. et al., Nano Lett. 18, 2442–2449 (2018)"
+1715,test,unmatched_row_1715
+1716,test,"Kang, R. et al., Nano Energy 27, 175–184 (2016)"
+1717,test,"Krishnamoorthy, T. et al., J. Mater. Chem. A 2, 6305–6309 (2014)"
+1718,test,"Nourolahi, H. et al., Sol. Energy 139, 475–483 (2016)"
+1719,test,"Zhao, Y. et al., Faraday Discuss. 176, 301–312 (2014)"
+1720,test,Synergistic Effect of Anti-Solvent and Component Engineering for Effective Passivation to Attain Highly Stable Perovskite Solar Cells
+1721,test,"Kim, H. S. et al., Nano Lett. 13, 2412–2417 (2013)"
+1722,test,A low-cost hole transport layer enables CsPbI2Br single-junction and tandem perovskite solar cells with record efficiencies of 17.8 % and 21.4 %
+1723,test,"Yin, X. et al., J. Mater. Chem. A 3, 24495–24503 (2015)"
+1724,test,unmatched_row_1724
+1725,test,"Hao, F. et al., Nat. Photonics 8, 489–494 (2014)"
+1726,test,"Gil-Escrig, L. et al., Org. Electron. 37, 396–401 (2016)"
+1727,test,Synergistic modification of benzimidazole and bromohexyl for highly efficient and stable perovskite solar cells
+1728,test,"Ye, J. et al., Sol. Energy 136, 505–514 (2016)"
+1729,test,RbCs(MAFA)PbI3 perovskite solar cell with 22.81% efficiency using the precise ions cascade regulation
+1730,test,"Li, F. et al., Adv. Funct. Mater. 28, 1706377 (2018)"
+1731,test,Achieving Efficient and Stable Perovskite Solar Cells in Ambient Air Through Non-Halide Engineering
+1732,test,Record-Efficiency Flexible Perovskite Solar Cells Enabled by Multifunctional Organic Ions Interface Passivation
+1733,test,"Luo, Q. et al., J. Mater. Chem. A 3, 15996–16004 (2015)"
+1734,test,Interfacial Molecular Doping and Energy Level Alignment Regulation for Perovskite Solar Cells with Efficiency Exceeding 23%
+1735,test,Low-Bandgap Organic Bulk-Heterojunction Enabled Efficient and Flexible Perovskite Solar Cells
+1736,test,Effect of Fluorine Substitution in a Hole Dopant on the Photovoltaic Performance of Perovskite Solar Cells
+1737,test,"Xie, J. et al., Nano Energy 28, 330–337 (2016)"
+1738,test,"Sun, W. et al., Nanoscale 8, 15954–15960 (2016)"
+1739,test,"Seol, D. J. et al., ChemSusChem 8, 2414–2419 (2015)"
+1740,test,Enhancing the efficiency of perovskite solar cells by modifying perovskite layer with rGO additive
+1741,test,Hydroxylated non-fullerene acceptor for highly efficient inverted perovskite solar cells
+1742,test,"Son, D.-Y. et al., J. Am. Chem. Soc. 140, jacs.7b10430 (2018)"
+1743,test,"Du, Y. et al., RSC Adv. 6, 101250–101258 (2016)"
+1744,test,Simultaneous Enhanced Efficiency and Stability of Perovskite Solar Cells Using Adhesive Fluorinated Polymer Interfacial Material
+1745,test,Surface Stabilization of a Formamidinium Perovskite Solar Cell Using Quaternary Ammonium Salt
+1746,test,"Kumar, M. H. et al., Chem. Commun. 49, 11089 (2013)"
+1747,test,unmatched_row_1747
+1748,test,Effect of Fluorine Substitution in a Hole Dopant on the Photovoltaic Performance of Perovskite Solar Cells
+1749,test,"Park, S. M. et al., Sol. Energy Mater. Sol. Cells 155, 14–19 (2016)"
+1750,test,"Han, F. et al., Appl. Surf. Sci. 408, 34–37 (2017)"
+1751,test,"Lee, J.-W. et al., ChemPhysChem 15, 2595–2603 (2014)"
+1752,test,"Hou, Q. et al., ChemElectroChem 5, 725 (2018)"
+1753,test,unmatched_row_1753
+1754,test,unmatched_row_1754
+1755,test,"Son, D.-Y. et al., J. Am. Chem. Soc. 140, jacs.7b10430 (2018)"
+1756,test,"Huang, J. et al., RSC Adv. 6, 55720–55725 (2016)"
+1757,test,Multifunctional Phosphorus-Containing Lewis Acid andBase Passivation Enabling Efficient and Moisture-StablePerovskite Solar Cells
+1758,test,unmatched_row_1758
+1759,test,"Liu, Y. et al., RSC Adv. 7, 1206–1214 (2017)"
+1760,test,"Du, T. et al.,  ACS Appl. Mater. Interfaces 7, 3382–3388 (2015)"
+1761,test,Interpenetrating interfaces for efficient perovskite solar cells with high operational stability and mechanical robustness
+1762,test,"Cohen, B. El et al., J. Phys. Chem. C 120, 142–147 (2016)"
+1763,test,Highly Efficient Flexible Perovskite Solar Cells through Pentylammonium Acetate Modification with Certified Efficiency of 23.35%
+1764,test,Carbazole-Based Hole Transport Polymer for Methylammonium-Free Tin–Lead Perovskite Solar Cells with Enhanced Efficiency and Stability
+1765,test,"Guerrero, A. et al., J. Phys. Chem. C 120, 8023–8032 (2016)"
+1766,test,Effect of Chemical Bonding Nature of Post-Treatment Materials on Photovoltaic Performance of Perovskite Solar Cells
+1767,test,"Huang, Z. et al., Sol. Energy Mater. Sol. Cells 155, 166–175 (2016)"
+1768,test,"Hao, F. et al., J. Am. Chem. Soc. 136, 8094–8099 (2014)"
+1769,test,unmatched_row_1769
+1770,test,Planar p–n homojunction perovskite solar cells with efficiency exceeding 21.3%
+1771,test,"Dopant-Free, Amorphous–Crystalline Heterophase SnO2 Electron Transport Bilayer Enables >20% Efficiency in Triple-Cation Perovskite Solar Cells"
+1772,test,unmatched_row_1772
+1773,test,"Li, D. et al., Sol. Energy 131, 176–182 (2016)"
+1774,test,unmatched_row_1774
+1775,test,"Liu, C. et al., ACS Appl. Mater. Interfaces 7, 1153–1159 (2015)"
+1776,test,"Krishnamoorthy, T. et al., J. Mater. Chem. A 2, 6305–6309 (2014)"
+1777,test,unmatched_row_1777
+1778,test,"Zhang, J. et al., Adv. Energy Mater., 8, 1701981 (2017)"
+1779,test,unmatched_row_1779
+1780,test,Surface Passivation of Lead Halide Perovskite Solar Cells by a Bifacial Donor−π–Donor Molecule
+1781,test,unmatched_row_1781
+1782,test,unmatched_row_1782
+1783,test,Multifunctional Enhancement for Highly Stable and Efficient Perovskite Solar Cells
+1784,test,Morphology control of SnO2 layer by solvent engineering for efficient perovskite solar cells
+1785,test,Efficient and Thermally Stable All-Perovskite Tandem Solar Cells Using All-FA Narrow-Bandgap Perovskite and Metal-oxide-based Tunnel Junction
+1786,test,Methylammonium Chloride Induces Intermediate Phase Stabilization for Efficient Perovskite Solar Cells
+1787,test,Natural Product Additive with Multifunctional Groups Enhancing the Efficiency and Stability of Perovskite Solar Cells
+1788,test,"Chen, W. et al., J. Phys. Chem. Lett. 8, 591–598 (2017)"
+1789,test,Optimal Interfacial Engineering with Different Length of Alkylammonium Halide for Efficient and Stable Perovskite Solar Cells
+1790,test,"Luo, Q. et al., J. Mater. Chem. A 3, 15996–16004 (2015)"
+1791,test,RbCs(MAFA)PbI3 perovskite solar cell with 22.81% efficiency using the precise ions cascade regulation
+1792,test,Enhanced Perovskite Solar Cell Stability and Efficiency via Multi-Functional Quaternary Ammonium Bromide Passivation
+1793,test,"Liu, Z. et al., Dalt. Trans. 44, 3967–3973 (2015)"
+1794,test,unmatched_row_1794
+1795,test,"Lee, J.-W. et al., J. Mater. Chem. A 2, 9251 (2014)"
+1796,test,"Huang, J. et al., RSC Adv. 6, 55720–55725 (2016)"
+1797,test,"Huang, Z. et al., Sol. Energy Mater. Sol. Cells 155, 166–175 (2016)"
+1798,test,Chlorinated Fullerene Dimers for Interfacial EngineeringToward Stable Planar Perovskite Solar Cells with 22.3% Efficiency
+1799,test,"Liu, J. et al., Energy Environ. Sci. 7, 2963–2967 (2014)"
+1800,test,"Guo, J. J. et al., Sol. Energy 155, 121–129 (2017)"
+1801,test,"Wang, M. et al., Chem. Phys. Lett. 639, 283–288 (2015)"
+1802,test,"Su, P. Y. et al., Electrochim. Acta 209, 529–540 (2016)"
+1803,test,Effect of Fluorine Substitution in a Hole Dopant on the Photovoltaic Performance of Perovskite Solar Cells
+1804,test,Introduction of Multifunctional Triphenylamino Derivatives at the Perovskite/HTL Interface to Promote Efficiency and Stability of Perovskite Solar Cells
+1805,test,The Effect of Cs/FA Ratio on the Long-Term Stability of Mixed Cation Perovskite Solar Cells
+1806,test,unmatched_row_1806
+1807,test,"Wang, N. et al., Adv. Energy Mater. 7, 1700522 (2017)"
+1808,test,unmatched_row_1808
+1809,test,"Malinkiewicz, O. et al., Nat. Photonics 8, 128–132 (2014)"
+1810,test,Influence of Cl Incorporation in Perovskite Precursor on the Crystal Growth and Storage Stability of Perovskite Solar Cells
+1811,test,"Chen, B.-X. et al., J. Mater. Chem. A 4, 15662–15669 (2016)"
+1812,test,"Mali, S. S. et al.,  J. Mater. Chem. A 5, 12340–12353 (2017)"
+1813,test,"Xu, X. et al., J. Power Sources 360, 157–165 (2017)"
+1814,test,"Liu, C. et al., ACS Appl. Mater. Interfaces 7, 9066–9071 (2015)"
+1815,test,unmatched_row_1815
+1816,test,"Yang, G. et al., Small 13, 1601769 (2017)"
+1817,test,"Highly efficient, stable and hysteresis‒less planar perovskite solar cellbased on chemical bath treated Zn2SnO4 electron transport layer"
+1818,test,Low-Bandgap Organic Bulk-Heterojunction Enabled Efficient and Flexible Perovskite Solar Cells
+1819,test,Enhanced performance of tin-based perovskite solar cells induced by an ammonium hypophosphite additive
+1820,test,Self-Polymerization of Monomer and Induced Interactions with Perovskite for Highly Performed and Stable Perovskite Solar Cells
+1821,test,Influence of hole transport material ionization energy on the performance of perovskite solar cells
+1822,test,"Jung, J. W. et al., RSC Adv. 4, 62971–62977 (2014)"
+1823,test,unmatched_row_1823
+1824,test,"Zhang, Y. et al., Chem. Commun. 52, 5674–5677 (2016)"
+1825,test,Interface modification to achieve high-efficiency and stable perovskite solar cells
+1826,test,Synergistic Effect of Anti-Solvent and Component Engineering for Effective Passivation to Attain Highly Stable Perovskite Solar Cells
+1827,test,"Shao, S. et al., Adv. Energy Mater., 8, 1702019 (2018)"
+1828,test,unmatched_row_1828
+1829,test,"Luo, Q. et al., Adv. Funct. Mater. 27, 1702090 (2017)"
+1830,test,High-Efficiency Perovskite Solar Cells with Imidazolium-Based Ionic Liquid for Surface Passivation and Charge Transport
+1831,test,unmatched_row_1831
+1832,test,Highly stable semi-transparent MAPbI3 perovskite solar cells with operational output for 4000 h
+1833,test,Effect of Fluorine Substitution in a Hole Dopant on the Photovoltaic Performance of Perovskite Solar Cells
+1834,test,"Ramesh, M. et al., ACS Appl. Mater. Interfaces 7, 2359–2366 (2015)"
+1835,test,unmatched_row_1835
+1836,test,"Chen, S. et al., J. Power Sources 353, 123–130 (2017)"
+1837,test,Combustion Synthesized Zinc Oxide ElectronTransport Layers for Efficient and Stable Perovskite Solar Cells
+1838,test,"Sepalage, G. A. et al., Adv. Funct. Mater. 25, 5650–5661 (2015)"
+1839,test,Tailoring Passivation Molecular Structures for Extremely Small Open-Circuit Voltage Loss in Perovskite Solar Cells
+1840,test,"Zuo, L. et al., J. Am. Chem. Soc. 137, 2674–2679 (2015)"
+1841,test,"Gong, G. et al., J. Mater. Chem. A 4, 3661–3666 (2016)"
+1842,test,unmatched_row_1842
+1843,test,One-Source Strategy Boosting Dopant-Free Hole Transporting Layers for Highly Efficient and Stable CsPbI2Br Perovskite Solar Cells
+1844,test,Functional molecule modified SnO2 nanocrystal films toward efficient and moisture-stable perovskite solar cells
+1845,test,"Hu, L. et al., ACS Photonics 1, 547–553 (2014)"
+1846,test,Fluorine-Containing Passivation Layer via Surface Chelation for Inorganic Perovskite Solar Cells
+1847,test,"Choi, H. et al., Chem. - A Eur. J. 20, 10894–10899 (2014)"
+1848,test,Synergistic Defect Passivation by the Treatment of Ionic Liquids for Efficient and Stable Perovskite Solar Cells
+1849,test,Strain Relaxation and Light Management in Tin-Lead Perovskite Solar Cells to Achieve High Efficiencies
+1850,test,unmatched_row_1850
+1851,test,"Wang, C. et al., RSC Adv. 7, 29944–29952 (2017)"
+1852,test,"Kulbak, M. et al., J. Phys. Chem. Lett. 6, 2452–2456 (2015)"
+1853,test,"Cui, D. et al., J. Phys. Chem. C 120, 42–47 (2016)"
+1854,test,Interface modification to achieve high-efficiency and stable perovskite solar cells
+1855,test,unmatched_row_1855
+1856,test,"Polymeric, Cost-Effective, Dopant-Free Hole Transport Materials for Efficient and Stable Perovskite Solar Cells"
+1857,test,Tin–Lead Perovskite Solar Cells Fabricated on Hole Selective Monolayers
+1858,test,Multifunctional Organic Potassium Salt Additives as the Efficient Defect Passivator for High-Efficiency and Stable Perovskite Solar Cells
+1859,test,Dimers of diethynyl-conjugated zinc-phthalocyanine as hole selective layers for perovskite solar cell fabrication
+1860,test,"Bashir, A. et al., Nanoscale 10, 2341–2350 (2018)"
+1861,test,Tuning an Electrode Work Function Using Organometallic Complexes in Inverted Perovskite Solar Cells
+1862,test,"Kim, B. S. et al., Org. Electron. physics, Mater. Appl. 17, 102–106 (2015)"
+1863,test,"Liu, J. et al., Energy Environ. Sci. 7, 2963–2967 (2014)"
+1864,test,"Gil-Escrig, L. et al., J. Phys. Chem. Lett. 6, 3743–3748 (2015)"
+1865,test,Ionic-Liquid-Perovskite Capping Layer for Stable 24.33%-Efficient Solar Cell
+1866,test,"Zhang, M.-D. et al., Dye. Pigment. 146, 589–595 (2017)"
+1867,test,Enhancement in power conversion efficiency and stability of perovskite solar cell by reducing trap states using trichloroacetic acid additive in anti-solvent
