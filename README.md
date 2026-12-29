@@ -32,18 +32,20 @@ PerovskiteAI/
 ## Data
 
 
-| Module | Folder | Records | 
-|---|---|---:|---|
-| Recombination losses | `recombination` | 2,470,491 | 
-| SOFC cathode | `sofc` | 2,145 | 
-| Lead-free double perovskite | `lead_free` | 540 |
-| PCE prediction | `pce` | 1,868 |
-| Composition discovery | `composition` | 248 |
-| HTM structure | `htm` | 360 (HOMO 332, LUMO 300) |
-| Hysteresis | `hysteresis` | 1,215 |
-| Crystal structure | `crystal_structure` | 122 |
-| 2D layered (RP/DJ) | `rp_dj` | 264 (104 RP, 160 DJ) |
-| Low-lead Zn | `low_lead_zn` | 2,500 |
+| Module | Folder | Records (as reported in the manuscript) | Rows in this release (after cleaning) |
+|---|---|---:|---:|
+| Recombination losses | `recombination` | 2,470,491 | 2,470,491 |
+| SOFC cathode | `sofc` | 2,145 | 2,145 |
+| Lead-free double perovskite | `lead_free` | 540 | 540 |
+| PCE prediction | `pce` | 2,079 | 1,868 |
+| Composition discovery | `composition` | 250 | 248 |
+| HTM structure | `htm` | 360 | 360 (HOMO 332, LUMO 300) |
+| Hysteresis | `hysteresis` | 1,228 | 1,215 |
+| Crystal structure | `crystal_structure` | 122 | 122 |
+| 2D layered (RP/DJ) | `rp_dj` | 264 (104 RP, 160 DJ) | 264 (104 RP, 160 DJ) |
+| Low-lead Zn | `low_lead_zn` | 2,500 | 2,500 |
+| **Total** | | **2,479,979** | **2,479,753** |
+
 
 - The recombination dataset exceeds 100 MB even when compressed losslessly. Download it from
   https://gitlabnsclbio.jbnu.ac.kr/perovskiteai/static/Recombination_losses.csv and save it as
