@@ -32,7 +32,7 @@ PerovskiteAI/
 ## Data
 
 
-| Module | Folder | Records (as reported in the manuscript) | Rows in this release (after cleaning) |
+| Module | Folder | Records  | Preprocessed Dataset(after cleaning) |
 |---|---|---:|---:|
 | Recombination losses | `recombination` | 2,470,491 | 2,470,491 |
 | SOFC cathode | `sofc` | 2,145 | 2,145 |
