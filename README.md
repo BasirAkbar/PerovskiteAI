@@ -142,8 +142,6 @@ python scripts/predict.py --module recombination --target recombination_type --s
 
 ## Licence
 
-## Licence
-
 The code, datasets (version 1.0, December 2026) and trained models in this repository are released under the Creative Commons Attribution–NonCommercial 4.0 International licence (CC BY-NC 4.0). You may use, share and adapt them for non-commercial purposes, provided that appropriate credit is given. Commercial use requires prior written permission from the authors.
 
 Data compiled from third-party sources remain subject to the licences of their original sources.
