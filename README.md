@@ -148,6 +148,11 @@ Data compiled from third-party sources remain subject to the licences of their o
 
 See the `LICENSE` file for the full licence text.
 
+## Permission
+
+Use of the code, datasets and trained models in this repository for training, fine-tuning or evaluating artificial intelligence or machine learning models (including large language models) is not permitted without
+prior written permission from the authors.
+
 ## Contact
 
 Basir Akbar (akbar_basir786@jbnu.ac.kr) and Asad Khan (asadkhan@njupt.edu.cn)
