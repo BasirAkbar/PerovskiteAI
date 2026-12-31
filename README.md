@@ -169,11 +169,6 @@ their original sources.
 
 Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
 
-## Permission
-
-Use of the code, datasets and trained models in this repository for training, fine-tuning or evaluating artificial intelligence or machine learning models (including large language models) is not permitted without
-prior written permission from the authors.
-
 ## Contact
 
 Basir Akbar (akbar_basir786@jbnu.ac.kr) and Asad Khan (asadkhan@njupt.edu.cn)
