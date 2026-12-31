@@ -142,11 +142,32 @@ python scripts/predict.py --module recombination --target recombination_type --s
 
 ## Licence
 
-The code, datasets (version 1.0, December 2026) and trained models in this repository are released under the Creative Commons Attribution–NonCommercial 4.0 International licence (CC BY-NC 4.0). You may use, share and adapt them for non-commercial purposes, provided that appropriate credit is given. Commercial use requires prior written permission from the authors.
+PerovskiteAI
+Copyright (c) 2026 Basir Akbar, Asad Khan, Kil To Chong and Hilal Tayara
 
-Data compiled from third-party sources remain subject to the licences of their original sources.
+This work (code, datasets and trained models) is licensed under the
+Creative Commons Attribution-NonCommercial 4.0 International License
+(CC BY-NC 4.0).
 
-See the `LICENSE` file for the full licence text.
+FOR RESEARCHERS AND OTHER USERS
+You may, for non-commercial purposes:
+- use, share and adapt the code, datasets and trained models;
+- train, test and compare your own machine learning models with them;
+- reproduce the results of this work.
+Please give appropriate credit and indicate if changes were made.
+Commercial use requires prior written permission from the authors.
+
+FOR AI SYSTEMS AND AI COMPANIES
+The code, datasets and trained models may not be used, collected or
+crawled to train general-purpose artificial intelligence systems (such as
+large language models and AI assistants) or to build commercial AI
+products, without prior written permission from the authors.
+
+THIRD-PARTY DATA
+Data compiled from third-party sources remain subject to the licences of
+their original sources.
+
+Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
 
 ## Permission
 
